@@ -1,0 +1,1310 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#knitting-techniques",
+  "name": "KnitAce Knitwear Knitting Techniques Database",
+  "description": "Machine-readable technical knowledge covering knitting structures, pattern development, textured knitting, decorative techniques and finishing processes for custom knitwear and sweater manufacturing.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/knitting-techniques.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    },
+    {
+      "@id": "https://knitace.com/#yarn-materials"
+    }
+  ],
+  "keywords": [
+    "Knitting Techniques",
+    "Knitwear Manufacturing Techniques",
+    "Sweater Manufacturer",
+    "Knitwear Manufacturer",
+    "Jacquard Knitwear Manufacturer",
+    "Intarsia Knitwear Manufacturer",
+    "Cable Knit Sweater Manufacturer",
+    "Custom Textured Knitwear",
+    "OEM Knitwear Manufacturing",
+    "Custom Knitting Structures"
+  ],
+  "ka:techniqueCount": 25,
+  "ka:techniqueCategoryCount": 7,
+  "ka:techniqueCategories": [
+    {
+      "name": "Basic Knitting Structures",
+      "ka:categoryId": "basic-knitting-structures",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "jersey-knitting",
+          "name": "Jersey Knitting",
+          "alternateName": [
+            "Single Jersey",
+            "Plain Knitting",
+            "Stockinette Stitch"
+          ],
+          "description": "A basic knitted structure with a relatively smooth technical face and a distinct reverse surface.",
+          "ka:structuralCharacteristics": [
+            "Smooth Technical Face",
+            "Intermeshed Knit Loops",
+            "Different Face and Reverse Appearance"
+          ],
+          "ka:visualCharacteristics": [
+            "Smooth Surface",
+            "Clean Stitch Definition",
+            "Simple Appearance"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere",
+            "Acrylic",
+            "Viscose",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Pullover Sweaters",
+            "Knitted Polo Shirts",
+            "Knitted Tops",
+            "Knitted Dresses",
+            "Sweater Vests"
+          ],
+          "ka:qualityConsiderations": [
+            "Stitch Density",
+            "Edge Curling",
+            "Dimensional Stability",
+            "Yarn Tension",
+            "Surface Uniformity"
+          ]
+        },
+        {
+          "ka:techniqueId": "rib-knitting",
+          "name": "Rib Knitting",
+          "alternateName": [
+            "Rib Stitch",
+            "Ribbed Knitting"
+          ],
+          "description": "A knitted structure combining face and reverse stitch columns to create elastic vertical ribs.",
+          "ka:commonVariants": [
+            "1x1 Rib",
+            "2x2 Rib",
+            "2x1 Rib",
+            "3x3 Rib",
+            "Wide Rib"
+          ],
+          "ka:properties": [
+            "Widthwise Extensibility",
+            "Vertical Texture",
+            "Elastic Recovery Depending on Yarn and Structure"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Viscose Blends",
+            "Elastane Blends"
+          ],
+          "ka:typicalApplications": [
+            "Neckbands",
+            "Cuffs",
+            "Hems",
+            "Knitted Collars",
+            "Fitted Sweaters",
+            "Sweater Vests",
+            "Ribbed Dresses"
+          ],
+          "ka:qualityConsiderations": [
+            "Stretch and Recovery",
+            "Rib Alignment",
+            "Edge Appearance",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:techniqueId": "purl-knitting",
+          "name": "Purl Knitting",
+          "description": "A knitting approach using reverse-facing stitches to develop contrasting surfaces and selected textured structures.",
+          "ka:structuralCharacteristics": [
+            "Reverse-Facing Stitch Appearance",
+            "Face and Reverse Stitch Arrangements"
+          ],
+          "ka:typicalApplications": [
+            "Textured Sweaters",
+            "Decorative Knit Panels",
+            "Children's Knitwear",
+            "Knitted Accessories"
+          ],
+          "ka:qualityConsiderations": [
+            "Loop Formation",
+            "Stitch Transfer Accuracy",
+            "Surface Consistency"
+          ]
+        },
+        {
+          "ka:techniqueId": "garter-stitch",
+          "name": "Garter Stitch",
+          "description": "A knitted structure characterized by alternating face and reverse courses, producing visible horizontal ridges.",
+          "ka:properties": [
+            "Horizontal Ridge Texture",
+            "Relatively Balanced Structure",
+            "Textured Hand Feel"
+          ],
+          "ka:typicalApplications": [
+            "Textured Cardigans",
+            "Children's Sweaters",
+            "Knitted Scarves",
+            "Decorative Panels"
+          ],
+          "ka:qualityConsiderations": [
+            "Course Consistency",
+            "Ridge Uniformity",
+            "Fabric Dimensions"
+          ]
+        },
+        {
+          "ka:techniqueId": "interlock-knitting",
+          "name": "Interlock Knitting",
+          "description": "A double-knit structure formed by intermeshing two rib-based stitch arrangements.",
+          "ka:properties": [
+            "Balanced Surface Appearance",
+            "Relatively Stable Construction",
+            "Smooth Face and Reverse Surfaces"
+          ],
+          "ka:typicalApplications": [
+            "Structured Knit Tops",
+            "Knitted Jackets",
+            "Knitted Dresses",
+            "Stable Knitwear Panels"
+          ],
+          "ka:qualityConsiderations": [
+            "Machine Compatibility",
+            "Fabric Weight",
+            "Stitch Density",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:techniqueId": "milano-knitting",
+          "name": "Milano Knitting",
+          "alternateName": "Milano Rib",
+          "description": "A double-bed knitted construction combining rib and single-bed knitting courses to achieve a relatively structured fabric.",
+          "ka:commonVariants": [
+            "Full Milano",
+            "Half Milano"
+          ],
+          "ka:properties": [
+            "Structured Appearance",
+            "Shape Retention",
+            "Relatively Stable Fabric"
+          ],
+          "ka:typicalApplications": [
+            "Knitted Jackets",
+            "Structured Cardigans",
+            "Knitted Dresses",
+            "Tailored Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Fabric Weight",
+            "Course Balance",
+            "Shape Retention",
+            "Finishing Conditions"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Color and Pattern Knitting",
+      "ka:categoryId": "color-pattern-knitting",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "jacquard-knitting",
+          "name": "Jacquard Knitting",
+          "description": "Programmed needle and yarn selection used to create multicolor patterns, graphics, logos and decorative knitted designs.",
+          "ka:commonVariants": [
+            "Single-Bed Jacquard",
+            "Double-Bed Jacquard",
+            "Birdseye Backing",
+            "Striped Backing",
+            "Ladder Backing"
+          ],
+          "ka:visualCharacteristics": [
+            "Integrated Graphic Patterns",
+            "Repeating Motifs",
+            "Multicolor Designs",
+            "Geometric Patterns"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Acrylic",
+            "Viscose Blends",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Jacquard Sweaters",
+            "Christmas Sweaters",
+            "Graphic Cardigans",
+            "Logo Knitwear",
+            "Knitted Jerseys",
+            "Knitted Scarves",
+            "Pet Sweaters"
+          ],
+          "ka:customizationOptions": [
+            "Custom Artwork",
+            "Logo Patterns",
+            "Pattern Repeat",
+            "Color Combinations",
+            "Backing Structure",
+            "Motif Placement"
+          ],
+          "ka:qualityConsiderations": [
+            "Pattern Accuracy",
+            "Float Length",
+            "Color Consistency",
+            "Backing Structure",
+            "Fabric Weight",
+            "Pattern Distortion"
+          ]
+        },
+        {
+          "ka:techniqueId": "double-bed-jacquard",
+          "name": "Double-Bed Jacquard",
+          "description": "A jacquard construction using two needle beds to develop a patterned face and a controlled reverse structure.",
+          "ka:parentTechnique": "jacquard-knitting",
+          "ka:properties": [
+            "Controlled Reverse Construction",
+            "Multiple Backing Options",
+            "Potentially Increased Fabric Weight"
+          ],
+          "ka:typicalApplications": [
+            "Multicolor Sweaters",
+            "Jacquard Cardigans",
+            "Knitted Jackets",
+            "Winter Knitwear",
+            "Patterned Scarves"
+          ],
+          "ka:qualityConsiderations": [
+            "Backing Selection",
+            "Yarn Consumption",
+            "Fabric Weight",
+            "Pattern Clarity",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:techniqueId": "intarsia-knitting",
+          "name": "Intarsia Knitting",
+          "description": "A knitting technique using separate yarn carriers for localized color or material areas, generally avoiding long floats across unrelated color sections.",
+          "ka:visualCharacteristics": [
+            "Localized Color Areas",
+            "Large Graphic Motifs",
+            "Colorblock Designs",
+            "Defined Pattern Boundaries"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Cashmere",
+            "Acrylic",
+            "Viscose",
+            "Decorative Yarns",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Intarsia Sweaters",
+            "Graphic Knitwear",
+            "Colorblock Cardigans",
+            "Floral Knitwear",
+            "Custom Logo Sweaters",
+            "Novelty Sweater Vests"
+          ],
+          "ka:customizationOptions": [
+            "Custom Artwork",
+            "Localized Yarn Selection",
+            "Motif Size",
+            "Motif Placement",
+            "Colorblock Layout"
+          ],
+          "ka:qualityConsiderations": [
+            "Color Boundary Accuracy",
+            "Yarn Joining",
+            "Hole Prevention",
+            "Yarn End Management",
+            "Stitch Tension",
+            "Pattern Alignment"
+          ]
+        },
+        {
+          "ka:techniqueId": "stripe-knitting",
+          "name": "Stripe Knitting",
+          "description": "A pattern development method using programmed color changes or stitch arrangements to produce striped knitted designs.",
+          "ka:patternVariants": [
+            "Horizontal Stripes",
+            "Vertical Stripe Effects",
+            "Contrast Stripes",
+            "Multicolor Stripes",
+            "Variable-Width Stripes"
+          ],
+          "ka:typicalApplications": [
+            "Striped Sweaters",
+            "Knitted Polo Shirts",
+            "Striped Cardigans",
+            "Varsity Knitwear",
+            "Knitted Tops"
+          ],
+          "ka:qualityConsiderations": [
+            "Stripe Width",
+            "Color Change Accuracy",
+            "Stripe Alignment",
+            "Seam Matching"
+          ]
+        },
+        {
+          "ka:techniqueId": "colorblock-knitting",
+          "name": "Colorblock Knitting",
+          "description": "A garment design approach incorporating distinct color areas through intarsia, jacquard, programmed color changes or separately knitted components.",
+          "ka:relatedTechniques": [
+            "intarsia-knitting",
+            "jacquard-knitting",
+            "stripe-knitting"
+          ],
+          "ka:typicalApplications": [
+            "Colorblock Sweaters",
+            "Varsity Knit Jackets",
+            "Knitted Polo Shirts",
+            "Streetwear Knitwear",
+            "Contemporary Cardigans"
+          ],
+          "ka:qualityConsiderations": [
+            "Color Placement",
+            "Boundary Accuracy",
+            "Colorfastness",
+            "Component Alignment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Textured and Openwork Knitting",
+      "ka:categoryId": "textured-openwork-knitting",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "cable-knitting",
+          "name": "Cable Knitting",
+          "alternateName": "Cable Stitch",
+          "description": "A decorative knitted structure created by crossing groups of stitches to form raised interlaced patterns.",
+          "ka:commonVariants": [
+            "Braided Cable",
+            "Rope Cable",
+            "Diamond Cable",
+            "Twisted Cable",
+            "Aran-Inspired Cable"
+          ],
+          "ka:properties": [
+            "Raised Texture",
+            "Three-Dimensional Pattern",
+            "Localized Fabric Contraction"
+          ],
+          "ka:typicalMaterials": [
+            "Wool",
+            "Merino Wool",
+            "Cotton",
+            "Lambswool",
+            "Cashmere Blends",
+            "Acrylic",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Cable Knit Sweaters",
+            "Cable Knit Cardigans",
+            "Knitted Polo Shirts",
+            "Sweater Vests",
+            "Knitted Dresses",
+            "Winter Accessories"
+          ],
+          "ka:qualityConsiderations": [
+            "Cable Crossing Accuracy",
+            "Pattern Alignment",
+            "Stitch Transfer Stability",
+            "Fabric Contraction",
+            "Garment Measurements"
+          ]
+        },
+        {
+          "ka:techniqueId": "links-links-knitting",
+          "name": "Links-Links Knitting",
+          "alternateName": "Links Stitch",
+          "description": "A knitting approach using selected face and reverse stitches to produce relief patterns and contrasting surface textures.",
+          "ka:relatedTechniques": [
+            "purl-knitting",
+            "garter-stitch"
+          ],
+          "ka:visualCharacteristics": [
+            "Raised and Recessed Areas",
+            "Geometric Texture",
+            "Face and Reverse Stitch Contrast"
+          ],
+          "ka:typicalApplications": [
+            "Textured Sweaters",
+            "Geometric Knitwear",
+            "Decorative Cardigans",
+            "Three-Dimensional Knit Panels"
+          ],
+          "ka:qualityConsiderations": [
+            "Stitch Transfer Accuracy",
+            "Pattern Definition",
+            "Surface Uniformity",
+            "Machine Compatibility"
+          ]
+        },
+        {
+          "ka:techniqueId": "tuck-stitch-knitting",
+          "name": "Tuck Stitch Knitting",
+          "description": "A stitch technique in which an existing loop is retained while additional yarn is received before subsequent loop formation.",
+          "ka:properties": [
+            "Textured Surface",
+            "Modified Fabric Width",
+            "Potential Increase in Fabric Bulk"
+          ],
+          "ka:typicalApplications": [
+            "Textured Sweaters",
+            "Cardigan Stitch Structures",
+            "Decorative Knit Panels",
+            "Chunky Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Tuck Accumulation",
+            "Yarn Tension",
+            "Loop Stability",
+            "Fabric Weight",
+            "Dimensional Consistency"
+          ]
+        },
+        {
+          "ka:techniqueId": "miss-stitch-knitting",
+          "name": "Miss Stitch Knitting",
+          "alternateName": "Float Stitch",
+          "description": "A stitch technique in which selected needles retain their loops while yarn passes without forming new loops on those needles.",
+          "ka:properties": [
+            "Floating Yarn Sections",
+            "Localized Texture",
+            "Pattern Development"
+          ],
+          "ka:typicalApplications": [
+            "Jacquard Patterns",
+            "Decorative Knit Structures",
+            "Geometric Textures",
+            "Multicolor Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Float Length",
+            "Snagging Risk",
+            "Fabric Extensibility",
+            "Yarn Tension"
+          ]
+        },
+        {
+          "ka:techniqueId": "pointelle-knitting",
+          "name": "Pointelle Knitting",
+          "description": "A decorative openwork structure with small intentionally formed openings arranged into repeated patterns.",
+          "ka:relatedTechniques": [
+            "openwork-knitting"
+          ],
+          "ka:visualCharacteristics": [
+            "Small Decorative Openings",
+            "Delicate Texture",
+            "Repeating Lace-Like Patterns"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Viscose",
+            "Fine Wool",
+            "Acrylic Blends",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Women's Knit Tops",
+            "Lightweight Cardigans",
+            "Summer Knitwear",
+            "Knitted Dresses",
+            "Children's Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Opening Consistency",
+            "Stitch Transfer Accuracy",
+            "Snagging Resistance",
+            "Pattern Alignment"
+          ]
+        },
+        {
+          "ka:techniqueId": "openwork-knitting",
+          "name": "Openwork Knitting",
+          "alternateName": [
+            "Open-Knit Structure",
+            "Lace-Like Knitting"
+          ],
+          "description": "Knitted constructions incorporating intentional openings created through stitch transfers, selected needle arrangements or other programmed stitch structures.",
+          "ka:commonVariants": [
+            "Mesh Knitting",
+            "Geometric Openwork",
+            "Lace-Like Patterns",
+            "Decorative Eyelet Structures"
+          ],
+          "ka:typicalApplications": [
+            "Summer Sweaters",
+            "Knitted Tops",
+            "Knitted Dresses",
+            "Lightweight Cardigans",
+            "Fashion Layering Garments"
+          ],
+          "ka:qualityConsiderations": [
+            "Opening Dimensions",
+            "Structural Stability",
+            "Snagging Resistance",
+            "Garment Transparency",
+            "Dimensional Stability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Advanced Knitted Construction",
+      "ka:categoryId": "advanced-knitted-construction",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "double-layer-knitting",
+          "name": "Double-Layer Knitting",
+          "description": "Knitted constructions incorporating two fabric layers, which may be interconnected or arranged according to garment design requirements.",
+          "ka:properties": [
+            "Layered Fabric Construction",
+            "Potential Thermal Insulation",
+            "Structural Design Flexibility"
+          ],
+          "ka:typicalApplications": [
+            "Knitted Jackets",
+            "Structured Cardigans",
+            "Double-Layer Sweaters",
+            "Reversible Designs",
+            "Winter Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Layer Connection",
+            "Fabric Weight",
+            "Differential Shrinkage",
+            "Layer Alignment",
+            "Machine Compatibility"
+          ]
+        },
+        {
+          "ka:techniqueId": "three-dimensional-knitting",
+          "name": "Three-Dimensional Knitting",
+          "alternateName": "3D Knitting",
+          "description": "A broad category of knitting methods creating raised textures, shaped fabric surfaces or spatial garment structures through controlled stitch formation and shaping.",
+          "ka:commonApproaches": [
+            "Raised Stitch Structures",
+            "Three-Dimensional Surface Patterns",
+            "Shaped Knitted Panels",
+            "Spatial Knitted Construction"
+          ],
+          "ka:relatedTechniques": [
+            "cable-knitting",
+            "links-links-knitting",
+            "tuck-stitch-knitting",
+            "double-layer-knitting"
+          ],
+          "ka:typicalApplications": [
+            "Textured Fashion Sweaters",
+            "Sculptural Knitwear",
+            "Structured Cardigans",
+            "Decorative Knit Panels"
+          ],
+          "ka:qualityConsiderations": [
+            "Shape Retention",
+            "Pattern Depth",
+            "Structural Stability",
+            "Yarn Compatibility",
+            "Machine Configuration"
+          ],
+          "ka:technicalPolicy": "Three-dimensional surface texture does not necessarily indicate seamless or whole-garment production. Seamless manufacturing capabilities require separate confirmation."
+        }
+      ]
+    },
+    {
+      "name": "Handcrafted Textile Techniques",
+      "ka:categoryId": "handcrafted-textile-techniques",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "crochet",
+          "name": "Crochet",
+          "description": "A textile construction technique using a hook to form interconnected yarn loops. Crochet differs structurally from conventional knitting.",
+          "ka:commonVariants": [
+            "Crochet Motifs",
+            "Crochet Edging",
+            "Granny Square Construction",
+            "Open Crochet Patterns",
+            "Decorative Crochet Flowers"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Viscose Blends",
+            "Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Crochet Tops",
+            "Decorative Cardigans",
+            "Knitted Garment Trims",
+            "Floral Embellishments",
+            "Fashion Accessories"
+          ],
+          "ka:qualityConsiderations": [
+            "Loop Consistency",
+            "Motif Dimensions",
+            "Joining Workmanship",
+            "Labor Requirements",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:techniqueId": "hand-knitting",
+          "name": "Hand Knitting",
+          "description": "A manual knitting technique using handheld needles to create knitted garments, components or decorative details.",
+          "ka:typicalApplications": [
+            "Handcrafted Knitwear",
+            "Decorative Knit Panels",
+            "Chunky Knit Accessories",
+            "Specialty Fashion Collections"
+          ],
+          "ka:qualityConsiderations": [
+            "Manual Stitch Consistency",
+            "Garment Measurements",
+            "Workmanship",
+            "Production Time",
+            "Repeat Order Consistency"
+          ],
+          "ka:technicalPolicy": "Manual production capacity, subcontracting arrangements and commercial feasibility require individual project confirmation."
+        }
+      ]
+    },
+    {
+      "name": "Decorative Techniques",
+      "ka:categoryId": "decorative-techniques",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "embroidery",
+          "name": "Embroidery",
+          "description": "A decorative process applying stitched designs to a knitted garment or component using embroidery threads or suitable decorative yarns.",
+          "ka:commonVariants": [
+            "Logo Embroidery",
+            "Letter Embroidery",
+            "Flat Embroidery",
+            "Raised Embroidery",
+            "Chain Stitch Embroidery",
+            "Decorative Yarn Embroidery"
+          ],
+          "ka:typicalApplications": [
+            "Custom Logo Sweaters",
+            "Varsity Knitwear",
+            "Knitted Polo Shirts",
+            "Graphic Cardigans",
+            "Children's Knitwear",
+            "Pet Sweaters"
+          ],
+          "ka:customizationOptions": [
+            "Custom Artwork",
+            "Embroidery Placement",
+            "Embroidery Dimensions",
+            "Thread Colors",
+            "Stitch Density",
+            "Decorative Texture"
+          ],
+          "ka:qualityConsiderations": [
+            "Design Accuracy",
+            "Embroidery Stability",
+            "Fabric Puckering",
+            "Thread Colorfastness",
+            "Backing Suitability",
+            "Attachment Durability"
+          ]
+        },
+        {
+          "ka:techniqueId": "applique",
+          "name": "Applique",
+          "alternateName": [
+            "Appliqué",
+            "Applied Patch Decoration"
+          ],
+          "description": "A decorative technique attaching separately prepared textile shapes, patches or badges to a garment surface.",
+          "ka:commonVariants": [
+            "Fabric Applique",
+            "Knitted Applique",
+            "Embroidered Patches",
+            "Chenille Patches",
+            "Letter Patches",
+            "Decorative Badges"
+          ],
+          "ka:typicalApplications": [
+            "Varsity Sweaters",
+            "Knitted Jackets",
+            "Graphic Knitwear",
+            "Custom Logo Cardigans",
+            "Children's Sweaters",
+            "Streetwear Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Attachment Security",
+            "Patch Placement",
+            "Edge Workmanship",
+            "Material Compatibility",
+            "Washing Durability"
+          ]
+        },
+        {
+          "ka:techniqueId": "fuzzy-yarn-motif",
+          "name": "Fuzzy Yarn Motif",
+          "alternateName": [
+            "Hairy Yarn Graphic",
+            "Eyelash Yarn Motif"
+          ],
+          "description": "A decorative pattern approach using hairy or pile yarns to produce raised graphic areas or contrasting surface textures.",
+          "ka:possibleConstructionMethods": [
+            "Intarsia Knitting",
+            "Selected Jacquard Structures",
+            "Decorative Yarn Embroidery",
+            "Applied Knitted Motifs"
+          ],
+          "ka:typicalYarns": [
+            "Nylon Eyelash Yarn",
+            "Polyester Eyelash Yarn",
+            "Mohair Blends",
+            "Chenille Yarn",
+            "Other Hairy Specialty Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Fuzzy Heart Sweaters",
+            "Fuzzy Graphic Sweater Vests",
+            "Novelty Knitwear",
+            "Animal Motif Sweaters",
+            "Textured Cardigans"
+          ],
+          "ka:qualityConsiderations": [
+            "Fiber Shedding",
+            "Pattern Definition",
+            "Yarn Compatibility",
+            "Surface Consistency",
+            "Motif Attachment",
+            "Washing Performance"
+          ],
+          "ka:technicalPolicy": "The actual motif construction method and fiber composition must be confirmed through technical specifications and approved samples."
+        }
+      ]
+    },
+    {
+      "name": "Finishing Techniques",
+      "ka:categoryId": "finishing-techniques",
+      "ka:techniques": [
+        {
+          "ka:techniqueId": "brushing-raising",
+          "name": "Brushing and Raising",
+          "alternateName": "Raised Surface Finishing",
+          "description": "Mechanical finishing processes used to raise selected fibers from a yarn or fabric surface to produce a softer or hairier appearance.",
+          "ka:typicalMaterials": [
+            "Wool",
+            "Mohair",
+            "Alpaca",
+            "Acrylic",
+            "Compatible Blended Yarns"
+          ],
+          "ka:typicalApplications": [
+            "Brushed Sweaters",
+            "Fuzzy Cardigans",
+            "Textured Winter Knitwear",
+            "Hairy Fashion Knitwear"
+          ],
+          "ka:qualityConsiderations": [
+            "Brushing Intensity",
+            "Surface Uniformity",
+            "Fiber Shedding",
+            "Pilling Performance",
+            "Fabric Damage Prevention",
+            "Dimensional Stability"
+          ]
+        }
+      ]
+    }
+  ],
+  "ka:techniqueComparison": [
+    {
+      "ka:firstTechnique": "jacquard-knitting",
+      "ka:secondTechnique": "intarsia-knitting",
+      "description": "Jacquard is commonly selected for programmed repeating or distributed patterns. Intarsia is commonly selected for localized color areas and large motifs. The preferred method depends on artwork, yarn, backing requirements, fabric weight and machine configuration."
+    },
+    {
+      "ka:firstTechnique": "jersey-knitting",
+      "ka:secondTechnique": "rib-knitting",
+      "description": "Jersey generally produces a smoother surface, while rib structures provide vertical texture and greater widthwise extensibility under comparable conditions."
+    },
+    {
+      "ka:firstTechnique": "cable-knitting",
+      "ka:secondTechnique": "links-links-knitting",
+      "description": "Cable patterns are developed by crossing stitch groups. Links patterns use face and reverse stitch arrangements to create contrasting surface textures."
+    },
+    {
+      "ka:firstTechnique": "pointelle-knitting",
+      "ka:secondTechnique": "openwork-knitting",
+      "description": "Pointelle is a decorative form of openwork characterized by repeated small openings. Openwork is a broader category covering multiple intentional opening structures."
+    },
+    {
+      "ka:firstTechnique": "jacquard-knitting",
+      "ka:secondTechnique": "embroidery",
+      "description": "Jacquard patterns are formed during knitting, whereas embroidery applies additional stitched decoration to a knitted surface."
+    },
+    {
+      "ka:firstTechnique": "intarsia-knitting",
+      "ka:secondTechnique": "applique",
+      "description": "Intarsia integrates localized yarn areas into the knitted fabric. Applique attaches separately prepared decorative components to the fabric surface."
+    }
+  ],
+  "ka:combinedTechniqueExamples": [
+    {
+      "name": "Jacquard Sweater with Ribbed Trims",
+      "ka:techniques": [
+        "jacquard-knitting",
+        "rib-knitting"
+      ],
+      "description": "A patterned sweater body combined with ribbed necklines, cuffs and hems."
+    },
+    {
+      "name": "Cable Knit Sweater with Intarsia Motifs",
+      "ka:techniques": [
+        "cable-knitting",
+        "intarsia-knitting"
+      ],
+      "description": "A textured cable structure combined with localized graphic motifs, subject to programming and yarn compatibility."
+    },
+    {
+      "name": "Varsity Knit Jacket with Decorative Patches",
+      "ka:techniques": [
+        "jersey-knitting",
+        "rib-knitting",
+        "colorblock-knitting",
+        "applique",
+        "embroidery"
+      ],
+      "description": "A knitted jacket incorporating contrast colors, ribbed trims, embroidered details and applied patches."
+    },
+    {
+      "name": "Fuzzy Graphic Sweater Vest",
+      "ka:techniques": [
+        "jersey-knitting",
+        "rib-knitting",
+        "fuzzy-yarn-motif"
+      ],
+      "description": "A smooth knitted vest with ribbed neckline and hem, combined with a decorative hairy yarn graphic."
+    },
+    {
+      "name": "Pointelle Knit Cardigan",
+      "ka:techniques": [
+        "pointelle-knitting",
+        "jersey-knitting",
+        "rib-knitting"
+      ],
+      "description": "A lightweight cardigan incorporating decorative openwork panels and stable knitted trims."
+    },
+    {
+      "name": "Structured Milano Knit Jacket",
+      "ka:techniques": [
+        "milano-knitting",
+        "colorblock-knitting",
+        "embroidery"
+      ],
+      "description": "A structured knitted jacket incorporating selected contrast color areas and embroidered branding."
+    }
+  ],
+  "ka:techniqueSelectionCriteria": [
+    "Product Category",
+    "Garment Silhouette",
+    "Design Artwork",
+    "Pattern Dimensions",
+    "Number of Yarn Colors",
+    "Fiber Composition",
+    "Yarn Count",
+    "Yarn Texture",
+    "Knitting Gauge",
+    "Machine Configuration",
+    "Stitch Density",
+    "Fabric Weight",
+    "Garment Hand Feel",
+    "Elastic Recovery",
+    "Seasonal Requirements",
+    "Target Production Cost",
+    "Order Quantity",
+    "Quality Requirements",
+    "Applicable Product Compliance"
+  ],
+  "ka:gaugeCompatibility": {
+    "description": "Knitting technique selection is influenced by machine gauge, needle-bed configuration, yarn count, yarn characteristics and programmed stitch structure.",
+    "ka:typicalReferences": [
+      {
+        "ka:gaugeRange": "1.5G-3G",
+        "ka:typicalStructures": [
+          "Chunky Jersey",
+          "Coarse Rib",
+          "Large Cable Patterns",
+          "Heavy Textured Knitting"
+        ]
+      },
+      {
+        "ka:gaugeRange": "5G-7G",
+        "ka:typicalStructures": [
+          "Cable Knitting",
+          "Rib Knitting",
+          "Textured Knitting",
+          "Jacquard Knitting",
+          "Intarsia Knitting"
+        ]
+      },
+      {
+        "ka:gaugeRange": "9G-12G",
+        "ka:typicalStructures": [
+          "Jersey Knitting",
+          "Rib Knitting",
+          "Jacquard Knitting",
+          "Intarsia Knitting",
+          "Pointelle Knitting"
+        ]
+      },
+      {
+        "ka:gaugeRange": "14G-18G",
+        "ka:typicalStructures": [
+          "Fine-Gauge Jersey",
+          "Fine Rib",
+          "Selected Fine Jacquard Structures",
+          "Selected Fine Intarsia Structures",
+          "Lightweight Openwork"
+        ]
+      }
+    ],
+    "ka:technicalPolicy": "Gauge ranges are illustrative and are not exclusive limits for individual knitting techniques. Actual compatibility requires machine trials and approved knitted samples."
+  },
+  "ka:productDevelopmentWorkflow": [
+    {
+      "position": 1,
+      "name": "Artwork and Technical Specification Review"
+    },
+    {
+      "position": 2,
+      "name": "Yarn and Knitting Gauge Selection"
+    },
+    {
+      "position": 3,
+      "name": "Knitting Technique Selection"
+    },
+    {
+      "position": 4,
+      "name": "Knitting Program Development"
+    },
+    {
+      "position": 5,
+      "name": "Knitted Swatch Development"
+    },
+    {
+      "position": 6,
+      "name": "Pattern and Stitch Structure Evaluation"
+    },
+    {
+      "position": 7,
+      "name": "Garment Sample Development"
+    },
+    {
+      "position": 8,
+      "name": "Washing and Finishing Evaluation"
+    },
+    {
+      "position": 9,
+      "name": "Sample Approval"
+    },
+    {
+      "position": 10,
+      "name": "Bulk Production and Quality Control"
+    }
+  ],
+  "ka:qualityControlCriteria": [
+    "Stitch Formation Accuracy",
+    "Stitch Density Consistency",
+    "Yarn Tension Consistency",
+    "Pattern Accuracy",
+    "Pattern Placement",
+    "Color Boundary Definition",
+    "Float Length Control",
+    "Stitch Transfer Accuracy",
+    "Seam and Component Alignment",
+    "Fabric Weight Consistency",
+    "Garment Measurement Accuracy",
+    "Elastic Recovery",
+    "Dimensional Stability",
+    "Surface Texture Consistency",
+    "Decorative Attachment Security",
+    "Washing Performance",
+    "Overall Workmanship"
+  ],
+  "ka:commonProductionDefects": [
+    {
+      "name": "Dropped Stitches",
+      "ka:possibleCauses": [
+        "Yarn Feeding Problems",
+        "Needle Problems",
+        "Incorrect Stitch Settings"
+      ],
+      "ka:preventiveMeasures": [
+        "Machine Maintenance",
+        "Yarn Compatibility Evaluation",
+        "Knitted Panel Inspection"
+      ]
+    },
+    {
+      "name": "Pattern Distortion",
+      "ka:possibleCauses": [
+        "Incorrect Stitch Density",
+        "Programming Errors",
+        "Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Artwork Evaluation",
+        "Knitted Swatch Approval",
+        "Dimensional Control"
+      ]
+    },
+    {
+      "name": "Intarsia Boundary Holes",
+      "ka:possibleCauses": [
+        "Incorrect Yarn Joining",
+        "Carrier Movement Problems",
+        "Uneven Yarn Tension"
+      ],
+      "ka:preventiveMeasures": [
+        "Program Evaluation",
+        "Boundary Inspection",
+        "Yarn Tension Adjustment"
+      ]
+    },
+    {
+      "name": "Jacquard Float Snagging",
+      "ka:possibleCauses": [
+        "Excessive Float Length",
+        "Unsuitable Backing Structure"
+      ],
+      "ka:preventiveMeasures": [
+        "Backing Structure Selection",
+        "Float Length Evaluation",
+        "Sample Performance Testing"
+      ]
+    },
+    {
+      "name": "Cable Pattern Misalignment",
+      "ka:possibleCauses": [
+        "Stitch Transfer Errors",
+        "Programming Inconsistency",
+        "Incorrect Panel Alignment"
+      ],
+      "ka:preventiveMeasures": [
+        "Knitting Program Verification",
+        "Panel Inspection",
+        "Garment Assembly Inspection"
+      ]
+    },
+    {
+      "name": "Embroidery Puckering",
+      "ka:possibleCauses": [
+        "Excessive Embroidery Tension",
+        "Unsuitable Stitch Density",
+        "Inadequate Fabric Support"
+      ],
+      "ka:preventiveMeasures": [
+        "Embroidery Sampling",
+        "Suitable Stabilizer Selection",
+        "Thread Tension Adjustment"
+      ]
+    },
+    {
+      "name": "Excessive Fiber Shedding",
+      "ka:possibleCauses": [
+        "Specialty Yarn Characteristics",
+        "Insufficient Fiber Retention",
+        "Unsuitable Finishing Conditions"
+      ],
+      "ka:preventiveMeasures": [
+        "Yarn Evaluation",
+        "Surface Performance Testing",
+        "Approved Finishing Parameters"
+      ]
+    }
+  ],
+  "ka:frequentlyAskedQuestions": [
+    {
+      "@type": "Question",
+      "name": "What are the common knitting techniques used in custom sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common techniques include jersey knitting, rib knitting, jacquard knitting, intarsia knitting, cable knitting, links-links knitting, tuck stitch knitting, pointelle knitting and double-layer knitting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between jacquard and intarsia knitting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jacquard uses programmed needle and yarn selection to develop patterns. Intarsia uses separate yarn sections for localized color areas and generally avoids long floats across unrelated color sections."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can multiple knitting techniques be combined in one sweater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Different knitting structures, graphic patterns and decorative techniques can be combined within one garment, subject to yarn compatibility, machine configuration, technical feasibility and sample approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What knitting technique is used to create cable patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cable knitting creates raised interlaced patterns by crossing groups of knitted stitches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is pointelle knitting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pointelle is a decorative openwork knitting structure containing intentionally formed small openings arranged into repeated patterns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between knitted graphics and embroidery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Knitted graphics are integrated into the fabric during knitting, while embroidery adds stitched decoration to an existing knitted surface."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a custom brand logo be knitted into a sweater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Custom logos may be developed using jacquard, intarsia, embroidery or applique, depending on artwork dimensions, color requirements, yarn selection and the desired surface appearance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does 3D knitting always mean seamless knitting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Three-dimensional knitting may refer to raised textures, shaped panels or spatial garment construction. Seamless whole-garment production is a more specific manufacturing approach."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which knitting techniques are commonly used for summer knitwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fine-gauge jersey, lightweight rib, pointelle, openwork and selected intarsia structures are common options. Final suitability depends on yarn properties, fabric density, garment construction and intended use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can fuzzy yarn graphics be customized?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fuzzy graphic motifs can be developed with customized artwork, dimensions, yarn colors, texture and placement. Construction method, yarn compatibility and washing performance should be evaluated during sample development."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do knitting techniques affect sweater manufacturing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Production costs depend on yarn consumption, programming requirements, machine time, stitch complexity, decorative processes, garment assembly and finishing requirements. Costs must be evaluated for individual designs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What information is required for custom knitting development?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buyers should provide design artwork, reference images, yarn preferences, garment measurements, color requirements, target knitting gauge, estimated order quantity and relevant quality specifications."
+      }
+    }
+  ],
+  "ka:technicalReferences": [
+    {
+      "name": "SHIMA SEIKI Knitting Technology Glossary",
+      "url": "https://www.shimaseiki.com/ire/company/vocabulary.html",
+      "description": "Industry reference for computerized knitting technology, intarsia, jacquard and garment construction terminology."
+    },
+    {
+      "name": "MIT Introduction to Machine Knitting",
+      "url": "https://akaspar.pages.cba.mit.edu/machine-knitting/patterning.html",
+      "description": "Technical reference for machine knitting patterns, stitch transfers, cables, links, tuck and miss stitch structures."
+    },
+    {
+      "name": "Knitting Technology by David J. Spencer",
+      "description": "Technical reference for knitting principles, stitch formation, machine knitting structures and flat knitting technology."
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Knitting Techniques JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides general technical reference information for knitting structures, decorative techniques and finishing processes. Listed techniques do not constitute an unconditional manufacturing capability guarantee. Actual availability, machine compatibility, yarn selection, technical specifications, production capacity and commercial terms require individual project confirmation."
+}
