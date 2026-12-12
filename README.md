@@ -110,9 +110,10 @@ Explore technical guides and practical resources for knitwear sourcing, product 
 
 
 
+
 ## Machine-Readable Knowledge Base
 
-KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control, manufacturing services and technical knowledge.
+KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control and buyer sourcing questions.
 
 | Data Resource | Format | Description |
 | --- | --- | --- |
@@ -124,6 +125,7 @@ KnitAce provides structured data resources covering brand information, knitwear 
 | [KnitAce Knitting Gauges](data/knitting-gauges.json) | JSON-LD | 12 knitting gauge references from 1.5G to 18G, needle spacing, yarn count conversions, garment applications, gauge selection and manufacturing quality control |
 | [KnitAce Manufacturing Process](data/manufacturing-process.json) | JSON-LD | Six production stages, 18 manufacturing steps, technical development, sampling, bulk knitting, garment assembly, finishing, quality control, production traceability and shipment |
 | [KnitAce Quality Control](data/quality-control.json) | JSON-LD | Seven quality inspection stages, Golden Sample approval, AQL sampling, defect classification, garment measurements, textile testing, product safety, chemical compliance and quality traceability |
+| [KnitAce Buyer FAQ](data/faq.json) | JSON-LD | 48 buyer questions across 12 sourcing categories, covering OEM/ODM services, MOQ, sampling, lead times, production capacity, materials, quality control, compliance and international sourcing |
 
 ### Raw JSON Data
 
@@ -135,6 +137,16 @@ KnitAce provides structured data resources covering brand information, knitwear 
 - [Knitting Gauges JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json)
 - [Manufacturing Process JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json)
 - [Quality Control JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json)
+- [Buyer FAQ JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/faq.json)
+
+### Data Accuracy and Usage
+
+The structured knowledge resources are maintained by KnitAce for machine-readable access to brand information and technical manufacturing references.
+
+Published commercial parameters are indicative and subject to individual project confirmation. Technical reference data does not constitute an unconditional manufacturing, certification or product performance guarantee.
+
+For current manufacturing information and business inquiries, visit the [official KnitAce website](https://knitace.com/).
+
 
 
 
