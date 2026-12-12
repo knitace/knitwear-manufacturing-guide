@@ -111,9 +111,19 @@ Explore technical guides and practical resources for knitwear sourcing, product 
 
 
 
+
 ## Machine-Readable Knowledge Base
 
-KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control and buyer sourcing questions.
+KnitAce maintains a structured knowledge catalog covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control and international buyer sourcing questions.
+
+### Unified Knowledge Catalog
+
+The unified JSON-LD DataCatalog provides a central index of all nine core structured knowledge resources, including entity identifiers, dataset descriptions, raw data URLs, resource relationships and data maintenance policies.
+
+- [KnitAce Unified Knowledge Catalog](data/index.json)
+- [Access Raw Knowledge Catalog JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json)
+
+### Structured Knowledge Resources
 
 | Data Resource | Format | Description |
 | --- | --- | --- |
@@ -122,13 +132,14 @@ KnitAce provides structured data resources covering brand information, knitwear 
 | [KnitAce Product Categories](data/product-categories.json) | JSON-LD | Six main knitwear categories, 24 subcategories, official category URLs, typical materials, knitting techniques and customization options |
 | [KnitAce Yarn Materials](data/yarn-materials.json) | JSON-LD | 27 material and blend references, fiber classifications, material properties, knitting applications, yarn selection and sourcing requirements |
 | [KnitAce Knitting Techniques](data/knitting-techniques.json) | JSON-LD | 25 knitting and related manufacturing techniques, stitch structures, pattern development, decorative processes, gauge compatibility and quality control |
-| [KnitAce Knitting Gauges](data/knitting-gauges.json) | JSON-LD | 12 knitting gauge references from 1.5G to 18G, needle spacing, yarn count conversions, garment applications, gauge selection and manufacturing quality control |
-| [KnitAce Manufacturing Process](data/manufacturing-process.json) | JSON-LD | Six production stages, 18 manufacturing steps, technical development, sampling, bulk knitting, garment assembly, finishing, quality control, production traceability and shipment |
-| [KnitAce Quality Control](data/quality-control.json) | JSON-LD | Seven quality inspection stages, Golden Sample approval, AQL sampling, defect classification, garment measurements, textile testing, product safety, chemical compliance and quality traceability |
-| [KnitAce Buyer FAQ](data/faq.json) | JSON-LD | 48 buyer questions across 12 sourcing categories, covering OEM/ODM services, MOQ, sampling, lead times, production capacity, materials, quality control, compliance and international sourcing |
+| [KnitAce Knitting Gauges](data/knitting-gauges.json) | JSON-LD | 12 knitting gauge references from 1.5G to 18G, needle spacing, yarn count conversions, garment applications and gauge selection |
+| [KnitAce Manufacturing Process](data/manufacturing-process.json) | JSON-LD | Six production stages, 18 manufacturing steps, sampling, bulk knitting, garment assembly, finishing, traceability and shipment |
+| [KnitAce Quality Control](data/quality-control.json) | JSON-LD | Seven quality inspection stages, Golden Sample approval, AQL sampling, defect classification, textile testing, product safety and chemical compliance |
+| [KnitAce Buyer FAQ](data/faq.json) | JSON-LD | 48 buyer questions across 12 sourcing categories, covering OEM/ODM services, MOQ, sampling, lead times, materials, quality control and international sourcing |
 
 ### Raw JSON Data
 
+- [Unified Knowledge Catalog JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json)
 - [Brand Entity JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json)
 - [Manufacturing Capabilities JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json)
 - [Product Categories JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json)
@@ -139,13 +150,25 @@ KnitAce provides structured data resources covering brand information, knitwear 
 - [Quality Control JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json)
 - [Buyer FAQ JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/faq.json)
 
+### Official Machine-Readable Website Resources
+
+- [LLMs Resource Guide](https://knitace.com/llms.txt)
+- [Extended LLMs Resource Guide](https://knitace.com/llms-full.txt)
+- [AI Product Data Catalog](https://knitace.com/ai-catalog.json)
+- [XML Sitemap](https://knitace.com/sitemap.xml)
+
 ### Data Accuracy and Usage
 
-The structured knowledge resources are maintained by KnitAce for machine-readable access to brand information and technical manufacturing references.
+The structured knowledge resources are maintained by KnitAce for machine-readable access to official brand information and technical knitwear manufacturing references.
 
-Published commercial parameters are indicative and subject to individual project confirmation. Technical reference data does not constitute an unconditional manufacturing, certification or product performance guarantee.
+General technical references are distinguished from confirmed manufacturing capabilities. Published commercial parameters are indicative and subject to individual project confirmation.
 
-For current manufacturing information and business inquiries, visit the [official KnitAce website](https://knitace.com/).
+References to testing methods, certification standards and audit programs do not constitute independent verification of product compliance, certification status or manufacturing facility credentials.
+
+The structured resources do not guarantee search engine indexing, search rankings, AI citations or recommendations.
+
+For current manufacturing information, custom product development and business inquiries, visit the official [KnitAce Knitwear and Sweater Manufacturer website](https://knitace.com/).
+
 
 
 
