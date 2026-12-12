@@ -1,0 +1,1087 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#yarn-materials",
+  "name": "KnitAce Knitwear Yarn Materials Database",
+  "description": "Machine-readable technical knowledge covering yarn materials, fiber classifications, material properties, knitting applications, blended yarns and sourcing requirements for custom knitwear and sweater manufacturing.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/yarn-materials.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@id": "https://knitace.com/#brand"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    }
+  ],
+  "keywords": [
+    "Knitwear Yarn Materials",
+    "Sweater Yarn Materials",
+    "Custom Knitwear Manufacturer",
+    "Wool Sweater Manufacturer",
+    "Merino Wool Knitwear Manufacturer",
+    "Cashmere Sweater Manufacturer",
+    "Cotton Knitwear Manufacturer",
+    "Blended Yarn Knitwear",
+    "Custom Yarn Selection",
+    "OEM Knitwear Manufacturing"
+  ],
+  "ka:materialCount": 27,
+  "ka:materialCategoryCount": 6,
+  "ka:materialCategories": [
+    {
+      "name": "Natural Plant Fibers",
+      "ka:categoryId": "natural-plant-fibers",
+      "ka:materials": [
+        {
+          "ka:materialId": "cotton",
+          "name": "Cotton",
+          "description": "A natural cellulose fiber commonly used in breathable everyday knitwear.",
+          "ka:fiberSource": "Cotton Plant",
+          "ka:properties": [
+            "Moisture Absorption",
+            "Breathability",
+            "Comfortable Hand Feel",
+            "Versatile Dyeability"
+          ],
+          "ka:typicalApplications": [
+            "Cotton Sweaters",
+            "Knitted Polo Shirts",
+            "Sweater Vests",
+            "Knitted Tops",
+            "Children's Knitwear"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Summer",
+            "Autumn"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Cable Knitting",
+            "Jacquard Knitting",
+            "Pointelle Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Dimensional Stability",
+            "Garment Weight",
+            "Colorfastness",
+            "Stretch Recovery"
+          ]
+        },
+        {
+          "ka:materialId": "organic-cotton",
+          "name": "Organic Cotton",
+          "description": "Cotton produced according to applicable organic agricultural requirements.",
+          "ka:baseFiber": "Cotton",
+          "ka:properties": [
+            "Moisture Absorption",
+            "Breathability",
+            "Comfortable Hand Feel"
+          ],
+          "ka:typicalApplications": [
+            "Organic Cotton Sweaters",
+            "Children's Knitwear",
+            "Knitted Tops",
+            "Private Label Knitwear"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Summer",
+            "Autumn"
+          ],
+          "ka:documentationRequirements": [
+            "Organic Material Documentation",
+            "Applicable Certification Verification",
+            "Supply Chain Traceability"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Quality",
+            "Dimensional Stability",
+            "Colorfastness",
+            "Certified Material Availability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Natural Animal Fibers",
+      "ka:categoryId": "natural-animal-fibers",
+      "ka:materials": [
+        {
+          "ka:materialId": "wool",
+          "name": "Wool",
+          "description": "A natural protein fiber obtained from sheep, commonly used in insulating knitted garments.",
+          "ka:fiberSource": "Sheep",
+          "ka:properties": [
+            "Thermal Insulation",
+            "Moisture Management",
+            "Natural Elasticity",
+            "Breathability"
+          ],
+          "ka:typicalApplications": [
+            "Wool Sweaters",
+            "Knitted Cardigans",
+            "Knitted Jackets",
+            "Scarves",
+            "Beanies"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter",
+            "Early Spring"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Cable Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Diameter",
+            "Felting Risk",
+            "Pilling Resistance",
+            "Washing Conditions",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:materialId": "merino-wool",
+          "name": "Merino Wool",
+          "description": "Wool obtained from Merino sheep, available in different fiber fineness grades for apparel applications.",
+          "ka:baseFiber": "Wool",
+          "ka:fiberSource": "Merino Sheep",
+          "ka:properties": [
+            "Soft Hand Feel in Fine Grades",
+            "Temperature Regulation",
+            "Moisture Management",
+            "Natural Elasticity"
+          ],
+          "ka:typicalApplications": [
+            "Merino Wool Sweaters",
+            "Fine-Gauge Knitwear",
+            "Knitted Polo Shirts",
+            "Lightweight Cardigans",
+            "Layering Garments"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Autumn",
+            "Winter"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Fine-Gauge Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Cable Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Micron Specification",
+            "Yarn Count",
+            "Pilling Resistance",
+            "Wash Treatment",
+            "Garment Dimensional Stability"
+          ]
+        },
+        {
+          "ka:materialId": "cashmere",
+          "name": "Cashmere",
+          "description": "A fine animal fiber obtained from the undercoat of cashmere goats.",
+          "ka:fiberSource": "Cashmere Goat",
+          "ka:properties": [
+            "Soft Texture",
+            "Lightweight Warmth",
+            "Fine Fiber Structure",
+            "Soft Garment Drape"
+          ],
+          "ka:typicalApplications": [
+            "Cashmere Sweaters",
+            "Cashmere Cardigans",
+            "Fine-Gauge Knitwear",
+            "Knitted Scarves",
+            "Premium Knitwear Collections"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter",
+            "Early Spring"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Composition Verification",
+            "Fiber Length",
+            "Fiber Diameter",
+            "Pilling Performance",
+            "Specialized Garment Care"
+          ]
+        },
+        {
+          "ka:materialId": "lambswool",
+          "name": "Lambswool",
+          "description": "Wool obtained from young sheep, commonly selected for soft and warm knitted garments.",
+          "ka:baseFiber": "Wool",
+          "ka:properties": [
+            "Soft Texture",
+            "Thermal Insulation",
+            "Natural Elasticity"
+          ],
+          "ka:typicalApplications": [
+            "Lambswool Sweaters",
+            "Cable-Knit Sweaters",
+            "Cardigans",
+            "Scarves",
+            "Beanies"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Fineness",
+            "Pilling Resistance",
+            "Shrinkage",
+            "Washing and Finishing"
+          ]
+        },
+        {
+          "ka:materialId": "mohair",
+          "name": "Mohair",
+          "description": "An animal fiber obtained from Angora goats, commonly associated with lustrous and hairy yarn textures.",
+          "ka:fiberSource": "Angora Goat",
+          "ka:properties": [
+            "Distinctive Hairy Texture",
+            "Natural Luster",
+            "Thermal Insulation",
+            "Lightweight Volume"
+          ],
+          "ka:typicalApplications": [
+            "Mohair Sweaters",
+            "Fuzzy Cardigans",
+            "Textured Knitwear",
+            "Oversized Sweaters",
+            "Fashion Knitwear"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Openwork Knitting",
+            "Textured Knitting",
+            "Loose-Gauge Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Shedding",
+            "Surface Texture",
+            "Yarn Strength",
+            "Garment Care"
+          ]
+        },
+        {
+          "ka:materialId": "alpaca",
+          "name": "Alpaca",
+          "description": "An animal fiber obtained from alpacas, used in warm and textured knitted garments.",
+          "ka:fiberSource": "Alpaca",
+          "ka:properties": [
+            "Thermal Insulation",
+            "Soft Texture in Fine Grades",
+            "Natural Luster",
+            "Garment Drape"
+          ],
+          "ka:typicalApplications": [
+            "Alpaca Sweaters",
+            "Alpaca Cardigans",
+            "Textured Knitwear",
+            "Winter Accessories"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Grade",
+            "Yarn Construction",
+            "Stretch Recovery",
+            "Pilling Performance",
+            "Garment Shape Retention"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Regenerated Cellulosic Fibers",
+      "ka:categoryId": "regenerated-cellulosic-fibers",
+      "ka:materials": [
+        {
+          "ka:materialId": "viscose",
+          "name": "Viscose",
+          "description": "A regenerated cellulose fiber commonly used in knitted garments requiring softness and fluid drape.",
+          "ka:properties": [
+            "Smooth Hand Feel",
+            "Fluid Drape",
+            "Moisture Absorption",
+            "Versatile Color Appearance"
+          ],
+          "ka:typicalApplications": [
+            "Knitted Dresses",
+            "Fine-Gauge Knit Tops",
+            "Knitted Polo Shirts",
+            "Lightweight Cardigans"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Summer",
+            "Early Autumn"
+          ],
+          "ka:technicalConsiderations": [
+            "Wet Strength",
+            "Dimensional Stability",
+            "Garment Elongation",
+            "Washing Conditions"
+          ]
+        },
+        {
+          "ka:materialId": "modal",
+          "name": "Modal",
+          "description": "A regenerated cellulose fiber used in soft knitted garments and blended yarn constructions.",
+          "ka:properties": [
+            "Soft Hand Feel",
+            "Moisture Absorption",
+            "Smooth Texture",
+            "Fluid Drape"
+          ],
+          "ka:typicalApplications": [
+            "Lightweight Knitwear",
+            "Knitted Tops",
+            "Knitted Dresses",
+            "Soft Layering Garments"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Summer",
+            "Autumn"
+          ],
+          "ka:technicalConsiderations": [
+            "Yarn Construction",
+            "Wet Dimensional Stability",
+            "Pilling Resistance",
+            "Stretch Recovery"
+          ]
+        },
+        {
+          "ka:materialId": "lyocell",
+          "name": "Lyocell",
+          "description": "A regenerated cellulose fiber produced through a solvent-based cellulose processing method.",
+          "ka:properties": [
+            "Moisture Absorption",
+            "Smooth Texture",
+            "Fluid Drape",
+            "Good Fiber Strength"
+          ],
+          "ka:typicalApplications": [
+            "Fine-Gauge Knitwear",
+            "Summer Knit Tops",
+            "Knitted Dresses",
+            "Lightweight Sweaters"
+          ],
+          "ka:typicalSeasons": [
+            "Spring",
+            "Summer",
+            "Autumn"
+          ],
+          "ka:technicalConsiderations": [
+            "Surface Fibrillation",
+            "Yarn Blending",
+            "Finishing Conditions",
+            "Dimensional Stability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Synthetic Fibers",
+      "ka:categoryId": "synthetic-fibers",
+      "ka:materials": [
+        {
+          "ka:materialId": "acrylic",
+          "name": "Acrylic",
+          "description": "A synthetic fiber commonly used in versatile sweater yarns and wool-like knitwear constructions.",
+          "ka:properties": [
+            "Lightweight Texture",
+            "Thermal Insulation",
+            "Versatile Color Options",
+            "Cost Flexibility"
+          ],
+          "ka:typicalApplications": [
+            "Acrylic Sweaters",
+            "Christmas Sweaters",
+            "Jacquard Sweaters",
+            "Children's Knitwear",
+            "Pet Sweaters"
+          ],
+          "ka:typicalSeasons": [
+            "Autumn",
+            "Winter",
+            "Early Spring"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Rib Knitting",
+            "Jersey Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Pilling Resistance",
+            "Static Electricity",
+            "Heat Sensitivity",
+            "Garment Care"
+          ]
+        },
+        {
+          "ka:materialId": "polyester",
+          "name": "Polyester",
+          "description": "A synthetic fiber frequently used in blended yarns to modify durability, stability and garment performance.",
+          "ka:properties": [
+            "Durability",
+            "Low Moisture Absorption",
+            "Abrasion Resistance",
+            "Dimensional Stability"
+          ],
+          "ka:typicalApplications": [
+            "Blended Yarn Sweaters",
+            "Uniform Knitwear",
+            "Knitted Jackets",
+            "Fashion Knitwear"
+          ],
+          "ka:typicalSeasons": [
+            "All Seasons Depending on Construction"
+          ],
+          "ka:technicalConsiderations": [
+            "Pilling Performance",
+            "Heat Sensitivity",
+            "Moisture Comfort",
+            "Yarn Structure"
+          ]
+        },
+        {
+          "ka:materialId": "nylon",
+          "name": "Nylon",
+          "alternateName": "Polyamide",
+          "description": "A synthetic fiber frequently incorporated into sweater blends and decorative yarn constructions.",
+          "ka:properties": [
+            "Fiber Strength",
+            "Abrasion Resistance",
+            "Elastic Recovery",
+            "Yarn Reinforcement"
+          ],
+          "ka:typicalApplications": [
+            "Wool-Nylon Blend Sweaters",
+            "Cashmere Blend Knitwear",
+            "Knitted Accessories",
+            "Decorative Fuzzy Knitwear"
+          ],
+          "ka:technicalConsiderations": [
+            "Blend Ratio",
+            "Heat Sensitivity",
+            "Colorfastness",
+            "Garment Hand Feel"
+          ]
+        },
+        {
+          "ka:materialId": "elastane",
+          "name": "Elastane",
+          "alternateName": "Spandex",
+          "description": "A highly extensible synthetic fiber used in selected knitted constructions to improve stretch and recovery.",
+          "ka:properties": [
+            "High Extensibility",
+            "Elastic Recovery",
+            "Fit Adjustment"
+          ],
+          "ka:typicalApplications": [
+            "Fitted Knit Tops",
+            "Bodycon Knitted Dresses",
+            "Ribbed Knitwear",
+            "Stretch Cuffs and Hems"
+          ],
+          "ka:technicalConsiderations": [
+            "Elastane Percentage",
+            "Yarn Feeding Tension",
+            "Heat Exposure",
+            "Stretch Recovery Testing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Specialty Yarns",
+      "ka:categoryId": "specialty-yarns",
+      "description": "Specialty yarn classifications describe yarn construction or appearance rather than independent fiber compositions.",
+      "ka:materials": [
+        {
+          "ka:materialId": "eyelash-yarn",
+          "name": "Eyelash Yarn",
+          "alternateName": "Feather Yarn",
+          "description": "A decorative yarn with projecting strands that create a hairy or feather-like knitted surface.",
+          "ka:possibleFiberCompositions": [
+            "Nylon",
+            "Polyester",
+            "Blended Fibers"
+          ],
+          "ka:properties": [
+            "Hairy Surface",
+            "Decorative Texture",
+            "Visual Volume"
+          ],
+          "ka:typicalApplications": [
+            "Fuzzy Sweaters",
+            "Fuzzy Graphic Sweater Vests",
+            "Decorative Knit Motifs",
+            "Textured Cardigans"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Intarsia Knitting",
+            "Decorative Motif Knitting"
+          ],
+          "ka:technicalConsiderations": [
+            "Fiber Shedding",
+            "Motif Definition",
+            "Yarn Feeding",
+            "Garment Care"
+          ]
+        },
+        {
+          "ka:materialId": "chenille-yarn",
+          "name": "Chenille Yarn",
+          "description": "A pile yarn construction producing a soft, plush knitted surface.",
+          "ka:possibleFiberCompositions": [
+            "Polyester",
+            "Cotton",
+            "Viscose",
+            "Blended Fibers"
+          ],
+          "ka:properties": [
+            "Plush Texture",
+            "Soft Surface",
+            "Visual Thickness"
+          ],
+          "ka:typicalApplications": [
+            "Chenille Sweaters",
+            "Textured Cardigans",
+            "Novelty Knitwear"
+          ],
+          "ka:technicalConsiderations": [
+            "Pile Retention",
+            "Abrasion Resistance",
+            "Garment Weight",
+            "Dimensional Stability"
+          ]
+        },
+        {
+          "ka:materialId": "boucle-yarn",
+          "name": "Boucle Yarn",
+          "description": "A textured yarn incorporating loops or curls to produce an irregular knitted surface.",
+          "ka:possibleFiberCompositions": [
+            "Wool",
+            "Cotton",
+            "Acrylic",
+            "Polyester",
+            "Blended Fibers"
+          ],
+          "ka:properties": [
+            "Looped Texture",
+            "Three-Dimensional Appearance",
+            "Decorative Surface"
+          ],
+          "ka:typicalApplications": [
+            "Boucle Sweaters",
+            "Knitted Jackets",
+            "Textured Cardigans"
+          ],
+          "ka:technicalConsiderations": [
+            "Snagging Resistance",
+            "Loop Stability",
+            "Yarn Feeding",
+            "Pattern Definition"
+          ]
+        },
+        {
+          "ka:materialId": "brushed-yarn",
+          "name": "Brushed Yarn",
+          "description": "Yarn or knitted material processed to create a raised and soft fiber surface.",
+          "ka:possibleFiberCompositions": [
+            "Wool",
+            "Mohair",
+            "Alpaca",
+            "Acrylic",
+            "Blended Fibers"
+          ],
+          "ka:properties": [
+            "Raised Fiber Surface",
+            "Soft Appearance",
+            "Fuzzy Texture"
+          ],
+          "ka:typicalApplications": [
+            "Brushed Sweaters",
+            "Fuzzy Cardigans",
+            "Textured Fashion Knitwear"
+          ],
+          "ka:technicalConsiderations": [
+            "Surface Consistency",
+            "Fiber Shedding",
+            "Brushing Intensity",
+            "Pilling Performance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blended Yarns",
+      "ka:categoryId": "blended-yarns",
+      "description": "Yarn compositions combining two or more fiber types to achieve selected garment properties.",
+      "ka:materials": [
+        {
+          "ka:materialId": "cotton-acrylic-blend",
+          "name": "Cotton Acrylic Blend",
+          "ka:fiberComponents": [
+            "Cotton",
+            "Acrylic"
+          ],
+          "ka:designObjectives": [
+            "Comfort",
+            "Cost Flexibility",
+            "Versatile Texture"
+          ],
+          "ka:typicalApplications": [
+            "Everyday Sweaters",
+            "Cardigans",
+            "Children's Knitwear",
+            "Pet Sweaters"
+          ]
+        },
+        {
+          "ka:materialId": "wool-acrylic-blend",
+          "name": "Wool Acrylic Blend",
+          "ka:fiberComponents": [
+            "Wool",
+            "Acrylic"
+          ],
+          "ka:designObjectives": [
+            "Warmth",
+            "Cost Flexibility",
+            "Garment Versatility"
+          ],
+          "ka:typicalApplications": [
+            "Winter Sweaters",
+            "Jacquard Sweaters",
+            "Uniform Knitwear"
+          ]
+        },
+        {
+          "ka:materialId": "wool-nylon-blend",
+          "name": "Wool Nylon Blend",
+          "ka:fiberComponents": [
+            "Wool",
+            "Nylon"
+          ],
+          "ka:designObjectives": [
+            "Warmth",
+            "Yarn Reinforcement",
+            "Abrasion Resistance"
+          ],
+          "ka:typicalApplications": [
+            "Wool Sweaters",
+            "Cardigans",
+            "Knitted Accessories"
+          ]
+        },
+        {
+          "ka:materialId": "merino-wool-nylon-blend",
+          "name": "Merino Wool Nylon Blend",
+          "ka:fiberComponents": [
+            "Merino Wool",
+            "Nylon"
+          ],
+          "ka:designObjectives": [
+            "Softness",
+            "Yarn Strength",
+            "Garment Durability"
+          ],
+          "ka:typicalApplications": [
+            "Fine-Gauge Sweaters",
+            "Lightweight Knitwear",
+            "Knitted Polo Shirts"
+          ]
+        },
+        {
+          "ka:materialId": "wool-cashmere-blend",
+          "name": "Wool Cashmere Blend",
+          "ka:fiberComponents": [
+            "Wool",
+            "Cashmere"
+          ],
+          "ka:designObjectives": [
+            "Warmth",
+            "Soft Hand Feel",
+            "Cost and Material Flexibility"
+          ],
+          "ka:typicalApplications": [
+            "Cashmere Blend Sweaters",
+            "Cardigans",
+            "Premium Knitwear Collections"
+          ]
+        },
+        {
+          "ka:materialId": "viscose-nylon-blend",
+          "name": "Viscose Nylon Blend",
+          "ka:fiberComponents": [
+            "Viscose",
+            "Nylon"
+          ],
+          "ka:designObjectives": [
+            "Smooth Texture",
+            "Fluid Drape",
+            "Yarn Strength"
+          ],
+          "ka:typicalApplications": [
+            "Knitted Dresses",
+            "Fine-Gauge Knit Tops",
+            "Fitted Knitwear"
+          ]
+        },
+        {
+          "ka:materialId": "mohair-wool-nylon-blend",
+          "name": "Mohair Wool Nylon Blend",
+          "ka:fiberComponents": [
+            "Mohair",
+            "Wool",
+            "Nylon"
+          ],
+          "ka:designObjectives": [
+            "Hairy Texture",
+            "Warmth",
+            "Yarn Reinforcement"
+          ],
+          "ka:typicalApplications": [
+            "Fuzzy Sweaters",
+            "Oversized Cardigans",
+            "Textured Knitwear"
+          ]
+        },
+        {
+          "ka:materialId": "alpaca-wool-blend",
+          "name": "Alpaca Wool Blend",
+          "ka:fiberComponents": [
+            "Alpaca",
+            "Wool"
+          ],
+          "ka:designObjectives": [
+            "Thermal Insulation",
+            "Soft Texture",
+            "Balanced Garment Construction"
+          ],
+          "ka:typicalApplications": [
+            "Winter Sweaters",
+            "Textured Cardigans",
+            "Knitted Scarves"
+          ]
+        }
+      ]
+    }
+  ],
+  "ka:yarnSelectionCriteria": [
+    "Fiber Composition",
+    "Fiber Diameter",
+    "Fiber Length",
+    "Yarn Count",
+    "Yarn Twist",
+    "Yarn Ply",
+    "Yarn Strength",
+    "Knitting Gauge Compatibility",
+    "Garment Weight",
+    "Hand Feel",
+    "Surface Texture",
+    "Elastic Recovery",
+    "Color Requirements",
+    "Dye Lot Consistency",
+    "Pilling Resistance",
+    "Washing Performance",
+    "Dimensional Stability",
+    "Material Availability",
+    "Target Production Cost",
+    "Applicable Product Compliance"
+  ],
+  "ka:yarnCountSystems": [
+    {
+      "name": "Metric Count",
+      "alternateName": "Nm",
+      "description": "An indirect yarn count system expressing length per unit mass, commonly used for sweater yarns."
+    },
+    {
+      "name": "English Cotton Count",
+      "alternateName": "Ne",
+      "description": "An indirect yarn count system traditionally used for cotton yarns."
+    },
+    {
+      "name": "Tex",
+      "description": "A direct linear density system expressing grams per 1000 meters of yarn."
+    },
+    {
+      "name": "Denier",
+      "description": "A direct linear density system expressing grams per 9000 meters of yarn."
+    }
+  ],
+  "ka:gaugeSelection": {
+    "description": "Yarn count, ply, fiber properties, stitch structure and machine configuration collectively determine suitable knitting gauge.",
+    "ka:typicalReferences": [
+      {
+        "ka:gaugeRange": "1.5G-3G",
+        "ka:typicalYarns": [
+          "Chunky Wool Yarns",
+          "Bulky Acrylic Yarns",
+          "Thick Blended Yarns"
+        ]
+      },
+      {
+        "ka:gaugeRange": "5G-7G",
+        "ka:typicalYarns": [
+          "Medium Wool Yarns",
+          "Cotton Blends",
+          "Textured Yarns"
+        ]
+      },
+      {
+        "ka:gaugeRange": "9G-12G",
+        "ka:typicalYarns": [
+          "Cotton Yarns",
+          "Wool Blends",
+          "Acrylic Blends",
+          "Viscose Blends"
+        ]
+      },
+      {
+        "ka:gaugeRange": "14G-18G",
+        "ka:typicalYarns": [
+          "Fine Cotton Yarns",
+          "Fine Merino Wool Yarns",
+          "Fine Viscose Blends",
+          "Fine Cashmere Yarns"
+        ]
+      }
+    ],
+    "ka:technicalPolicy": "Gauge ranges are illustrative technical references. Actual yarn compatibility must be confirmed through machine trials and approved samples."
+  },
+  "ka:responsibleMaterialOptions": {
+    "ka:materialTypes": [
+      "Organic Cotton",
+      "Recycled Cotton",
+      "Recycled Polyester",
+      "Recycled Nylon",
+      "Recycled Wool",
+      "Certified Responsible Wool"
+    ],
+    "ka:documentationReferences": [
+      {
+        "name": "Global Organic Textile Standard",
+        "alternateName": "GOTS",
+        "description": "A textile processing standard for qualifying organic fiber products."
+      },
+      {
+        "name": "Global Recycled Standard",
+        "alternateName": "GRS",
+        "description": "A standard addressing recycled material content, chain of custody and additional processing requirements."
+      },
+      {
+        "name": "Recycled Claim Standard",
+        "alternateName": "RCS",
+        "description": "A standard addressing recycled content verification and chain of custody."
+      },
+      {
+        "name": "Responsible Wool Standard",
+        "alternateName": "RWS",
+        "description": "A standard addressing specified animal welfare, land management and supply chain requirements for wool."
+      },
+      {
+        "name": "OEKO-TEX STANDARD 100",
+        "description": "A certification system for textile products tested against specified harmful substance requirements."
+      }
+    ],
+    "ka:certificationPolicy": "Certification availability, validity, scope, applicable material content and transaction documentation must be verified for each order. Listing a standard does not represent a claim that KnitAce or every supplied material holds that certification."
+  },
+  "ka:qualityTestingOptions": [
+    "Fiber Composition Testing",
+    "Yarn Count Verification",
+    "Colorfastness to Washing",
+    "Colorfastness to Rubbing",
+    "Pilling Resistance",
+    "Dimensional Stability",
+    "Stretch and Recovery",
+    "Yarn Strength Testing",
+    "Garment Appearance After Washing",
+    "Restricted Substances Testing"
+  ],
+  "ka:sourcingRequirements": {
+    "ka:buyerInformation": [
+      "Product Category",
+      "Preferred Fiber Composition",
+      "Required Blend Percentage",
+      "Target Yarn Count",
+      "Target Knitting Gauge",
+      "Target Garment Weight",
+      "Color Specifications",
+      "Surface Texture",
+      "Seasonal Requirements",
+      "Target Price",
+      "Estimated Order Quantity",
+      "Required Testing",
+      "Required Material Certifications"
+    ],
+    "ka:sampleApprovalRequirements": [
+      "Confirmed Yarn Composition",
+      "Approved Yarn Color",
+      "Approved Knitted Swatch",
+      "Approved Garment Sample",
+      "Confirmed Hand Feel",
+      "Approved Garment Measurements",
+      "Confirmed Washing Performance"
+    ]
+  },
+  "ka:customizationOptions": [
+    "Yarn Composition Selection",
+    "Fiber Blend Ratio Selection",
+    "Yarn Count Selection",
+    "Custom Yarn Colors",
+    "Yarn Texture Selection",
+    "Knitting Gauge Selection",
+    "Stitch Structure Development",
+    "Decorative Yarn Application",
+    "Material Performance Evaluation"
+  ],
+  "ka:frequentlyAskedQuestions": [
+    {
+      "@type": "Question",
+      "name": "Which yarn materials are commonly used in custom sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common sweater yarn materials include cotton, wool, merino wool, cashmere, acrylic, viscose, nylon, polyester and blended yarns. Specialty yarns may be selected for specific decorative textures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between wool and merino wool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Merino wool is wool obtained from Merino sheep. Fine Merino wool grades are commonly selected for soft apparel, while wool from different sheep breeds offers a wider range of fiber characteristics."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can sweater yarn compositions be customized?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yarn composition and blend ratios can be selected or developed according to product requirements, subject to yarn availability, minimum order quantities and technical feasibility."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does knitting gauge determine yarn composition?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Knitting gauge is related to machine needle spacing. Suitable yarn selection also depends on yarn count, ply, elasticity, stitch structure and machine configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which yarn materials are suitable for summer knitwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cotton, viscose, modal, lyocell and selected lightweight blends are common options. Fine wool can also be suitable depending on garment construction and intended use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which yarn materials are suitable for winter sweaters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wool, merino wool, cashmere, lambswool, mohair, alpaca, acrylic and selected blended yarns are common options for winter knitwear. Garment warmth depends on both fiber properties and knitted construction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is eyelash yarn used for in knitwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eyelash yarn is a decorative yarn construction used to create hairy textures, fuzzy graphics and raised motifs. Its actual fiber composition must be specified separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can certified or recycled yarn materials be requested?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Certified or recycled yarn options may be evaluated according to supplier availability and order requirements. Relevant certification scope and traceability documentation must be verified before making product claims."
+      }
+    }
+  ],
+  "ka:technicalReferences": [
+    {
+      "name": "Textile Exchange",
+      "url": "https://textileexchange.org/",
+      "description": "Reference for textile fiber classifications, material sourcing and responsible material standards."
+    },
+    {
+      "name": "The Woolmark Company",
+      "url": "https://www.woolmark.com/fibre/",
+      "description": "Reference for wool fiber characteristics, material properties and apparel applications."
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Yarn Materials JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides general technical reference information for knitwear yarn selection and custom manufacturing. Material availability, fiber composition, blend percentages, certification status, yarn performance and knitting compatibility must be confirmed for each individual project. No listed material or standard constitutes an unconditional supply or certification guarantee."
+}
