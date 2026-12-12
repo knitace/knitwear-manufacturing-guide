@@ -1,0 +1,1674 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#quality-control",
+  "name": "KnitAce Knitwear and Sweater Quality Control Database",
+  "description": "Machine-readable technical knowledge covering knitwear manufacturing quality control, incoming material inspection, knitting inspection, garment assembly inspection, Golden Sample approval, AQL sampling inspection, textile performance testing, product safety, chemical compliance, corrective actions and production traceability.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/quality-control.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    },
+    {
+      "@id": "https://knitace.com/#yarn-materials"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-techniques"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-gauges"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-process"
+    }
+  ],
+  "keywords": [
+    "Knitwear Quality Control",
+    "Sweater Manufacturing Quality Control",
+    "Sweater Manufacturer",
+    "Knitwear Manufacturer",
+    "Knitwear Quality Inspection",
+    "AQL Sweater Inspection",
+    "Golden Sample Approval",
+    "Sweater Dimensional Stability",
+    "Knitwear Pilling Resistance",
+    "Textile Colorfastness Testing",
+    "Children's Knitwear Safety",
+    "OEM Knitwear Quality Assurance",
+    "Private Label Knitwear Manufacturing"
+  ],
+  "ka:qualityControlObjectives": [
+    "Approved Sample Consistency",
+    "Material Specification Compliance",
+    "Garment Measurement Accuracy",
+    "Knitting Structure Consistency",
+    "Workmanship Quality",
+    "Product Performance",
+    "Product Safety",
+    "Production Traceability",
+    "Packaging Accuracy",
+    "Buyer Requirement Compliance"
+  ],
+  "ka:qualityControlStageCount": 7,
+  "ka:qualityControlStages": [
+    {
+      "ka:stageId": "incoming-material-qc",
+      "position": 1,
+      "name": "Incoming Material Inspection",
+      "ka:relatedProcessStep": "incoming-material-inspection",
+      "description": "Verify incoming yarns, trims, decorative components and packaging materials against approved production specifications.",
+      "ka:inspectionItems": [
+        "Yarn Supplier Identification",
+        "Fiber Composition Documentation",
+        "Yarn Count and Ply",
+        "Yarn Color Accuracy",
+        "Dye Lot Identification",
+        "Yarn Appearance",
+        "Yarn Contamination",
+        "Yarn Damage",
+        "Material Quantity",
+        "Button Specifications",
+        "Zipper Specifications",
+        "Decorative Component Specifications",
+        "Label Artwork",
+        "Packaging Material Specifications",
+        "Required Compliance Documentation"
+      ],
+      "ka:inspectionMethods": [
+        "Visual Inspection",
+        "Material Documentation Review",
+        "Approved Color Reference Comparison",
+        "Quantity Verification",
+        "Selected Material Testing"
+      ],
+      "ka:acceptanceCriteria": "Materials must conform to approved specifications, agreed tolerances and applicable documentation requirements before release for production.",
+      "ka:records": [
+        "Incoming Material Inspection Report",
+        "Yarn Dye Lot Record",
+        "Supplier Material Declaration",
+        "Material Acceptance Record",
+        "Nonconforming Material Record"
+      ]
+    },
+    {
+      "ka:stageId": "first-off-knitting-qc",
+      "position": 2,
+      "name": "First-Off Knitting Inspection",
+      "ka:relatedProcessStep": "bulk-knitting",
+      "description": "Evaluate initial knitted production components before continuing bulk knitting.",
+      "ka:inspectionItems": [
+        "Approved Knitting Program",
+        "Machine Gauge",
+        "Needle Configuration",
+        "Yarn Allocation",
+        "Stitch Structure",
+        "Stitch Density",
+        "Yarn Tension",
+        "Pattern Dimensions",
+        "Pattern Placement",
+        "Color Combination",
+        "Knitted Panel Measurements",
+        "Surface Texture"
+      ],
+      "ka:inspectionMethods": [
+        "Approved Swatch Comparison",
+        "Approved Sample Comparison",
+        "Panel Measurement",
+        "Visual Pattern Inspection",
+        "Knitting Parameter Verification"
+      ],
+      "ka:acceptanceCriteria": "Initial production components must match the approved construction, pattern, dimensions and applicable material specifications before routine bulk production proceeds.",
+      "ka:records": [
+        "First-Off Inspection Report",
+        "Knitting Program Version",
+        "Machine Parameter Record",
+        "First-Off Approval Record"
+      ]
+    },
+    {
+      "ka:stageId": "knitted-panel-qc",
+      "position": 3,
+      "name": "Knitted Panel Inspection",
+      "ka:relatedProcessStep": "knitted-panel-inspection",
+      "description": "Inspect knitted garment components before linking or assembly to identify defects and specification deviations.",
+      "ka:inspectionItems": [
+        "Dropped Stitches",
+        "Unintended Holes",
+        "Broken Yarn",
+        "Uneven Stitch Density",
+        "Incorrect Jacquard Patterns",
+        "Intarsia Boundary Defects",
+        "Cable Pattern Misalignment",
+        "Excessive Yarn Floats",
+        "Yarn Contamination",
+        "Color Differences",
+        "Panel Dimensions",
+        "Component Identification",
+        "Panel Surface Appearance"
+      ],
+      "ka:inspectionMethods": [
+        "Visual Inspection",
+        "Panel Measurement",
+        "Pattern Comparison",
+        "Component Matching",
+        "Dye Lot Verification"
+      ],
+      "ka:acceptanceCriteria": "Accepted knitted components must meet approved panel specifications and workmanship requirements. Unacceptable components must be segregated for appropriate corrective action.",
+      "ka:records": [
+        "Knitted Panel Inspection Report",
+        "Panel Defect Record",
+        "Reknitting Record",
+        "Corrective Action Record"
+      ]
+    },
+    {
+      "ka:stageId": "garment-assembly-qc",
+      "position": 4,
+      "name": "Garment Assembly Inspection",
+      "ka:relatedProcessStep": "linking-garment-assembly",
+      "description": "Inspect linked or sewn garment components and verify decorative and functional accessories where applicable.",
+      "ka:inspectionItems": [
+        "Linking Stitch Security",
+        "Seam Alignment",
+        "Seam Elasticity",
+        "Shoulder Symmetry",
+        "Sleeve Alignment",
+        "Side Seam Matching",
+        "Neckline Construction",
+        "Collar Attachment",
+        "Cuff and Hem Construction",
+        "Yarn End Security",
+        "Embroidery Placement",
+        "Applique Attachment",
+        "Button Attachment",
+        "Zipper Functionality",
+        "Decorative Component Security"
+      ],
+      "ka:inspectionMethods": [
+        "Visual Workmanship Inspection",
+        "Manual Functional Inspection",
+        "Seam Inspection",
+        "Component Alignment Check",
+        "Specified Attachment Testing"
+      ],
+      "ka:acceptanceCriteria": "Garment assembly and attached components must meet approved construction, functional and workmanship requirements.",
+      "ka:records": [
+        "Garment Assembly Inspection Report",
+        "Linking Defect Record",
+        "Accessory Inspection Record",
+        "Rework and Reinspection Record"
+      ]
+    },
+    {
+      "ka:stageId": "post-wash-qc",
+      "position": 5,
+      "name": "Post-Wash Inspection",
+      "ka:relatedProcessStep": "washing-relaxation",
+      "description": "Evaluate garment dimensions, appearance, hand feel and construction after approved washing, drying and relaxation processes.",
+      "ka:inspectionItems": [
+        "Garment Dimensional Change",
+        "Shrinkage",
+        "Garment Growth",
+        "Garment Shape",
+        "Surface Appearance",
+        "Hand Feel",
+        "Color Appearance",
+        "Color Migration",
+        "Felting",
+        "Excessive Fiber Shedding",
+        "Surface Pilling",
+        "Seam Distortion",
+        "Decorative Component Stability",
+        "Rib Recovery"
+      ],
+      "ka:controlledParameters": [
+        "Water Temperature",
+        "Washing Duration",
+        "Washing Agent",
+        "Mechanical Agitation",
+        "Drying Temperature",
+        "Drying Method",
+        "Garment Relaxation Time"
+      ],
+      "ka:inspectionMethods": [
+        "Pre-Wash and Post-Wash Measurement",
+        "Approved Sample Comparison",
+        "Visual Appearance Inspection",
+        "Hand Feel Evaluation",
+        "Specified Washing Performance Testing"
+      ],
+      "ka:acceptanceCriteria": "Finished garment dimensions, appearance and washing performance must satisfy agreed product specifications and test requirements.",
+      "ka:records": [
+        "Washing Parameter Record",
+        "Post-Wash Inspection Report",
+        "Dimensional Change Record",
+        "Washing Performance Test Report"
+      ]
+    },
+    {
+      "ka:stageId": "final-garment-qc",
+      "position": 6,
+      "name": "Final Garment Inspection",
+      "ka:relatedProcessStep": "final-quality-inspection",
+      "description": "Evaluate finished garments against approved samples, measurement specifications, workmanship standards and buyer quality requirements.",
+      "ka:inspectionItems": [
+        "Finished Garment Measurements",
+        "Measurement Tolerances",
+        "Garment Weight Where Specified",
+        "Garment Fit Where Required",
+        "Overall Appearance",
+        "Color Consistency",
+        "Pattern Accuracy",
+        "Stitch Consistency",
+        "Seam Workmanship",
+        "Garment Symmetry",
+        "Surface Defects",
+        "Button Security",
+        "Zipper Functionality",
+        "Decoration Accuracy",
+        "Label Accuracy",
+        "Applicable Safety Requirements"
+      ],
+      "ka:inspectionMethods": [
+        "Visual Inspection",
+        "Measurement Inspection",
+        "Functional Inspection",
+        "Golden Sample Comparison",
+        "Agreed Random Sampling Inspection",
+        "Required Laboratory Testing"
+      ],
+      "ka:acceptanceCriteria": "Finished garments must satisfy approved product specifications and agreed quality acceptance criteria. Sampling inspection results must be evaluated using the selected inspection plan.",
+      "ka:records": [
+        "Final Garment Inspection Report",
+        "Measurement Inspection Report",
+        "Defect Classification Record",
+        "AQL Inspection Report Where Applicable",
+        "Laboratory Test Reports Where Required",
+        "Finished Product Release Record"
+      ]
+    },
+    {
+      "ka:stageId": "packaging-shipment-qc",
+      "position": 7,
+      "name": "Packaging and Shipment Inspection",
+      "ka:relatedProcessStep": "packaging-shipment-preparation",
+      "description": "Verify garment labeling, packaging, carton quantities and shipment readiness against approved buyer instructions.",
+      "ka:inspectionItems": [
+        "Brand Label Accuracy",
+        "Fiber Composition Label Accuracy",
+        "Care Label Accuracy",
+        "Size Label Accuracy",
+        "Country of Origin Marking",
+        "Hangtag Accuracy",
+        "Barcode Accuracy",
+        "Garment Folding",
+        "Individual Packaging",
+        "Size and Color Assortment",
+        "Carton Quantity",
+        "Carton Condition",
+        "Shipping Marks",
+        "Packing List Accuracy",
+        "Order Quantity Reconciliation"
+      ],
+      "ka:inspectionMethods": [
+        "Visual Packaging Inspection",
+        "Label Verification",
+        "Barcode Scanning Where Required",
+        "Quantity Verification",
+        "Carton Inspection",
+        "Shipping Document Review"
+      ],
+      "ka:acceptanceCriteria": "Packaging, labeling, order quantities and relevant shipping information must meet agreed buyer instructions and applicable market requirements.",
+      "ka:records": [
+        "Packaging Inspection Report",
+        "Carton Quantity Record",
+        "Final Packing List",
+        "Shipment Release Record"
+      ]
+    }
+  ],
+  "ka:goldenSampleSystem": {
+    "name": "Golden Sample and Pre-Production Approval",
+    "alternateName": [
+      "Approved Reference Sample",
+      "Approved Pre-Production Sample",
+      "Sealed Sample"
+    ],
+    "description": "An approved physical garment sample used as a reference for bulk production and quality inspection, together with the latest approved technical specifications.",
+    "ka:approvalRequirements": [
+      "Approved Garment Design",
+      "Approved Yarn Composition",
+      "Approved Yarn Color",
+      "Approved Knitting Gauge",
+      "Approved Knitting Structure",
+      "Approved Garment Measurements",
+      "Approved Fit and Silhouette",
+      "Approved Pattern Placement",
+      "Approved Garment Construction",
+      "Approved Garment Weight Where Specified",
+      "Approved Hand Feel",
+      "Approved Washing and Finishing",
+      "Approved Decorations",
+      "Approved Trims and Accessories",
+      "Approved Branding Details"
+    ],
+    "ka:referenceDocuments": [
+      "Approved Technical Pack",
+      "Measurement Specification",
+      "Measurement Tolerance Chart",
+      "Approved Color References",
+      "Material Specification",
+      "Sample Approval Comments",
+      "Quality Acceptance Criteria",
+      "Packaging Instructions"
+    ],
+    "ka:changeControl": [
+      "Identify Proposed Specification Change",
+      "Evaluate Technical and Quality Impact",
+      "Obtain Required Buyer Approval",
+      "Update Production Documentation",
+      "Communicate Approved Revision",
+      "Verify Revised Production Output"
+    ],
+    "ka:technicalPolicy": "The approved sample and current written specifications must be used together. Any conflict or proposed material, construction or finishing change requires clarification and appropriate approval before implementation."
+  },
+  "ka:aqlInspection": {
+    "name": "Acceptance Quality Limit Sampling Inspection",
+    "alternateName": "AQL Inspection",
+    "description": "A statistical lot acceptance method used to evaluate a selected sample against defined inspection criteria.",
+    "ka:referenceStandards": [
+      {
+        "name": "ISO 2859-1:2026",
+        "description": "Attribute inspection sampling schemes for lot-by-lot acceptance decisions."
+      },
+      {
+        "name": "ANSI/ASQ Z1.4",
+        "description": "Alternative attribute sampling reference when specified by the buyer."
+      }
+    ],
+    "ka:illustrativeInspectionConfiguration": {
+      "ka:inspectionLevel": "General Inspection Level II",
+      "ka:inspectionSeverity": "Normal Inspection",
+      "ka:samplingPlanType": "Single Sampling",
+      "ka:criticalDefectPolicy": "Zero critical defects observed in the inspected sample, with additional controls where required.",
+      "ka:majorDefectAQL": 2.5,
+      "ka:minorDefectAQL": 4.0,
+      "ka:confirmationRequired": true
+    },
+    "ka:inspectionPlanningInputs": [
+      "Applicable Sampling Standard and Edition",
+      "Inspection Lot Definition",
+      "Lot Size",
+      "Inspection Level",
+      "Inspection Severity",
+      "Sampling Plan Type",
+      "Defect Classification",
+      "Applicable AQL Values",
+      "Counting Method",
+      "Acceptance and Rejection Numbers"
+    ],
+    "ka:inspectionWorkflow": [
+      {
+        "position": 1,
+        "name": "Define Inspection Lot"
+      },
+      {
+        "position": 2,
+        "name": "Confirm Sampling Standard and Inspection Level"
+      },
+      {
+        "position": 3,
+        "name": "Determine Sample Size and Acceptance Criteria"
+      },
+      {
+        "position": 4,
+        "name": "Select Representative Random Samples"
+      },
+      {
+        "position": 5,
+        "name": "Inspect Selected Garments"
+      },
+      {
+        "position": 6,
+        "name": "Classify and Count Nonconformities or Nonconforming Units"
+      },
+      {
+        "position": 7,
+        "name": "Evaluate Results Against the Sampling Plan"
+      },
+      {
+        "position": 8,
+        "name": "Document Lot Acceptance or Non-Acceptance"
+      },
+      {
+        "position": 9,
+        "name": "Arrange Corrective Action Where Required"
+      }
+    ],
+    "ka:inspectionResults": [
+      {
+        "name": "Accepted",
+        "description": "Inspection results satisfy the acceptance criteria of the agreed sampling plan."
+      },
+      {
+        "name": "Not Accepted",
+        "description": "Inspection results fail the agreed acceptance criteria and require appropriate disposition."
+      }
+    ],
+    "ka:limitations": [
+      "AQL is not the permitted defective percentage for every individual lot.",
+      "An accepted lot may still contain nonconforming garments.",
+      "Sampling inspection does not guarantee that every garment is defect-free.",
+      "Sample size and acceptance numbers depend on the selected sampling plan.",
+      "Product safety and mandatory compliance requirements are not replaced by AQL inspection.",
+      "Repeated inspection must not be used simply to obtain a passing result without appropriate corrective action."
+    ],
+    "ka:technicalPolicy": "The listed AQL 2.5 major and AQL 4.0 minor configuration is an illustrative commercial inspection arrangement. The actual sampling standard, edition, inspection level, counting method, defect classification and acceptance criteria must be agreed for each order."
+  },
+  "ka:defectClassification": [
+    {
+      "ka:defectClassId": "critical",
+      "name": "Critical Defect",
+      "description": "A nonconformity that creates an unacceptable safety risk or violates an applicable mandatory safety requirement.",
+      "ka:illustrativeExamples": [
+        "Broken Needle Fragment in a Garment",
+        "Hazardous Sharp Metal Component",
+        "Prohibited Children's Garment Drawstring Configuration",
+        "Confirmed Violation of an Applicable Mandatory Chemical Restriction",
+        "Dangerously Detached Component Presenting an Applicable Safety Hazard"
+      ],
+      "ka:recommendedDisposition": [
+        "Immediately Segregate Affected Products",
+        "Suspend Release of Affected Products",
+        "Investigate Root Cause and Affected Scope",
+        "Perform Required Safety Verification",
+        "Obtain Authorized Disposition Before Release"
+      ]
+    },
+    {
+      "ka:defectClassId": "major",
+      "name": "Major Defect",
+      "description": "A significant nonconformity likely to affect garment function, fit, appearance, intended use or commercial acceptability.",
+      "ka:illustrativeExamples": [
+        "Unintended Visible Hole",
+        "Significant Dropped Stitch Defect",
+        "Open or Failed Seam",
+        "Nonfunctional Zipper",
+        "Incorrect Garment Size",
+        "Significant Measurement Deviation",
+        "Incorrect Main Yarn Color",
+        "Incorrect Jacquard Artwork",
+        "Significant Pattern Misalignment",
+        "Incorrect Fiber Composition",
+        "Incorrect Main Brand Label",
+        "Severe Garment Distortion",
+        "Significant Visible Stain"
+      ],
+      "ka:recommendedDisposition": [
+        "Segregate Nonconforming Garments",
+        "Evaluate Repair or Replacement",
+        "Investigate Production Cause",
+        "Reinspect Corrected Products",
+        "Evaluate Lot Acceptance Under the Agreed Plan"
+      ]
+    },
+    {
+      "ka:defectClassId": "minor",
+      "name": "Minor Defect",
+      "description": "A limited workmanship or appearance deviation that does not materially affect intended use or functional performance, subject to buyer criteria.",
+      "ka:illustrativeExamples": [
+        "Small Removable Loose Thread",
+        "Slight Nonfunctional Stitch Irregularity",
+        "Minor Cosmetic Variation Outside Approved Appearance Criteria",
+        "Minor Nonfunctional Packaging Appearance Defect",
+        "Minor Decorative Alignment Deviation Without Functional Impact"
+      ],
+      "ka:recommendedDisposition": [
+        "Record Observed Defects",
+        "Correct Eligible Workmanship Defects",
+        "Reinspect Where Required",
+        "Evaluate Lot Acceptance Under the Agreed Plan"
+      ]
+    }
+  ],
+  "ka:defectClassificationPolicy": "Defect examples are illustrative. Classification depends on location, severity, product type, intended user, applicable safety requirements and buyer-approved defect criteria. A defect may require a higher classification when safety or functionality is affected.",
+  "ka:garmentMeasurementControl": {
+    "name": "Knitted Garment Measurement and Tolerance Control",
+    "description": "Measure finished garments using agreed points of measurement, measurement methods, conditioning requirements and approved tolerances.",
+    "ka:measurementPoints": [
+      "Body Length",
+      "Chest Width",
+      "Shoulder Width",
+      "Sleeve Length",
+      "Across Back Width",
+      "Armhole Depth",
+      "Upper Sleeve Width",
+      "Cuff Width",
+      "Hem Width",
+      "Neck Width",
+      "Front Neck Drop",
+      "Back Neck Drop",
+      "Collar Height",
+      "Placket Length",
+      "Pocket Position",
+      "Garment Weight Where Specified"
+    ],
+    "ka:measurementRequirements": [
+      "Use Approved Measurement Diagram",
+      "Identify Correct Size Specification",
+      "Condition and Relax Garment as Specified",
+      "Lay Garment Flat Without Unspecified Stretching",
+      "Use Suitable Measuring Equipment",
+      "Follow Agreed Measurement Method",
+      "Record Actual Measurements",
+      "Compare Results with Approved Tolerances"
+    ],
+    "ka:illustrativeToleranceExamples": [
+      {
+        "name": "Body Length",
+        "ka:nominalMeasurementCm": 65,
+        "ka:negativeToleranceCm": 1,
+        "ka:positiveToleranceCm": 1,
+        "ka:illustrativeMinimumCm": 64,
+        "ka:illustrativeMaximumCm": 66
+      },
+      {
+        "name": "Chest Width",
+        "ka:nominalMeasurementCm": 52,
+        "ka:negativeToleranceCm": 1,
+        "ka:positiveToleranceCm": 1,
+        "ka:illustrativeMinimumCm": 51,
+        "ka:illustrativeMaximumCm": 53
+      },
+      {
+        "name": "Sleeve Length",
+        "ka:nominalMeasurementCm": 60,
+        "ka:negativeToleranceCm": 1,
+        "ka:positiveToleranceCm": 1,
+        "ka:illustrativeMinimumCm": 59,
+        "ka:illustrativeMaximumCm": 61
+      },
+      {
+        "name": "Neck Width",
+        "ka:nominalMeasurementCm": 18,
+        "ka:negativeToleranceCm": 0.5,
+        "ka:positiveToleranceCm": 0.5,
+        "ka:illustrativeMinimumCm": 17.5,
+        "ka:illustrativeMaximumCm": 18.5
+      }
+    ],
+    "ka:technicalPolicy": "Measurement tolerances are product-specific. The examples are calculation references rather than universal industry tolerances or guaranteed KnitAce production specifications."
+  },
+  "ka:dimensionalStability": {
+    "name": "Dimensional Stability and Shrinkage Control",
+    "description": "Evaluate dimensional changes after specified washing, drying, relaxation or other agreed care procedures.",
+    "ka:referenceStandards": [
+      "ISO 3759",
+      "ISO 6330",
+      "ISO 5077",
+      "AATCC TM135",
+      "AATCC TM150"
+    ],
+    "ka:calculationFormula": "Dimensional Change (%) = ((Final Dimension - Initial Dimension) / Initial Dimension) * 100",
+    "ka:shrinkageFormula": "Shrinkage (%) = ((Initial Dimension - Final Dimension) / Initial Dimension) * 100",
+    "ka:calculationExamples": [
+      {
+        "name": "Body Length Shrinkage Example",
+        "ka:initialDimensionCm": 65,
+        "ka:finalDimensionCm": 63.05,
+        "ka:dimensionalChangePercent": -3,
+        "ka:shrinkagePercent": 3
+      },
+      {
+        "name": "Chest Width Growth Example",
+        "ka:initialDimensionCm": 50,
+        "ka:finalDimensionCm": 51,
+        "ka:dimensionalChangePercent": 2,
+        "ka:description": "Positive dimensional change indicates growth under the stated calculation convention."
+      }
+    ],
+    "ka:influencingFactors": [
+      "Fiber Composition",
+      "Yarn Construction",
+      "Knitting Gauge",
+      "Stitch Density",
+      "Knitting Structure",
+      "Garment Construction",
+      "Washing Temperature",
+      "Mechanical Agitation",
+      "Drying Method",
+      "Fabric Relaxation",
+      "Finishing Conditions"
+    ],
+    "ka:preventiveMeasures": [
+      "Evaluate Yarn Compatibility",
+      "Develop Representative Knitted Swatches",
+      "Conduct Required Washing Trials",
+      "Approve Finished Garment Measurements",
+      "Control Bulk Washing Parameters",
+      "Verify Finished Production Dimensions"
+    ],
+    "ka:technicalPolicy": "Permitted shrinkage, growth, washing cycles, care procedures and evaluation methods must be specified for the individual product. No universal shrinkage limit applies to all knitted garments."
+  },
+  "ka:textilePerformanceTests": [
+    {
+      "ka:testId": "fiber-composition",
+      "name": "Fiber Composition Testing",
+      "description": "Identify textile fiber types and determine applicable fiber blend proportions using suitable analytical methods.",
+      "ka:referenceMethods": [
+        "ISO 1833 Series"
+      ],
+      "ka:applicableMaterials": [
+        "Cotton",
+        "Wool",
+        "Cashmere",
+        "Acrylic",
+        "Viscose",
+        "Nylon",
+        "Polyester",
+        "Blended Yarns"
+      ],
+      "ka:evaluationCriteria": [
+        "Declared Fiber Composition",
+        "Applicable Labeling Requirements",
+        "Agreed Material Specifications"
+      ]
+    },
+    {
+      "ka:testId": "dimensional-change",
+      "name": "Dimensional Change After Washing",
+      "description": "Measure garment or fabric shrinkage and growth after specified washing and drying procedures.",
+      "ka:referenceMethods": [
+        "ISO 3759",
+        "ISO 6330",
+        "ISO 5077",
+        "AATCC TM135",
+        "AATCC TM150"
+      ],
+      "ka:evaluationCriteria": [
+        "Lengthwise Dimensional Change",
+        "Widthwise Dimensional Change",
+        "Specified Care Procedure",
+        "Agreed Dimensional Stability Requirements"
+      ]
+    },
+    {
+      "ka:testId": "pilling-resistance",
+      "name": "Pilling Resistance Testing",
+      "description": "Evaluate a knitted material's tendency to develop surface pills, fuzzing or related surface changes under specified test conditions.",
+      "ka:referenceMethods": [
+        "ISO 12945-1",
+        "ISO 12945-2",
+        "ASTM D4970"
+      ],
+      "ka:evaluationCriteria": [
+        "Pilling Grade",
+        "Specified Test Cycles",
+        "Surface Appearance",
+        "Agreed Acceptance Grade"
+      ],
+      "ka:technicalPolicy": "Results from different pilling methods or test durations are not automatically equivalent."
+    },
+    {
+      "ka:testId": "colorfastness-washing",
+      "name": "Colorfastness to Washing",
+      "description": "Evaluate color change and staining of adjacent materials under specified laundering conditions.",
+      "ka:referenceMethods": [
+        "ISO 105-C06",
+        "AATCC TM61"
+      ],
+      "ka:evaluationCriteria": [
+        "Color Change",
+        "Staining of Adjacent Materials",
+        "Specified Laundering Conditions"
+      ]
+    },
+    {
+      "ka:testId": "colorfastness-rubbing",
+      "name": "Colorfastness to Rubbing",
+      "alternateName": "Crocking Resistance",
+      "description": "Evaluate color transfer from textile materials during specified rubbing conditions.",
+      "ka:referenceMethods": [
+        "ISO 105-X12",
+        "AATCC TM8"
+      ],
+      "ka:evaluationCriteria": [
+        "Dry Rubbing Colorfastness",
+        "Wet Rubbing Colorfastness",
+        "Agreed Staining Grade"
+      ]
+    },
+    {
+      "ka:testId": "colorfastness-perspiration",
+      "name": "Colorfastness to Perspiration",
+      "description": "Evaluate color change and staining under specified artificial perspiration conditions.",
+      "ka:referenceMethods": [
+        "ISO 105-E04",
+        "AATCC TM15"
+      ],
+      "ka:evaluationCriteria": [
+        "Color Change",
+        "Adjacent Material Staining",
+        "Applicable Test Conditions"
+      ]
+    },
+    {
+      "ka:testId": "colorfastness-light",
+      "name": "Colorfastness to Light",
+      "description": "Evaluate textile color resistance to specified light exposure.",
+      "ka:referenceMethods": [
+        "ISO 105-B02",
+        "AATCC TM16.3"
+      ],
+      "ka:evaluationCriteria": [
+        "Color Change",
+        "Specified Exposure Conditions",
+        "Agreed Acceptance Grade"
+      ]
+    },
+    {
+      "ka:testId": "bursting-strength",
+      "name": "Bursting Strength Testing",
+      "description": "Evaluate fabric resistance to multidirectional pressure using a suitable bursting strength test.",
+      "ka:referenceMethods": [
+        "ISO 13938-1",
+        "ISO 13938-2",
+        "ASTM D3786"
+      ],
+      "ka:evaluationCriteria": [
+        "Measured Bursting Strength",
+        "Fabric Construction",
+        "Specified Test Conditions",
+        "Agreed Minimum Performance"
+      ]
+    },
+    {
+      "ka:testId": "seam-strength",
+      "name": "Seam and Linking Strength Evaluation",
+      "description": "Evaluate the security and mechanical performance of linked or sewn garment seams.",
+      "ka:referenceMethods": [
+        "Buyer-Specified Seam Test Method",
+        "Laboratory-Selected Applicable Seam Strength Method"
+      ],
+      "ka:evaluationCriteria": [
+        "Seam Failure Force Where Specified",
+        "Seam Opening",
+        "Linking Stitch Security",
+        "Seam Elasticity",
+        "Failure Mode"
+      ]
+    },
+    {
+      "ka:testId": "stretch-recovery",
+      "name": "Stretch and Recovery Testing",
+      "description": "Evaluate knitted fabric extension and recovery under specified loading and relaxation conditions.",
+      "ka:referenceMethods": [
+        "ASTM D2594 Where Applicable",
+        "Buyer-Specified Stretch and Recovery Method"
+      ],
+      "ka:evaluationCriteria": [
+        "Fabric Extension",
+        "Residual Growth",
+        "Elastic Recovery",
+        "Specified Loading Conditions"
+      ]
+    },
+    {
+      "ka:testId": "attachment-security",
+      "name": "Button and Decorative Attachment Security",
+      "description": "Evaluate whether attached components satisfy specified mechanical security and applicable product safety requirements.",
+      "ka:referenceMethods": [
+        "Applicable Product Safety Test Method",
+        "Buyer-Specified Attachment Strength Method"
+      ],
+      "ka:evaluationCriteria": [
+        "Attachment Security",
+        "Component Detachment",
+        "Applied Force Where Specified",
+        "Applicable Age and Safety Requirements"
+      ]
+    },
+    {
+      "ka:testId": "zipper-functionality",
+      "name": "Zipper Functionality and Durability",
+      "description": "Evaluate zipper operation, component security and durability according to the intended garment application.",
+      "ka:evaluationCriteria": [
+        "Opening and Closing Operation",
+        "Slider Function",
+        "Zipper Attachment",
+        "Top and Bottom Stop Security",
+        "Specified Strength and Durability Requirements"
+      ]
+    },
+    {
+      "ka:testId": "abrasion-resistance",
+      "name": "Abrasion Resistance Testing",
+      "description": "Evaluate fabric resistance to surface wear under specified abrasion conditions.",
+      "ka:referenceMethods": [
+        "ISO 12947 Series"
+      ],
+      "ka:evaluationCriteria": [
+        "Specified Abrasion Cycles",
+        "Fabric Breakdown",
+        "Surface Appearance",
+        "Agreed Performance Requirements"
+      ]
+    },
+    {
+      "ka:testId": "appearance-after-washing",
+      "name": "Garment Appearance After Washing",
+      "description": "Evaluate overall garment appearance following agreed care procedures.",
+      "ka:evaluationCriteria": [
+        "Garment Shape",
+        "Seam Distortion",
+        "Surface Texture",
+        "Pilling and Fuzzing",
+        "Color Appearance",
+        "Decoration Stability",
+        "Accessory Functionality"
+      ]
+    }
+  ],
+  "ka:testMethodPolicy": "Test methods listed in this dataset are technical references. The laboratory and buyer must confirm method applicability, current or contractually required editions, specimen preparation, test conditions, performance limits and reporting requirements. Listing a method does not represent a verified laboratory test result.",
+  "ka:childrensKnitwearSafety": {
+    "name": "Children's Knitwear Quality and Product Safety",
+    "description": "Additional product risk evaluation for knitted garments intended for children, taking account of age group, garment construction, attached components and applicable destination market requirements.",
+    "ka:safetyConsiderations": [
+      {
+        "name": "Button and Trim Attachment",
+        "description": "Evaluate component attachment security and potential detachment hazards according to the intended age group and applicable requirements."
+      },
+      {
+        "name": "Drawstrings and Cords",
+        "description": "Evaluate cord placement, length, construction and entanglement hazards under relevant product safety requirements."
+      },
+      {
+        "name": "Sharp Points and Edges",
+        "description": "Identify potentially hazardous sharp components or damaged accessories."
+      },
+      {
+        "name": "Broken Needle Control",
+        "description": "Establish appropriate procedures for broken needles, metal fragments, affected production segregation and verification."
+      },
+      {
+        "name": "Small Decorative Components",
+        "description": "Evaluate beads, sequins, patches and other small components for applicable age-related hazards."
+      },
+      {
+        "name": "Chemical Safety",
+        "description": "Review applicable restrictions affecting fibers, dyes, coatings, prints, trims and other product components."
+      },
+      {
+        "name": "Flammability",
+        "description": "Determine applicable clothing or sleepwear flammability requirements according to product type and destination market."
+      },
+      {
+        "name": "Labeling and Traceability",
+        "description": "Verify required product identification, care information, fiber composition and applicable traceability labeling."
+      }
+    ],
+    "ka:marketReferenceExamples": [
+      {
+        "name": "United States Consumer Product Safety Commission",
+        "alternateName": "CPSC",
+        "url": "https://www.cpsc.gov/FAQ/Clothing"
+      },
+      {
+        "name": "United States Consumer Product Safety Improvement Act",
+        "alternateName": "CPSIA",
+        "description": "Relevant children's product safety requirements depend on the product and applicable safety rules."
+      },
+      {
+        "name": "European General Product Safety Regulation",
+        "alternateName": "GPSR",
+        "description": "Relevant general product safety obligations for consumer products supplied to the European Union."
+      },
+      {
+        "name": "EN 14682",
+        "description": "Technical reference concerning cords and drawstrings on children's clothing, where applicable."
+      }
+    ],
+    "ka:technicalPolicy": "Children's product requirements must be evaluated by destination market, intended age group, garment category and actual component materials. No fixed attachment strength or universal safety test package is assumed."
+  },
+  "ka:chemicalAndMaterialCompliance": {
+    "name": "Restricted Substances and Material Compliance",
+    "description": "Evaluate chemical compliance risks across yarns, dyes, processing agents, coatings, decorative components, accessories and relevant packaging materials.",
+    "ka:componentScope": [
+      "Textile Fibers",
+      "Yarns",
+      "Dyes and Colorants",
+      "Washing and Finishing Agents",
+      "Printed Decorations",
+      "Embroidered Components",
+      "Applique Materials",
+      "Plastic Components",
+      "Rubber Components",
+      "Metal Components",
+      "Buttons",
+      "Zippers",
+      "Coatings",
+      "Adhesives",
+      "Labels",
+      "Packaging Materials"
+    ],
+    "ka:potentialRiskSubstances": [
+      "Restricted Azo Colorants",
+      "Formaldehyde",
+      "Restricted Heavy Metals",
+      "Lead",
+      "Cadmium",
+      "Restricted Phthalates",
+      "Nickel Release from Relevant Metal Components",
+      "Restricted Flame Retardants",
+      "Restricted Chlorinated Paraffins",
+      "Selected PFAS Where Regulated",
+      "Other Substances Listed in Applicable Regulations or Buyer Restricted Substances Lists"
+    ],
+    "ka:complianceReferences": [
+      {
+        "name": "REACH",
+        "description": "European Union chemical regulatory framework requiring product-specific assessment of applicable restrictions and other obligations."
+      },
+      {
+        "name": "Restricted Substances List",
+        "alternateName": "RSL",
+        "description": "Buyer or industry requirements addressing specified restricted substances in finished products and components."
+      },
+      {
+        "name": "Manufacturing Restricted Substances List",
+        "alternateName": "MRSL",
+        "description": "Requirements addressing specified chemical substances used in manufacturing processes."
+      },
+      {
+        "name": "OEKO-TEX STANDARD 100",
+        "description": "A textile product certification framework addressing specified harmful substance requirements."
+      },
+      {
+        "name": "Global Recycled Standard",
+        "alternateName": "GRS",
+        "description": "A recycled material and chain-of-custody standard with additional applicable processing requirements."
+      }
+    ],
+    "ka:recommendedComplianceWorkflow": [
+      "Identify Destination Market",
+      "Identify Applicable Product Requirements",
+      "Review Buyer Restricted Substances List",
+      "Identify Materials and Components",
+      "Evaluate Material-Specific Chemical Risks",
+      "Request Relevant Supplier Declarations",
+      "Review Available Test Reports",
+      "Arrange Additional Testing Where Required",
+      "Resolve Identified Nonconformities",
+      "Maintain Applicable Compliance Records"
+    ],
+    "ka:documentationOptions": [
+      "Material Composition Declaration",
+      "Supplier Restricted Substances Declaration",
+      "Safety Data Sheet Where Applicable",
+      "Laboratory Test Report",
+      "Applicable Material Certificate",
+      "Chain-of-Custody Documentation",
+      "Transaction Certificate Where Applicable",
+      "Product Compliance Declaration Where Required"
+    ],
+    "ka:technicalPolicy": "Chemical restrictions, concentration limits, exemptions and effective dates vary by jurisdiction, material and product type. Current legal requirements must be verified before production release. The listed substances are risk-screening references, not claims that they are present in KnitAce products."
+  },
+  "ka:brokenNeedleControl": {
+    "name": "Broken Needle and Metal Contamination Control",
+    "description": "Procedures intended to identify and manage broken needles or potentially hazardous metal contamination during textile production.",
+    "ka:recommendedProcedures": [
+      "Record Broken Needle Incidents",
+      "Stop Affected Production Where Required",
+      "Identify Affected Garments and Components",
+      "Attempt Recovery of Broken Needle Fragments",
+      "Segregate Potentially Affected Products",
+      "Conduct Appropriate Verification",
+      "Document Investigation Results",
+      "Authorize Product Release Only After Risk Resolution"
+    ],
+    "ka:technicalPolicy": "Metal detection requirements, equipment sensitivity, test procedures and handling of garments with metal accessories must follow the applicable product risk assessment and buyer requirements."
+  },
+  "ka:nonconformingProductControl": {
+    "name": "Nonconforming Product Management",
+    "description": "Identify, segregate, evaluate and appropriately resolve products or materials that do not meet approved requirements.",
+    "ka:workflow": [
+      {
+        "position": 1,
+        "name": "Identify Nonconformity"
+      },
+      {
+        "position": 2,
+        "name": "Record Defect and Affected Scope"
+      },
+      {
+        "position": 3,
+        "name": "Segregate Affected Materials or Garments"
+      },
+      {
+        "position": 4,
+        "name": "Evaluate Defect Severity"
+      },
+      {
+        "position": 5,
+        "name": "Determine Authorized Disposition"
+      },
+      {
+        "position": 6,
+        "name": "Perform Approved Corrective Action"
+      },
+      {
+        "position": 7,
+        "name": "Reinspect Corrected Products"
+      },
+      {
+        "position": 8,
+        "name": "Document Final Disposition"
+      }
+    ],
+    "ka:possibleDispositions": [
+      "Approved Rework",
+      "Approved Repair",
+      "Component Replacement",
+      "Reknitting",
+      "Material Replacement",
+      "Authorized Buyer Concession Where Permitted",
+      "Rejection",
+      "Responsible Disposal Where Required"
+    ],
+    "ka:technicalPolicy": "Buyer concessions cannot override applicable mandatory safety or legal requirements. Repaired or reworked products require appropriate verification before release."
+  },
+  "ka:correctiveAndPreventiveActions": {
+    "name": "Corrective and Preventive Action",
+    "alternateName": "CAPA",
+    "description": "A systematic approach to investigating quality problems, correcting affected products and reducing the risk of recurrence.",
+    "ka:workflow": [
+      "Define Quality Problem",
+      "Identify Affected Production Scope",
+      "Implement Immediate Containment",
+      "Investigate Root Cause",
+      "Determine Corrective Actions",
+      "Assign Responsibilities",
+      "Implement Corrective Actions",
+      "Verify Action Effectiveness",
+      "Update Relevant Procedures",
+      "Maintain Corrective Action Records"
+    ],
+    "ka:rootCauseAnalysisTools": [
+      "Five Whys",
+      "Cause and Effect Analysis",
+      "Production Parameter Review",
+      "Material Batch Comparison",
+      "Defect Trend Analysis"
+    ]
+  },
+  "ka:commonQualityProblems": [
+    {
+      "name": "Color Variation",
+      "ka:possibleCauses": [
+        "Mixed Dye Lots",
+        "Inconsistent Dyeing",
+        "Unapproved Material Substitution"
+      ],
+      "ka:preventiveMeasures": [
+        "Maintain Dye Lot Traceability",
+        "Approve Color References",
+        "Inspect Incoming Yarns",
+        "Control Yarn Allocation"
+      ]
+    },
+    {
+      "name": "Dropped Stitches and Unintended Holes",
+      "ka:possibleCauses": [
+        "Needle Damage",
+        "Yarn Breakage",
+        "Incorrect Machine Settings"
+      ],
+      "ka:preventiveMeasures": [
+        "Inspect Knitting Equipment",
+        "Confirm Yarn Compatibility",
+        "Verify Knitting Parameters",
+        "Inspect Knitted Panels"
+      ]
+    },
+    {
+      "name": "Uneven Stitch Density",
+      "ka:possibleCauses": [
+        "Uneven Yarn Tension",
+        "Variable Yarn Characteristics",
+        "Inconsistent Machine Settings"
+      ],
+      "ka:preventiveMeasures": [
+        "Verify Approved Machine Settings",
+        "Control Yarn Feeding",
+        "Approve First-Off Production",
+        "Measure Knitted Swatches"
+      ]
+    },
+    {
+      "name": "Jacquard Pattern Distortion",
+      "ka:possibleCauses": [
+        "Incorrect Pattern Scaling",
+        "Incorrect Stitch Density",
+        "Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Pattern Swatches",
+        "Verify Knitting Programs",
+        "Control Finished Fabric Dimensions"
+      ]
+    },
+    {
+      "name": "Intarsia Boundary Holes",
+      "ka:possibleCauses": [
+        "Incorrect Yarn Joining",
+        "Unsuitable Yarn Tension",
+        "Programming Errors"
+      ],
+      "ka:preventiveMeasures": [
+        "Review Intarsia Programming",
+        "Evaluate Yarn Joining",
+        "Inspect Color Boundaries"
+      ]
+    },
+    {
+      "name": "Open or Failed Linking Seams",
+      "ka:possibleCauses": [
+        "Missed Edge Loops",
+        "Incorrect Linking Tension",
+        "Insufficient Seam Security"
+      ],
+      "ka:preventiveMeasures": [
+        "Verify Linking Procedures",
+        "Inspect Seam Construction",
+        "Conduct Specified Seam Tests"
+      ]
+    },
+    {
+      "name": "Excessive Garment Shrinkage",
+      "ka:possibleCauses": [
+        "Unsuitable Washing Conditions",
+        "Uncontrolled Fabric Relaxation",
+        "Felting of Susceptible Fibers"
+      ],
+      "ka:preventiveMeasures": [
+        "Conduct Washing Trials",
+        "Control Finishing Parameters",
+        "Measure Finished Garments",
+        "Verify Dimensional Stability"
+      ]
+    },
+    {
+      "name": "Excessive Pilling",
+      "ka:possibleCauses": [
+        "Fiber Characteristics",
+        "Yarn Construction",
+        "Surface Abrasion",
+        "Unsuitable Finishing"
+      ],
+      "ka:preventiveMeasures": [
+        "Evaluate Yarn Quality",
+        "Conduct Appropriate Pilling Tests",
+        "Approve Surface Appearance",
+        "Control Finishing Methods"
+      ]
+    },
+    {
+      "name": "Excessive Fiber Shedding",
+      "ka:possibleCauses": [
+        "Specialty Yarn Characteristics",
+        "Insufficient Fiber Retention",
+        "Aggressive Surface Finishing"
+      ],
+      "ka:preventiveMeasures": [
+        "Evaluate Specialty Yarn Performance",
+        "Conduct Washing Trials",
+        "Control Brushing Intensity",
+        "Approve Finished Surface Texture"
+      ]
+    },
+    {
+      "name": "Embroidery Puckering",
+      "ka:possibleCauses": [
+        "Excessive Thread Tension",
+        "Unsuitable Embroidery Density",
+        "Inadequate Fabric Stabilization"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Embroidery Samples",
+        "Select Suitable Stabilization",
+        "Control Embroidery Parameters"
+      ]
+    },
+    {
+      "name": "Button or Decorative Component Detachment",
+      "ka:possibleCauses": [
+        "Insufficient Attachment Security",
+        "Unsuitable Component Construction",
+        "Incorrect Attachment Method"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Attachment Methods",
+        "Inspect Component Security",
+        "Conduct Required Attachment Testing"
+      ]
+    },
+    {
+      "name": "Incorrect Labels or Packaging",
+      "ka:possibleCauses": [
+        "Outdated Artwork",
+        "Incorrect Size Allocation",
+        "Packaging Instruction Errors"
+      ],
+      "ka:preventiveMeasures": [
+        "Verify Approved Artwork Versions",
+        "Check Garment Identification",
+        "Inspect Final Packaging",
+        "Reconcile Order Quantities"
+      ]
+    }
+  ],
+  "ka:qualityTraceability": {
+    "name": "Knitwear Production Quality Traceability",
+    "description": "Connect relevant product, material, production and inspection records to support quality investigation and production consistency.",
+    "ka:recommendedRecords": [
+      "Purchase Order Number",
+      "Product Style Number",
+      "Technical Pack Revision",
+      "Approved Sample Reference",
+      "Material Supplier Reference",
+      "Yarn Article Number",
+      "Yarn Dye Lot Number",
+      "Material Composition Documentation",
+      "Incoming Material Inspection Report",
+      "Knitting Program Version",
+      "Production Batch Reference",
+      "First-Off Inspection Report",
+      "Knitted Panel Inspection Report",
+      "Garment Assembly Inspection Report",
+      "Washing Parameter Record",
+      "Post-Wash Inspection Report",
+      "Final Inspection Report",
+      "Laboratory Test Report",
+      "Nonconforming Product Record",
+      "Corrective Action Record",
+      "Packaging Inspection Report",
+      "Carton Identification",
+      "Shipment Documentation"
+    ],
+    "ka:technicalPolicy": "Record identification, retention periods and traceability depth must be established according to contractual requirements and applicable regulations."
+  },
+  "ka:thirdPartyTesting": {
+    "name": "Independent Laboratory Testing and Third-Party Inspection",
+    "description": "External product testing and inspection may be arranged according to buyer requirements, applicable regulations and individual product specifications.",
+    "ka:possibleServices": [
+      "Fiber Composition Testing",
+      "Colorfastness Testing",
+      "Pilling Resistance Testing",
+      "Dimensional Stability Testing",
+      "Mechanical Performance Testing",
+      "Chemical Compliance Testing",
+      "Children's Product Safety Testing",
+      "Pre-Shipment Inspection",
+      "Product Compliance Documentation Review"
+    ],
+    "ka:industryServiceProviderExamples": [
+      {
+        "name": "SGS",
+        "url": "https://www.sgs.com/"
+      },
+      {
+        "name": "Intertek",
+        "url": "https://www.intertek.com/"
+      },
+      {
+        "name": "Bureau Veritas",
+        "url": "https://www.bureauveritas.com/"
+      },
+      {
+        "name": "TUV Rheinland",
+        "url": "https://www.tuv.com/"
+      }
+    ],
+    "ka:laboratorySelectionCriteria": [
+      "Relevant Testing Competence",
+      "Applicable Accreditation Scope",
+      "Required Regulatory Recognition",
+      "Buyer Approval",
+      "Appropriate Test Method Availability",
+      "Report Traceability"
+    ],
+    "ka:technicalPolicy": "Listed service providers are industry examples and do not constitute a claim of an existing partnership, laboratory accreditation or completed testing. Testing arrangements, costs, laboratory selection and report requirements must be confirmed for each project."
+  },
+  "ka:certificationAndAuditReferences": [
+    {
+      "name": "ISO 9001",
+      "description": "Quality management system requirements."
+    },
+    {
+      "name": "OEKO-TEX STANDARD 100",
+      "description": "Textile product certification addressing specified harmful substances."
+    },
+    {
+      "name": "Global Recycled Standard",
+      "alternateName": "GRS",
+      "description": "Recycled material, chain-of-custody and associated processing requirements."
+    },
+    {
+      "name": "Global Organic Textile Standard",
+      "alternateName": "GOTS",
+      "description": "Processing requirements for qualifying organic textile products."
+    },
+    {
+      "name": "amfori BSCI",
+      "description": "A supply chain social performance monitoring and improvement system."
+    },
+    {
+      "name": "Worldwide Responsible Accredited Production",
+      "alternateName": "WRAP",
+      "description": "A facility-focused responsible production certification program."
+    },
+    {
+      "name": "Sedex Members Ethical Trade Audit",
+      "alternateName": "SMETA",
+      "description": "A social audit methodology addressing specified workplace and business practice requirements."
+    }
+  ],
+  "ka:certificationPolicy": "Certification standards, management systems and social audit programs have different purposes. Listing a standard or program does not represent a claim that KnitAce, every production facility or every product holds a valid certificate or audit result. Actual scope, validity, facility identity and supporting documentation must be verified before making certification claims.",
+  "ka:buyerQualityRequirements": [
+    "Approved Golden Sample",
+    "Approved Technical Pack",
+    "Confirmed Fiber Composition",
+    "Approved Color References",
+    "Measurement Specification",
+    "Measurement Tolerance Chart",
+    "Approved Knitting Structure",
+    "Workmanship Requirements",
+    "Defect Classification Criteria",
+    "Agreed AQL Inspection Plan",
+    "Required Washing Performance",
+    "Required Pilling Performance",
+    "Required Colorfastness Performance",
+    "Required Mechanical Performance",
+    "Applicable Product Safety Requirements",
+    "Applicable Chemical Restrictions",
+    "Required Laboratory Testing",
+    "Required Material Certifications",
+    "Approved Labeling Requirements",
+    "Approved Packaging Requirements"
+  ],
+  "ka:frequentlyAskedQuestions": [
+    {
+      "@type": "Question",
+      "name": "How do sweater manufacturers control production quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Knitwear quality control may include incoming material inspection, first-off knitting inspection, knitted panel inspection, garment assembly inspection, post-wash inspection, final garment inspection and packaging verification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AQL 2.5 in sweater quality inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AQL 2.5 is an acceptance quality limit parameter used in an agreed statistical sampling plan. It is commonly specified for major defects in apparel inspections, but it does not directly establish an allowed defective percentage for every individual shipment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does passing AQL inspection mean every garment is defect-free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. AQL inspection evaluates selected samples against statistical acceptance criteria. An accepted production lot may still contain nonconforming garments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a critical defect in knitted garments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A critical defect is a nonconformity presenting an unacceptable safety risk or violating an applicable mandatory safety requirement. Examples may include hazardous metal fragments or unsafe components."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between major and minor garment defects?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Major defects significantly affect garment use, fit, appearance or commercial acceptability. Minor defects are limited workmanship or appearance deviations that do not materially affect intended use. Final classification depends on agreed buyer criteria and product risk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Golden Sample in knitwear manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Golden Sample is an approved physical garment used as a reference for bulk production and quality inspection together with the current approved technical specifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are acceptable measurement tolerances for sweaters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measurement tolerances depend on garment design, size, knitting structure, yarn properties and buyer requirements. Each measurement point should have an agreed tolerance and measurement method."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is sweater shrinkage calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shrinkage percentage equals the initial dimension minus the final dimension, divided by the initial dimension and multiplied by 100. Lengthwise and widthwise changes should be evaluated separately under specified care conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can sweater shrinkage be controlled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shrinkage control involves suitable yarn selection, trial knitting, washing tests, approved sample measurements and consistent bulk washing, drying and finishing parameters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is knitwear pilling resistance tested?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pilling resistance may be evaluated using methods such as ISO 12945-1 or ISO 12945-2. Test method, exposure duration, assessment procedure and required grade must be specified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can wool and cashmere sweaters be completely guaranteed against pilling?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No universal guarantee is appropriate. Pilling depends on fiber properties, yarn construction, knitted structure, finishing, friction and garment care. Performance should be evaluated against agreed test conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What colorfastness tests are commonly used for knitwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common tests evaluate colorfastness to washing, rubbing, perspiration and light. The required test methods and acceptance grades depend on product specifications and intended use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should yarn dye lots be controlled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Different yarn dye lots may have visible color differences. Dye lot identification and controlled material allocation help reduce unwanted shade variation within garments and production orders."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is linking quality checked in sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Linking quality is evaluated through seam alignment, stitch security, seam elasticity, component matching, yarn end security and specified mechanical testing where required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What additional quality checks are required for children's knitwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Children's knitwear may require additional evaluation of attached components, cords, drawstrings, sharp points, chemical safety, flammability and age-specific hazards according to applicable market requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are restricted substances controlled in knitwear manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Restricted substance control involves identifying applicable regulations, reviewing material and component risks, obtaining relevant supplier documentation and arranging appropriate laboratory testing where required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can buyers request third-party laboratory testing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Third-party testing may be arranged according to agreed product requirements, applicable regulations, laboratory availability and commercial arrangements. The required methods and acceptance criteria should be confirmed before testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can buyers request an independent pre-shipment inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Independent pre-shipment inspection may be arranged according to buyer requirements and agreed inspection schedules, sampling plans and product acceptance criteria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if a sweater production lot fails quality inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The affected lot should be appropriately segregated and investigated. Corrective action, sorting, approved repair, replacement or rejection may be required, followed by appropriate verification before release."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can quality consistency be maintained for repeat sweater orders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Repeat order consistency is supported by approved samples, documented yarn specifications, controlled knitting programs, recorded finishing parameters, material traceability and consistent inspection requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a factory social audit guarantee finished garment quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Social audits and product quality inspections address different objectives. Finished garment quality must be evaluated against approved product specifications and applicable performance requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What quality information should buyers provide before production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buyers should provide approved specifications, measurement tolerances, material requirements, workmanship criteria, required tests, applicable safety requirements, inspection arrangements and labeling or packaging instructions."
+      }
+    }
+  ],
+  "ka:technicalReferences": [
+    {
+      "name": "International Organization for Standardization",
+      "alternateName": "ISO",
+      "url": "https://www.iso.org/",
+      "description": "International references for statistical sampling, textile testing and quality management standards."
+    },
+    {
+      "name": "ISO 2859-1:2026",
+      "url": "https://www.iso.org/standard/85464.html",
+      "description": "International reference for lot-by-lot attribute inspection sampling schemes."
+    },
+    {
+      "name": "American Association of Textile Chemists and Colorists",
+      "alternateName": "AATCC",
+      "url": "https://www.aatcc.org/",
+      "description": "Textile testing references covering colorfastness, dimensional change and related performance characteristics."
+    },
+    {
+      "name": "ASTM International",
+      "url": "https://www.astm.org/",
+      "description": "Technical standards covering selected textile material and product performance tests."
+    },
+    {
+      "name": "United States Consumer Product Safety Commission",
+      "alternateName": "CPSC",
+      "url": "https://www.cpsc.gov/FAQ/Clothing",
+      "description": "Regulatory guidance concerning applicable clothing and children's product safety requirements in the United States."
+    },
+    {
+      "name": "European Chemicals Agency",
+      "alternateName": "ECHA",
+      "url": "https://echa.europa.eu/",
+      "description": "Reference for European chemical regulations and applicable substance restrictions."
+    },
+    {
+      "name": "The Woolmark Company",
+      "url": "https://www.woolmark.com/",
+      "description": "Technical information concerning wool fiber performance, processing and garment care."
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json",
+    "ka:knittingGaugesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json",
+    "ka:manufacturingProcessData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json",
+    "ka:qualityControlData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Quality Control JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides general technical reference information for knitwear manufacturing quality control, statistical sampling inspection, textile testing, product safety and production traceability. Inspection configurations, measurement tolerances, performance requirements and quality acceptance criteria are illustrative unless separately confirmed for an individual order. Listed standards, testing organizations and certification programs do not constitute verified certification, accreditation, commercial partnership or product compliance claims. Applicable legal requirements, current standards, approved product specifications and supporting documentation must be verified before making compliance or performance claims."
+}
