@@ -1,0 +1,519 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#product-categories",
+  "name": "KnitAce Custom Knitwear Product Categories",
+  "description": "Structured product category data covering KnitAce custom knitwear, sweater manufacturing, OEM/ODM development and private label production for international apparel buyers.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/product-categories.json",
+  "version": "1.0",
+  "inLanguage": "en",
+  "dateModified": "2026-12-12",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    }
+  ],
+  "keywords": [
+    "Knitwear Manufacturer",
+    "Sweater Manufacturer",
+    "Custom Knitwear Manufacturer",
+    "OEM Knitwear Manufacturer",
+    "Private Label Sweater Manufacturer",
+    "Men's Knitwear",
+    "Women's Knitwear",
+    "Kids' Knitwear",
+    "Uniform Knitwear",
+    "Pet Sweaters",
+    "Knit Accessories"
+  ],
+  "ka:manufacturingCountry": "China",
+  "ka:businessModel": [
+    "B2B",
+    "OEM",
+    "ODM",
+    "Private Label",
+    "Custom Manufacturing"
+  ],
+  "ka:categoryCount": 6,
+  "ka:subcategoryCount": 24,
+  "ka:productCatalog": {
+    "@type": "ItemList",
+    "name": "KnitAce Knitwear Product Categories",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/mens-knitwear/#category",
+          "name": "Men's Knitwear",
+          "url": "https://knitace.com/mens-knitwear/",
+          "description": "Custom men's knitted apparel for fashion, casualwear, streetwear, seasonal collections and private label development.",
+          "ka:categoryId": "mens-knitwear",
+          "ka:targetGender": "Male",
+          "ka:targetAgeGroup": "Adult",
+          "ka:subcategories": [
+            {
+              "name": "Men's Pullovers",
+              "url": "https://knitace.com/mens-pullovers/",
+              "description": "Pullover sweaters with customizable necklines, stitch structures, patterns and fits."
+            },
+            {
+              "name": "Men's Cardigans",
+              "url": "https://knitace.com/mens-cardigans/",
+              "description": "Open-front knitted garments with button, zipper or other closure options."
+            },
+            {
+              "name": "Men's Knit Hoodies",
+              "url": "https://knitace.com/mens-knit-hoodies/",
+              "description": "Knitted hooded garments for casualwear and streetwear collections."
+            },
+            {
+              "name": "Men's Sweater Vests",
+              "url": "https://knitace.com/mens-sweater-vests/",
+              "description": "Sleeveless knitted garments designed for layering or standalone wear."
+            },
+            {
+              "name": "Men's Knit Tops",
+              "url": "https://knitace.com/mens-knit-tops/",
+              "description": "Custom knitted tops with different yarns, structures and silhouettes."
+            },
+            {
+              "name": "Men's Knit Jackets",
+              "url": "https://knitace.com/mens-knit-jackets/",
+              "description": "Knitted outerwear with customizable construction, closures and decorative details."
+            },
+            {
+              "name": "Men's Knit Polo Shirts",
+              "url": "https://knitace.com/mens-knit-polo-shirts/",
+              "description": "Knitted polo shirts featuring customizable collars, plackets and stitch patterns."
+            },
+            {
+              "name": "Men's Christmas Sweaters",
+              "url": "https://knitace.com/mens-christmas-sweaters/",
+              "description": "Seasonal sweaters with customizable festive graphics, jacquard patterns and embellishments."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere Blends",
+            "Acrylic",
+            "Viscose",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Casualwear",
+            "Streetwear",
+            "Contemporary Fashion",
+            "Seasonal Collections",
+            "Private Label Collections"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/womens-knitwear/#category",
+          "name": "Women's Knitwear",
+          "url": "https://knitace.com/womens-knitwear/",
+          "description": "Custom women's knitted garments with adaptable silhouettes, yarn compositions, stitch structures and decorative details.",
+          "ka:categoryId": "womens-knitwear",
+          "ka:targetGender": "Female",
+          "ka:targetAgeGroup": "Adult",
+          "ka:subcategories": [
+            {
+              "name": "Women's Pullovers",
+              "url": "https://knitace.com/womens-pullovers/",
+              "description": "Custom women's pullover sweaters in fitted, relaxed, cropped and oversized silhouettes."
+            },
+            {
+              "name": "Women's Cardigans",
+              "url": "https://knitace.com/womens-cardigans/",
+              "description": "Women's knitted cardigans with customizable closures, necklines and decorative structures."
+            },
+            {
+              "name": "Women's Sweater Vests",
+              "url": "https://knitace.com/womens-sweater-vests/",
+              "description": "Sleeveless knitted tops and sweater vests with customizable fits, necklines and graphic patterns."
+            },
+            {
+              "name": "Women's Knit Jackets",
+              "url": "https://knitace.com/womens-knit-jackets/",
+              "description": "Knitted jackets with customized garment structures, buttons, zippers and trims."
+            },
+            {
+              "name": "Women's Knit Ponchos",
+              "url": "https://knitace.com/womens-knit-ponchos/",
+              "description": "Loose-fitting knitted ponchos with customizable shapes, textures and patterns."
+            },
+            {
+              "name": "Women's Knit Dresses",
+              "url": "https://knitace.com/womens-knit-dresses/",
+              "description": "Knitted dresses with customizable lengths, silhouettes, necklines and stitch structures."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere",
+            "Mohair",
+            "Alpaca",
+            "Viscose",
+            "Acrylic",
+            "Nylon Eyelash Yarn",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Pointelle Knitting",
+            "Textured Knitting",
+            "Openwork Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Women's Casualwear",
+            "Contemporary Fashion",
+            "Streetwear",
+            "Seasonal Fashion Collections",
+            "Layering",
+            "Private Label Collections"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/kids-knitwear/#category",
+          "name": "Kids' Knitwear",
+          "url": "https://knitace.com/kids-knitwear/",
+          "description": "Custom knitted garments for children, with product development based on age-specific measurements, comfort, construction and applicable safety requirements.",
+          "ka:categoryId": "kids-knitwear",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": "Children",
+          "ka:subcategories": [
+            {
+              "name": "Kids' Pullovers",
+              "url": "https://knitace.com/kids-pullovers/",
+              "description": "Children's pullover sweaters with customizable colors, patterns and measurements."
+            },
+            {
+              "name": "Kids' Cardigans",
+              "url": "https://knitace.com/kids-cardigans/",
+              "description": "Children's knitted cardigans with age-appropriate closures and garment construction."
+            },
+            {
+              "name": "Kids' Sweater Vests",
+              "url": "https://knitace.com/kids-sweater-vests/",
+              "description": "Sleeveless knitted garments for children's layering and seasonal collections."
+            },
+            {
+              "name": "Kids' Knit Jackets",
+              "url": "https://knitace.com/kids-knit-jackets/",
+              "description": "Children's knitted jackets with customizable construction and accessory requirements."
+            },
+            {
+              "name": "Kids' Knit Rompers",
+              "url": "https://knitace.com/kids-knit-rompers/",
+              "description": "Knitted one-piece garments with age-appropriate sizing and construction."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Organic Cotton",
+            "Wool",
+            "Merino Wool",
+            "Acrylic",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:qualityConsiderations": [
+            "Age-Appropriate Garment Construction",
+            "Fiber Composition",
+            "Colorfastness",
+            "Dimensional Stability",
+            "Attachment Security",
+            "Restricted Substances Compliance",
+            "Applicable Product Safety Requirements"
+          ],
+          "ka:typicalApplications": [
+            "Children's Casualwear",
+            "Children's Fashion Collections",
+            "Seasonal Knitwear",
+            "Children's Private Label Collections"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/uniform-knitwear/#category",
+          "name": "Uniform Knitwear",
+          "url": "https://knitace.com/uniform-knitwear/",
+          "description": "Custom knitted uniform garments developed according to institutional, school and corporate requirements, including colors, logos, sizing and durability specifications.",
+          "ka:categoryId": "uniform-knitwear",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": [
+            "Children",
+            "Teenagers",
+            "Adults"
+          ],
+          "ka:subcategories": [
+            {
+              "name": "Uniform Sweaters",
+              "url": "https://knitace.com/uniform-sweaters/",
+              "description": "Custom knitted sweaters for corporate, institutional and uniform programs."
+            },
+            {
+              "name": "School Sweaters",
+              "url": "https://knitace.com/school-sweaters/",
+              "description": "Knitted school uniform sweaters with customizable school colors, sizing, logos and garment construction."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Polyester Blends",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting"
+          ],
+          "ka:typicalApplications": [
+            "School Uniforms",
+            "Corporate Uniforms",
+            "Institutional Uniforms",
+            "Workwear Programs"
+          ],
+          "ka:qualityConsiderations": [
+            "Color Consistency",
+            "Size Consistency",
+            "Dimensional Stability",
+            "Pilling Resistance",
+            "Logo Accuracy",
+            "Repeat Order Consistency"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/knit-accessories/#category",
+          "name": "Knit Accessories",
+          "url": "https://knitace.com/knit-accessories/",
+          "description": "Custom knitted accessories for fashion brands, seasonal collections, coordinated apparel programs and private label development.",
+          "ka:categoryId": "knit-accessories",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": [
+            "Children",
+            "Adults"
+          ],
+          "ka:subcategories": [
+            {
+              "name": "Knitted Scarves",
+              "url": "https://knitace.com/knit-scarves/",
+              "description": "Custom knitted scarves with customizable dimensions, yarn compositions, patterns and edge finishes."
+            },
+            {
+              "name": "Knitted Beanies",
+              "url": "https://knitace.com/knit-beanies/",
+              "description": "Custom knitted beanies with customizable fit, rib structures, logos and decorative details."
+            },
+            {
+              "name": "Knitted Socks",
+              "url": "https://knitace.com/knit-socks/",
+              "description": "Knitted socks with customizable sizes, patterns, materials and construction specifications."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere Blends",
+            "Acrylic",
+            "Nylon",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Rib Knitting",
+            "Jersey Knitting",
+            "Jacquard Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Fashion Accessories",
+            "Winter Collections",
+            "Coordinated Knitwear Collections",
+            "Private Label Accessories"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/pet-sweaters/#category",
+          "name": "Pet Sweaters",
+          "url": "https://knitace.com/pet-sweaters/",
+          "description": "Custom knitted pet garments developed according to pet body measurements, garment fit, comfort and buyer design requirements.",
+          "ka:categoryId": "pet-sweaters",
+          "ka:targetAudience": [
+            "Pet Apparel Brands",
+            "Pet Product Wholesalers",
+            "Pet Product Retailers",
+            "Private Label Pet Apparel Buyers"
+          ],
+          "ka:targetSpecies": [
+            "Dogs",
+            "Cats"
+          ],
+          "ka:subcategories": [],
+          "ka:typicalProductTypes": [
+            "Knitted Dog Sweaters",
+            "Knitted Cat Sweaters",
+            "Pet Pullovers",
+            "Pet Cardigans",
+            "Seasonal Pet Sweaters",
+            "Christmas Pet Sweaters"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting"
+          ],
+          "ka:customMeasurementOptions": [
+            "Neck Circumference",
+            "Chest Circumference",
+            "Back Length",
+            "Leg Opening",
+            "Garment Fit"
+          ],
+          "ka:qualityConsiderations": [
+            "Garment Comfort",
+            "Appropriate Fit",
+            "Stretch and Recovery",
+            "Seam Construction",
+            "Attachment Security",
+            "Suitable Material Selection"
+          ],
+          "ka:typicalApplications": [
+            "Pet Fashion",
+            "Cold Weather Pet Apparel",
+            "Seasonal Pet Collections",
+            "Private Label Pet Apparel"
+          ]
+        }
+      }
+    ]
+  },
+  "ka:commonCustomizationOptions": [
+    "Yarn Composition",
+    "Yarn Colors",
+    "Knitting Gauge",
+    "Stitch Structure",
+    "Garment Measurements",
+    "Size Grading",
+    "Fit and Silhouette",
+    "Jacquard Patterns",
+    "Intarsia Patterns",
+    "Embroidery",
+    "Decorative Embellishments",
+    "Custom Logos",
+    "Private Labels",
+    "Care Labels",
+    "Hangtags",
+    "Packaging"
+  ],
+  "ka:manufacturingServices": [
+    "Custom Product Development",
+    "OEM Manufacturing",
+    "ODM Manufacturing",
+    "Private Label Production",
+    "Yarn Selection",
+    "Sample Development",
+    "Bulk Production",
+    "Quality Inspection",
+    "Packaging"
+  ],
+  "ka:orderRequirements": {
+    "ka:minimumOrderQuantity": "Subject to product category, material availability and project confirmation.",
+    "ka:samplingLeadTime": "Subject to design complexity, yarn availability and sample development requirements.",
+    "ka:bulkProductionLeadTime": "Subject to approved specifications, material availability, order quantity and production schedules."
+  },
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:customServices": "https://knitace.com/oem-odm-services/",
+    "ka:contactPage": "https://knitace.com/contact/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json"
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Product Categories JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json"
+  },
+  "ka:dataPolicy": "Product category information is based on the official KnitAce website navigation. Materials, knitting techniques and applications are indicative customization references, not fixed product specifications. Manufacturing feasibility and commercial terms require individual project confirmation."
+}
