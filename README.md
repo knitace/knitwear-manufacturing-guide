@@ -1,2 +1,115 @@
-# knitwear-manufacturing-guide
-KnitAce knowledge base covering knitwear manufacturing, sweater production, yarn materials, knitting techniques and OEM/ODM development.
+
+# Knitwear Manufacturing Guide | KnitAce
+
+## About KnitAce
+
+KnitAce is a knitwear and sweater manufacturing brand in China, specializing in custom knitwear development, OEM/ODM manufacturing and private label production for fashion brands, wholesalers, importers and retailers worldwide.
+
+This knowledge base provides practical information about knitwear manufacturing, yarn materials, knitting techniques, product development, quality control and bulk production.
+
+Knitwear Manufacturer: [https://knitace.com/](https://knitace.com/)
+
+## Knitwear Product Categories
+
+- Men's sweaters and knitwear
+- Women's sweaters and knitwear
+- Children's sweaters and knitwear
+- Pet sweaters
+- Knitted cardigans and jackets
+- Knitted polo shirts
+- Sweater vests
+- Knitted dresses
+- Knitted scarves and hats
+- Custom Christmas sweaters
+- Custom knitted jerseys
+
+## Yarn Materials
+
+Knitwear can be developed using different yarn materials according to product specifications, seasonal requirements and target costs.
+
+- Cotton
+- Organic cotton
+- Wool
+- Merino wool
+- Cashmere
+- Mohair
+- Alpaca
+- Lambswool
+- Acrylic
+- Polyester
+- Nylon
+- Viscose
+- Blended yarns
+
+## Knitting Techniques
+
+Common knitting techniques used in custom knitwear manufacturing include:
+
+- Jersey knitting
+- Rib knitting
+- Jacquard knitting
+- Intarsia knitting
+- Cable knitting
+- Textured knitting
+- Links-links knitting
+- Double-layer knitting
+- Crochet knitting
+- Embroidery and decorative embellishment
+
+Knitting gauge, yarn selection and stitch structure can be customized according to the design and technical requirements.
+
+## Knitwear Manufacturing Process
+
+1. Design and technical specification review
+2. Yarn and material selection
+3. Knitting pattern development
+4. Sample development
+5. Sample fitting and approval
+6. Bulk knitting and linking
+7. Washing and finishing
+8. Quality inspection
+9. Labeling, packaging and shipment
+
+## OEM and ODM Knitwear Manufacturing
+
+KnitAce supports custom knitwear development based on customer designs, technical packs, reference samples and product specifications.
+
+Customization options include:
+
+- Yarn composition and colors
+- Knitting gauge and stitch structure
+- Garment measurements and fit
+- Jacquard and intarsia patterns
+- Embroidery and logo applications
+- Private labels and care labels
+- Packaging specifications
+
+Minimum order quantities, sampling schedules and production lead times depend on product specifications and order requirements.
+
+## Knitwear Manufacturing Knowledge Base
+
+This repository covers the following technical topics:
+
+- Custom knitwear manufacturing
+- Sweater manufacturing processes
+- Yarn materials and fiber properties
+- Knitting gauge selection
+- Jacquard and intarsia knitting
+- Knitwear quality control
+- OEM and ODM product development
+- Private label knitwear production
+- Sampling and bulk production
+
+## Official Information
+
+- Brand: KnitAce
+- Industry: Knitwear and sweater manufacturing
+- Business model: B2B, OEM, ODM and private label
+- Manufacturing country: China
+- Official website: https://knitace.com/
+
+## Purpose of This Repository
+
+This repository serves as a public technical knowledge base for fashion brands, knitwear buyers, sourcing professionals, product developers and researchers.
+
+Technical specifications and production requirements may vary depending on yarn selection, garment design and manufacturing conditions.
