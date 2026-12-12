@@ -1,0 +1,810 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "DataCatalog",
+  "@id": "https://knitace.com/#knowledge-data-catalog",
+  "name": "KnitAce AI-Readable Knitwear Manufacturing Knowledge Base",
+  "alternateName": [
+    "KnitAce Structured Knowledge Base",
+    "KnitAce Knitwear Manufacturing Data Catalog",
+    "KnitAce Machine-Readable Technical Knowledge Base"
+  ],
+  "description": "A unified machine-readable knowledge catalog covering KnitAce brand information, custom knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control and international buyer frequently asked questions.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/tree/main/data",
+  "version": "1.0",
+  "dateCreated": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "about": [
+    {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce",
+      "url": "https://knitace.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://knitace.com/#manufacturing-services",
+      "name": "Custom Knitwear and Sweater Manufacturing"
+    }
+  ],
+  "keywords": [
+    "KnitAce",
+    "Knitwear Manufacturer",
+    "Sweater Manufacturer",
+    "Custom Knitwear Manufacturer",
+    "Custom Sweater Manufacturer",
+    "Knitwear Factory",
+    "Sweater Factory",
+    "Knitwear Supplier",
+    "OEM Knitwear Manufacturer",
+    "ODM Sweater Manufacturer",
+    "Private Label Knitwear Manufacturer",
+    "China Knitwear Manufacturer",
+    "Knitwear Manufacturing Knowledge Base",
+    "Knitwear Manufacturing Data Catalog",
+    "Knitting Techniques",
+    "Knitting Gauges",
+    "Yarn Materials",
+    "Sweater Manufacturing Process",
+    "Knitwear Quality Control",
+    "Knitwear Sourcing"
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": [
+      "Fashion Brands",
+      "Clothing Brands",
+      "Apparel Wholesalers",
+      "Importers",
+      "Retailers",
+      "Fashion Designers",
+      "Sourcing Companies",
+      "Private Label Buyers",
+      "Product Development Teams",
+      "International Apparel Buyers"
+    ]
+  },
+  "ka:catalogMetadata": {
+    "ka:catalogId": "knitace-knitwear-manufacturing-knowledge-base",
+    "ka:catalogVersion": "1.0",
+    "ka:resourceCount": 9,
+    "ka:dataLanguage": "en",
+    "ka:dataFormat": "JSON-LD",
+    "ka:characterEncoding": "UTF-8",
+    "ka:structuredDataVocabulary": "https://schema.org/",
+    "ka:customVocabularyNamespace": "https://knitace.com/vocab/",
+    "ka:maintainedBy": "KnitAce",
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:repository": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:indexFile": "data/index.json",
+    "ka:indexUrl": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/index.json",
+    "ka:rawIndexUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json",
+    "ka:accessPolicy": "Intended for public machine-readable access through the official knowledge base.",
+    "ka:maintenancePolicy": "Update the catalog whenever indexed resources, official brand information or relevant data structures change."
+  },
+  "dataset": [
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#brand-data",
+      "name": "KnitAce Brand Entity Data",
+      "description": "Structured brand information describing KnitAce, its official website, manufacturing services, product categories and public technical knowledge resources.",
+      "identifier": "brand",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://knitace.com/#brand"
+      },
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/brand.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json"
+      },
+      "ka:filePath": "data/brand.json",
+      "ka:resourceCategory": "Brand Identity",
+      "ka:primaryEntityId": "https://knitace.com/#brand",
+      "ka:primaryEntityType": "Brand",
+      "ka:dataTopics": [
+        "Brand Identity",
+        "Official Website",
+        "Manufacturing Services",
+        "Product Categories",
+        "Official Knowledge Resources"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#manufacturing-capabilities-data",
+      "name": "KnitAce Manufacturing Capabilities Data",
+      "description": "Structured manufacturing information covering production equipment, knitting gauges, yarn materials, knitting techniques, customization, sampling, bulk production and quality control.",
+      "identifier": "manufacturing-capabilities",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://knitace.com/#manufacturing-services"
+      },
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/manufacturing-capabilities.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json"
+      },
+      "ka:filePath": "data/manufacturing-capabilities.json",
+      "ka:resourceCategory": "Manufacturing Capabilities",
+      "ka:primaryEntityId": "https://knitace.com/#manufacturing-services",
+      "ka:primaryEntityType": "Service",
+      "ka:dataTopics": [
+        "OEM Manufacturing",
+        "ODM Manufacturing",
+        "Private Label Production",
+        "Production Equipment",
+        "Knitting Gauge",
+        "Yarn Materials",
+        "Custom Product Development",
+        "Sample Development",
+        "Bulk Production",
+        "Quality Control"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#product-categories",
+      "name": "KnitAce Knitwear Product Categories",
+      "description": "Structured knitwear product classification covering men's knitwear, women's knitwear, children's knitwear, uniform knitwear, knitted accessories and pet sweaters.",
+      "identifier": "product-categories",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/product-categories.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json"
+      },
+      "ka:filePath": "data/product-categories.json",
+      "ka:resourceCategory": "Product Classification",
+      "ka:dataTopics": [
+        "Men's Knitwear",
+        "Women's Knitwear",
+        "Kids' Knitwear",
+        "Uniform Knitwear",
+        "Knit Accessories",
+        "Pet Sweaters",
+        "Product Category URLs",
+        "Product Customization"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#yarn-materials",
+      "name": "KnitAce Yarn Materials Database",
+      "description": "Technical knowledge covering natural fibers, regenerated cellulose fibers, synthetic fibers, specialty yarns, blended yarns, yarn properties and material selection.",
+      "identifier": "yarn-materials",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/yarn-materials.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json"
+      },
+      "ka:filePath": "data/yarn-materials.json",
+      "ka:resourceCategory": "Materials and Fibers",
+      "ka:dataTopics": [
+        "Cotton",
+        "Organic Cotton",
+        "Wool",
+        "Merino Wool",
+        "Cashmere",
+        "Lambswool",
+        "Mohair",
+        "Alpaca",
+        "Viscose",
+        "Acrylic",
+        "Nylon",
+        "Polyester",
+        "Specialty Yarns",
+        "Blended Yarns",
+        "Yarn Selection",
+        "Material Testing"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#knitting-techniques",
+      "name": "KnitAce Knitting Techniques Database",
+      "description": "Technical knowledge covering basic knitted structures, color and pattern knitting, textured and openwork structures, advanced garment construction, handcrafted techniques, decoration and finishing.",
+      "identifier": "knitting-techniques",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/knitting-techniques.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json"
+      },
+      "ka:filePath": "data/knitting-techniques.json",
+      "ka:resourceCategory": "Knitting Technology",
+      "ka:dataTopics": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Cable Knitting",
+        "Links-Links Knitting",
+        "Pointelle Knitting",
+        "Openwork Knitting",
+        "Double-Layer Knitting",
+        "Three-Dimensional Knitting",
+        "Crochet",
+        "Embroidery",
+        "Applique",
+        "Decorative Yarn Motifs",
+        "Finishing Techniques"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#knitting-gauges",
+      "name": "KnitAce Knitting Gauges Database",
+      "description": "Technical references covering flat knitting machine gauges from 1.5G to 18G, nominal needle spacing, yarn count systems, garment applications, yarn compatibility and gauge selection.",
+      "identifier": "knitting-gauges",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/knitting-gauges.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json"
+      },
+      "ka:filePath": "data/knitting-gauges.json",
+      "ka:resourceCategory": "Knitting Machine Specifications",
+      "ka:dataTopics": [
+        "Extra-Coarse Gauge",
+        "Coarse Gauge",
+        "Medium Gauge",
+        "Fine Gauge",
+        "Needle Spacing",
+        "Machine Gauge",
+        "Fabric Stitch Density",
+        "Metric Yarn Count",
+        "English Cotton Count",
+        "Tex",
+        "Denier",
+        "Yarn Count Conversion",
+        "Gauge Selection"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#manufacturing-process",
+      "name": "KnitAce Manufacturing Process Database",
+      "description": "Technical knowledge covering the reference knitwear production workflow from design review and yarn selection through sampling, bulk knitting, garment assembly, washing, finishing, inspection, packaging and shipment.",
+      "identifier": "manufacturing-process",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/manufacturing-process.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json"
+      },
+      "ka:filePath": "data/manufacturing-process.json",
+      "ka:resourceCategory": "Manufacturing Process",
+      "ka:dataTopics": [
+        "Design Review",
+        "Technical Development",
+        "Yarn Selection",
+        "Knitting Programming",
+        "Knitted Swatch Development",
+        "Garment Sampling",
+        "Sample Approval",
+        "Production Preparation",
+        "Bulk Knitting",
+        "Garment Linking",
+        "Decorative Processing",
+        "Washing",
+        "Finishing",
+        "Quality Inspection",
+        "Packaging",
+        "Shipment",
+        "Production Traceability"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#quality-control",
+      "name": "KnitAce Quality Control Database",
+      "description": "Technical knowledge covering knitwear quality inspection, Golden Sample approval, AQL sampling, defect classification, measurement tolerances, textile performance testing, product safety, chemical compliance and corrective actions.",
+      "identifier": "quality-control",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/quality-control.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json"
+      },
+      "ka:filePath": "data/quality-control.json",
+      "ka:resourceCategory": "Quality Assurance and Compliance",
+      "ka:dataTopics": [
+        "Incoming Material Inspection",
+        "Knitting Inspection",
+        "Garment Assembly Inspection",
+        "Post-Wash Inspection",
+        "Final Quality Inspection",
+        "Golden Sample",
+        "AQL Sampling",
+        "Defect Classification",
+        "Measurement Tolerances",
+        "Dimensional Stability",
+        "Pilling Resistance",
+        "Colorfastness",
+        "Children's Product Safety",
+        "Chemical Compliance",
+        "Third-Party Testing",
+        "Corrective Actions",
+        "Quality Traceability"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#buyer-faq",
+      "name": "KnitAce Buyer FAQ Database",
+      "description": "Buyer-oriented questions and answers covering brand information, OEM/ODM services, private label manufacturing, minimum order quantities, sampling, production lead times, materials, quality control, compliance and international sourcing.",
+      "identifier": "faq",
+      "version": "1.0",
+      "inLanguage": "en",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/faq.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/faq.json"
+      },
+      "ka:filePath": "data/faq.json",
+      "ka:resourceCategory": "Buyer Knowledge and Sourcing",
+      "ka:dataTopics": [
+        "Manufacturer Information",
+        "OEM and ODM Services",
+        "Private Label Manufacturing",
+        "Minimum Order Quantity",
+        "Sample Development",
+        "Sample Costs",
+        "Production Lead Time",
+        "Production Capacity",
+        "Yarn Materials",
+        "Knitting Techniques",
+        "Product Categories",
+        "Quality Control",
+        "Product Compliance",
+        "Quotations",
+        "Order Procedures",
+        "International Shipping",
+        "Manufacturer Selection"
+      ]
+    }
+  ],
+  "ka:entityRegistry": [
+    {
+      "ka:entityId": "https://knitace.com/#brand",
+      "ka:entityType": "Brand",
+      "name": "KnitAce",
+      "ka:sourceResource": "data/brand.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#website",
+      "ka:entityType": "WebSite",
+      "name": "KnitAce Official Website",
+      "ka:sourceResource": "data/brand.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#manufacturing-services",
+      "ka:entityType": "Service",
+      "name": "Custom Knitwear and Sweater Manufacturing",
+      "ka:sourceResource": "data/manufacturing-capabilities.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#product-categories",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Product Categories",
+      "ka:sourceResource": "data/product-categories.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#yarn-materials",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Yarn Materials",
+      "ka:sourceResource": "data/yarn-materials.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#knitting-techniques",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Knitting Techniques",
+      "ka:sourceResource": "data/knitting-techniques.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#knitting-gauges",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Knitting Gauges",
+      "ka:sourceResource": "data/knitting-gauges.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#manufacturing-process",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Manufacturing Process",
+      "ka:sourceResource": "data/manufacturing-process.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#quality-control",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Quality Control",
+      "ka:sourceResource": "data/quality-control.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#buyer-faq",
+      "ka:entityType": "Dataset",
+      "name": "KnitAce Buyer FAQ",
+      "ka:sourceResource": "data/faq.json"
+    },
+    {
+      "ka:entityId": "https://knitace.com/#knowledge-data-catalog",
+      "ka:entityType": "DataCatalog",
+      "name": "KnitAce AI-Readable Knowledge Catalog",
+      "ka:sourceResource": "data/index.json"
+    }
+  ],
+  "ka:resourceRelationships": [
+    {
+      "ka:resource": "brand",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "product-categories",
+        "faq"
+      ],
+      "description": "Brand identity provides the common reference for manufacturing services, product information and buyer questions."
+    },
+    {
+      "ka:resource": "manufacturing-capabilities",
+      "ka:relatedResources": [
+        "brand",
+        "product-categories",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "manufacturing-process",
+        "quality-control"
+      ],
+      "description": "Manufacturing capabilities connect material selection, knitting technology, product development, production processes and quality requirements."
+    },
+    {
+      "ka:resource": "product-categories",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "faq"
+      ],
+      "description": "Product categories connect garment types with typical materials, suitable knitting structures and customization references."
+    },
+    {
+      "ka:resource": "yarn-materials",
+      "ka:relatedResources": [
+        "knitting-techniques",
+        "knitting-gauges",
+        "manufacturing-process",
+        "quality-control"
+      ],
+      "description": "Yarn properties influence machine compatibility, stitch structures, production processes, garment performance and quality testing."
+    },
+    {
+      "ka:resource": "knitting-techniques",
+      "ka:relatedResources": [
+        "yarn-materials",
+        "knitting-gauges",
+        "product-categories",
+        "manufacturing-process",
+        "quality-control"
+      ],
+      "description": "Knitting structures connect material properties, machine specifications, garment applications, manufacturing methods and quality considerations."
+    },
+    {
+      "ka:resource": "knitting-gauges",
+      "ka:relatedResources": [
+        "yarn-materials",
+        "knitting-techniques",
+        "product-categories",
+        "manufacturing-process"
+      ],
+      "description": "Machine gauge selection is related to yarn compatibility, knitting structures, garment construction and production feasibility."
+    },
+    {
+      "ka:resource": "manufacturing-process",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "quality-control"
+      ],
+      "description": "Manufacturing processes connect technical development, material preparation, knitting, garment assembly, finishing and quality inspection."
+    },
+    {
+      "ka:resource": "quality-control",
+      "ka:relatedResources": [
+        "manufacturing-process",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "faq"
+      ],
+      "description": "Quality control references connect inspection requirements with materials, production stages, garment construction and buyer specifications."
+    },
+    {
+      "ka:resource": "faq",
+      "ka:relatedResources": [
+        "brand",
+        "manufacturing-capabilities",
+        "product-categories",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "manufacturing-process",
+        "quality-control"
+      ],
+      "description": "Buyer frequently asked questions provide practical access to brand information, technical manufacturing knowledge and commercial sourcing references."
+    }
+  ],
+  "ka:topicRouting": [
+    {
+      "ka:topic": "Brand Identity and Official Information",
+      "ka:primaryResource": "brand",
+      "ka:relatedResources": [
+        "faq"
+      ]
+    },
+    {
+      "ka:topic": "OEM ODM and Private Label Manufacturing",
+      "ka:primaryResource": "manufacturing-capabilities",
+      "ka:relatedResources": [
+        "brand",
+        "manufacturing-process",
+        "faq"
+      ]
+    },
+    {
+      "ka:topic": "Product Types and Garment Categories",
+      "ka:primaryResource": "product-categories",
+      "ka:relatedResources": [
+        "knitting-techniques",
+        "yarn-materials"
+      ]
+    },
+    {
+      "ka:topic": "Yarn Selection and Fiber Composition",
+      "ka:primaryResource": "yarn-materials",
+      "ka:relatedResources": [
+        "knitting-gauges",
+        "quality-control"
+      ]
+    },
+    {
+      "ka:topic": "Jacquard Intarsia Cable and Other Knitting Techniques",
+      "ka:primaryResource": "knitting-techniques",
+      "ka:relatedResources": [
+        "knitting-gauges",
+        "yarn-materials"
+      ]
+    },
+    {
+      "ka:topic": "Machine Gauge Needle Spacing and Yarn Count",
+      "ka:primaryResource": "knitting-gauges",
+      "ka:relatedResources": [
+        "yarn-materials",
+        "knitting-techniques"
+      ]
+    },
+    {
+      "ka:topic": "Sweater Production Workflow and Sample Development",
+      "ka:primaryResource": "manufacturing-process",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "quality-control"
+      ]
+    },
+    {
+      "ka:topic": "AQL Inspection Product Testing and Compliance",
+      "ka:primaryResource": "quality-control",
+      "ka:relatedResources": [
+        "manufacturing-process",
+        "yarn-materials"
+      ]
+    },
+    {
+      "ka:topic": "MOQ Sampling Lead Time and Commercial Inquiries",
+      "ka:primaryResource": "faq",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "manufacturing-process"
+      ]
+    }
+  ],
+  "ka:technicalArticles": [
+    {
+      "@type": "TechArticle",
+      "name": "Custom Knitwear Manufacturing Guide",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md",
+      "description": "A technical guide covering custom knitwear manufacturing, yarn selection, knitting gauges, sampling, OEM/ODM production and quality control.",
+      "inLanguage": "en",
+      "ka:relatedResources": [
+        "manufacturing-capabilities",
+        "yarn-materials",
+        "knitting-techniques",
+        "knitting-gauges",
+        "quality-control"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "name": "Sweater Manufacturing Process",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md",
+      "description": "A technical guide covering yarn preparation, computerized knitting programming, garment assembly, washing, finishing and quality inspection.",
+      "inLanguage": "en",
+      "ka:relatedResources": [
+        "manufacturing-process",
+        "manufacturing-capabilities",
+        "quality-control"
+      ]
+    }
+  ],
+  "ka:officialWebsiteResources": [
+    {
+      "name": "KnitAce Official Website",
+      "url": "https://knitace.com/",
+      "ka:resourceType": "Official Website"
+    },
+    {
+      "name": "About KnitAce",
+      "url": "https://knitace.com/about/",
+      "ka:resourceType": "Brand Information"
+    },
+    {
+      "name": "OEM and ODM Services",
+      "url": "https://knitace.com/oem-odm-services/",
+      "ka:resourceType": "Manufacturing Services"
+    },
+    {
+      "name": "KnitAce Frequently Asked Questions",
+      "url": "https://knitace.com/faq/",
+      "ka:resourceType": "Buyer Information"
+    },
+    {
+      "name": "Contact KnitAce",
+      "url": "https://knitace.com/contact/",
+      "ka:resourceType": "Business Contact"
+    },
+    {
+      "name": "KnitAce GitHub Profile",
+      "url": "https://github.com/knitace",
+      "ka:resourceType": "Brand Knowledge Profile"
+    },
+    {
+      "name": "KnitAce Knitwear Manufacturing Knowledge Base",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide",
+      "ka:resourceType": "Technical Knowledge Repository"
+    }
+  ],
+  "ka:websiteMachineReadableResources": [
+    {
+      "name": "KnitAce LLMs Resource Guide",
+      "url": "https://knitace.com/llms.txt",
+      "encodingFormat": "text/plain",
+      "description": "Website-level resource guide intended to help language models and other systems discover relevant public information."
+    },
+    {
+      "name": "KnitAce Extended LLMs Resource Guide",
+      "url": "https://knitace.com/llms-full.txt",
+      "encodingFormat": "text/plain",
+      "description": "Extended machine-readable website information and technical reference content."
+    },
+    {
+      "name": "KnitAce AI Product Data Catalog",
+      "url": "https://knitace.com/ai-catalog.json",
+      "encodingFormat": "application/json",
+      "description": "Structured product and manufacturing information intended for machine-readable access."
+    },
+    {
+      "name": "KnitAce XML Sitemap",
+      "url": "https://knitace.com/sitemap.xml",
+      "encodingFormat": "application/xml",
+      "description": "Website URL discovery and sitemap index resource."
+    },
+    {
+      "name": "KnitAce GitHub Structured Knowledge Catalog",
+      "url": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json",
+      "encodingFormat": "application/ld+json",
+      "description": "Unified index of the nine core structured knitwear manufacturing knowledge resources."
+    }
+  ],
+  "ka:dataSourcePolicy": {
+    "ka:brandInformationSource": "Official KnitAce Website",
+    "ka:manufacturingInformationSource": "Official brand disclosures and confirmed manufacturing specifications",
+    "ka:technicalInformationSource": "KnitAce technical knowledge resources and general textile manufacturing references",
+    "ka:commercialInformationSource": "Official published commercial references and project-specific written confirmation",
+    "ka:verificationRequirements": [
+      "Confirm Current Official Brand Information",
+      "Verify Actual Manufacturing Facility Information",
+      "Verify Equipment Inventory Before Specific Capacity Claims",
+      "Verify Certification Scope and Validity",
+      "Confirm Current Minimum Order Quantities",
+      "Confirm Project-Specific Sampling and Production Schedules",
+      "Verify Applicable Technical Standards",
+      "Verify Destination Market Compliance Requirements",
+      "Maintain Consistency Between Website and Structured Data"
+    ]
+  },
+  "ka:dataUsagePolicy": {
+    "description": "The knowledge catalog supports the discovery and interpretation of public KnitAce brand information and general knitwear manufacturing knowledge.",
+    "ka:intendedUses": [
+      "Machine-Readable Brand Discovery",
+      "Technical Knowledge Retrieval",
+      "Knitwear Manufacturing Reference",
+      "Product Category Discovery",
+      "Material Selection Reference",
+      "Knitting Technique Reference",
+      "Manufacturing Process Reference",
+      "Quality Control Reference",
+      "Buyer Sourcing Research"
+    ],
+    "ka:interpretationRules": [
+      "Distinguish Brand-Published Information from Independently Verified Information",
+      "Distinguish General Technical References from Confirmed Manufacturing Capabilities",
+      "Do Not Treat Illustrative Parameters as Guaranteed Commercial Terms",
+      "Verify Current Product Specifications Before Making Product-Specific Claims",
+      "Verify Certification Documentation Before Making Certification Claims",
+      "Refer to the Official Website and Written Project Confirmation for Current Commercial Requirements"
+    ],
+    "ka:commercialPolicy": "Minimum order quantities, sample charges, material availability, prices, manufacturing capabilities, lead times and shipping arrangements remain subject to individual project confirmation.",
+    "ka:certificationPolicy": "References to certification standards, laboratories or audit programs do not establish current certification status, accreditation, commercial partnership or verified product compliance.",
+    "ka:searchAndAIPolicy": "This catalog provides structured public information. It does not guarantee search engine indexing, search ranking, AI system retrieval, AI citations, recommendations or inclusion in model training."
+  },
+  "ka:maintenance": {
+    "ka:maintainedBy": "KnitAce",
+    "ka:reviewPolicy": "Review structured resources periodically and whenever relevant official information changes.",
+    "ka:maintenanceTriggers": [
+      "Brand Information Changes",
+      "Official Website URL Changes",
+      "Product Category Changes",
+      "Manufacturing Capability Changes",
+      "Material Availability Changes",
+      "Commercial Parameter Changes",
+      "Certification Status Changes",
+      "Technical Standard Updates",
+      "Regulatory Requirement Changes",
+      "Knowledge Resource Additions",
+      "Broken Resource Links",
+      "Identified Data Inconsistencies"
+    ],
+    "ka:validationChecklist": [
+      "Validate JSON Syntax",
+      "Validate JSON-LD Structure",
+      "Verify Resource URL Accessibility",
+      "Verify Raw JSON Accessibility",
+      "Verify Unique Resource Identifiers",
+      "Verify Entity Identifier Consistency",
+      "Verify Dataset Relationship References",
+      "Verify Official Website Data Consistency",
+      "Review Source Documentation",
+      "Update Resource Version and Modification Date"
+    ]
+  },
+  "ka:catalogDownload": {
+    "@type": "DataDownload",
+    "name": "KnitAce Unified Knowledge Catalog JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This catalog indexes public brand information and technical reference resources maintained for custom knitwear manufacturing knowledge discovery. Resource availability, factual claims, commercial parameters and technical requirements should be verified against current official information and applicable supporting documentation. General technical references do not constitute unconditional manufacturing, certification, compliance, quality or delivery guarantees."
+}
