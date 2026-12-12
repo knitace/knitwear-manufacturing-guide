@@ -108,19 +108,22 @@ Explore technical guides and practical resources for knitwear sourcing, product 
 
 
 
+
 ## Machine-Readable Knowledge Base
 
-KnitAce provides structured data resources for machine-readable brand information, knitwear manufacturing capabilities, manufacturing services and technical knowledge.
+KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, manufacturing services and technical knowledge.
 
 | Data Resource | Format | Description |
 | --- | --- | --- |
 | [KnitAce Brand Entity](data/brand.json) | JSON-LD | Official brand information, manufacturing services and product categories |
 | [KnitAce Manufacturing Capabilities](data/manufacturing-capabilities.json) | JSON-LD | Production equipment, knitting gauges, yarn materials, knitting techniques, customization, sampling and quality control |
+| [KnitAce Product Categories](data/product-categories.json) | JSON-LD | Six main knitwear categories, 24 subcategories, official category URLs, typical materials, knitting techniques and customization options |
 
 ### Raw JSON Data
 
 - [Brand Entity JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json)
 - [Manufacturing Capabilities JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json)
+- [Product Categories JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json)
 
 
 
