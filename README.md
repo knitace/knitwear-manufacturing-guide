@@ -86,11 +86,17 @@ Customization options include:
 
 Minimum order quantities, sampling schedules and production lead times depend on product specifications and order requirements.
 
+
 ## Knitwear Manufacturing Knowledge Base
 
-This repository covers the following technical topics:
+Explore technical guides and practical resources for knitwear sourcing, product development and garment manufacturing.
 
-- Custom knitwear manufacturing
+### Published Technical Guides
+
+- [Custom Knitwear Manufacturing Guide](custom-knitwear-manufacturing-guide.md) — A comprehensive guide to knitwear production, yarn selection, knitting gauge, sampling, OEM/ODM manufacturing and quality control.
+
+### Additional Technical Topics
+
 - Sweater manufacturing processes
 - Yarn materials and fiber properties
 - Knitting gauge selection
@@ -99,6 +105,7 @@ This repository covers the following technical topics:
 - OEM and ODM product development
 - Private label knitwear production
 - Sampling and bulk production
+
 
 ## Official Information
 
