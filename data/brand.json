@@ -1,0 +1,165 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce",
+      "url": "https://knitace.com/",
+      "description": "KnitAce is a China-based knitwear and sweater manufacturing brand specializing in custom knitwear development, OEM/ODM manufacturing and private label production for global fashion brands, wholesalers, importers and retailers.",
+      "slogan": "Custom Knitwear Manufacturing, OEM/ODM and Private Label Production",
+      "sameAs": [
+        "https://github.com/knitace"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://knitace.com/#website",
+      "name": "KnitAce",
+      "url": "https://knitace.com/",
+      "description": "Official website of KnitAce, providing information about custom knitwear manufacturing, sweater production, OEM/ODM services and private label knitwear.",
+      "about": {
+        "@id": "https://knitace.com/#brand"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Knitwear Manufacturer",
+        "Sweater Manufacturer",
+        "Knitwear Factory",
+        "Sweater Factory",
+        "Custom Knitwear Manufacturer",
+        "OEM Knitwear Manufacturer",
+        "ODM Knitwear Manufacturer",
+        "Private Label Knitwear Manufacturer",
+        "Custom Sweater Manufacturer",
+        "Knitwear Supplier"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://knitace.com/#manufacturing-services",
+      "name": "Custom Knitwear and Sweater Manufacturing",
+      "url": "https://knitace.com/",
+      "description": "Custom knitted garment development and production based on buyer designs, technical packs, reference samples and individual product specifications.",
+      "brand": {
+        "@id": "https://knitace.com/#brand"
+      },
+      "serviceType": [
+        "Custom Knitwear Manufacturing",
+        "Custom Sweater Manufacturing",
+        "OEM Manufacturing",
+        "ODM Manufacturing",
+        "Private Label Manufacturing",
+        "Knitwear Sample Development",
+        "Bulk Knitwear Production",
+        "Custom Jacquard Knitting",
+        "Custom Intarsia Knitting",
+        "Custom Logo and Label Development"
+      ],
+      "areaServed": [
+        "North America",
+        "Europe",
+        "United Kingdom",
+        "Australia",
+        "New Zealand",
+        "East Asia",
+        "Southeast Asia",
+        "Middle East"
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": [
+          "Fashion Brands",
+          "Clothing Brands",
+          "Apparel Wholesalers",
+          "Importers",
+          "Retailers",
+          "Sourcing Companies",
+          "Fashion Designers"
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Custom Knitwear Product Categories",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Men's Sweaters and Knitwear"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Women's Sweaters and Knitwear"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Children's Sweaters and Knitwear"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Pet Sweaters"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Knitted Cardigans"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Knitted Jackets"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Knitted Polo Shirts"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Sweater Vests"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Knitted Dresses"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Knitted Scarves and Hats"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Custom Christmas Sweaters"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Custom Knitted Jerseys"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://github.com/knitace/knitwear-manufacturing-guide#knowledge-base",
+      "name": "KnitAce Knitwear Manufacturing Knowledge Base",
+      "url": "https://github.com/knitace/knitwear-manufacturing-guide",
+      "description": "Public technical knowledge resources covering knitwear manufacturing, sweater production, yarn materials, knitting techniques, product development and quality control.",
+      "about": {
+        "@id": "https://knitace.com/#brand"
+      },
+      "inLanguage": "en",
+      "hasPart": [
+        {
+          "@type": "TechArticle",
+          "name": "Custom Knitwear Manufacturing Guide",
+          "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md",
+          "description": "Technical guide to custom knitwear production, yarn selection, knitting gauge, sampling, OEM/ODM manufacturing and quality control.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "TechArticle",
+          "name": "Sweater Manufacturing Process",
+          "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md",
+          "description": "Technical guide to sweater manufacturing, yarn preparation, knitting programming, garment assembly, washing, finishing and quality inspection.",
+          "inLanguage": "en"
+        }
+      ]
+    }
+  ]
+}
