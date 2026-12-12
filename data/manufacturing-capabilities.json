@@ -1,0 +1,373 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Service",
+  "@id": "https://knitace.com/#manufacturing-services",
+  "name": "KnitAce Custom Knitwear Manufacturing Capabilities",
+  "url": "https://knitace.com/",
+  "description": "KnitAce provides custom knitwear and sweater manufacturing, OEM/ODM development, private label production, yarn selection, knitting programming, sampling, bulk production and quality control for international apparel buyers.",
+  "brand": {
+    "@type": "Brand",
+    "@id": "https://knitace.com/#brand",
+    "name": "KnitAce",
+    "url": "https://knitace.com/"
+  },
+  "serviceType": [
+    "Custom Knitwear Manufacturing",
+    "Custom Sweater Manufacturing",
+    "OEM Knitwear Manufacturing",
+    "ODM Knitwear Manufacturing",
+    "Private Label Knitwear Production",
+    "Knitwear Sample Development",
+    "Bulk Knitwear Production"
+  ],
+  "ka:businessModel": [
+    "B2B",
+    "OEM",
+    "ODM",
+    "Private Label",
+    "Custom Manufacturing"
+  ],
+  "ka:manufacturingCountry": "China",
+  "ka:productionEquipment": {
+    "ka:equipmentTypes": [
+      "Computerized Flat Knitting Machines",
+      "Knitting Programming Systems",
+      "Garment Linking Machines",
+      "Garment Washing Equipment",
+      "Steam Finishing Equipment",
+      "Quality Inspection Equipment",
+      "Garment Packaging Equipment"
+    ],
+    "ka:productionMethods": [
+      "Computerized Flat Knitting",
+      "Fully Fashioned Knitting",
+      "Knitted Panel Assembly",
+      "Garment Linking",
+      "Washing and Finishing"
+    ]
+  },
+  "ka:knittingGauge": {
+    "ka:customizable": true,
+    "ka:typicalGaugeReferences": [
+      {
+        "ka:gaugeRange": "1.5G-3G",
+        "description": "Extra chunky knit structures and heavy textured sweaters."
+      },
+      {
+        "ka:gaugeRange": "5G-7G",
+        "description": "Coarse to medium-gauge sweaters, cable-knit garments and cardigans."
+      },
+      {
+        "ka:gaugeRange": "9G-12G",
+        "description": "Medium to fine-gauge sweaters, knit tops and everyday knitwear."
+      },
+      {
+        "ka:gaugeRange": "14G-18G",
+        "description": "Fine-gauge sweaters, knitted polo shirts and lightweight knitwear."
+      }
+    ],
+    "description": "Available knitting gauges depend on machine configuration, yarn count, stitch structure and approved product specifications. Gauge ranges are general technical references."
+  },
+  "ka:yarnMaterials": {
+    "ka:naturalFibers": [
+      "Cotton",
+      "Organic Cotton",
+      "Wool",
+      "Merino Wool",
+      "Cashmere",
+      "Lambswool",
+      "Mohair",
+      "Alpaca"
+    ],
+    "ka:regeneratedFibers": [
+      "Viscose"
+    ],
+    "ka:syntheticFibers": [
+      "Acrylic",
+      "Polyester",
+      "Nylon"
+    ],
+    "ka:specialtyYarns": [
+      "Eyelash Yarn",
+      "Fuzzy Yarn",
+      "Chenille Yarn",
+      "Textured Yarn",
+      "Blended Yarns"
+    ],
+    "description": "Yarn materials and fiber compositions can be selected according to product design, seasonal requirements, performance specifications, material availability and target cost."
+  },
+  "ka:knittingTechniques": [
+    {
+      "name": "Jersey Knitting",
+      "description": "A smooth knitted structure commonly used for sweaters, knit tops and lightweight garments."
+    },
+    {
+      "name": "Rib Knitting",
+      "description": "Alternating knit and purl structures used for elastic necklines, cuffs, hems and fitted garments."
+    },
+    {
+      "name": "Jacquard Knitting",
+      "description": "Programmed yarn or stitch selection used to create graphic patterns, logos and multicolor designs."
+    },
+    {
+      "name": "Intarsia Knitting",
+      "description": "Separate yarn sections used to create localized color blocks and graphic patterns."
+    },
+    {
+      "name": "Cable Knitting",
+      "description": "Crossed stitch structures used to produce raised and twisted knit patterns."
+    },
+    {
+      "name": "Textured Knitting",
+      "description": "Combined stitch structures used to create raised surfaces and decorative textures."
+    },
+    {
+      "name": "Links-Links Knitting",
+      "description": "Alternating face and reverse stitch arrangements used to create textured knitted surfaces."
+    },
+    {
+      "name": "Double-Layer Knitting",
+      "description": "Knitted structures incorporating two layers for specific appearance, thickness or construction requirements."
+    },
+    {
+      "name": "Crochet",
+      "description": "Loop-based construction used for decorative details and selected garment designs."
+    }
+  ],
+  "ka:decorativeTechniques": [
+    "Embroidery",
+    "Logo Embroidery",
+    "Letter Embroidery",
+    "Applique",
+    "Decorative Patches",
+    "Beading",
+    "Rhinestone Embellishment",
+    "Fuzzy Yarn Motifs",
+    "Contrast Stitching",
+    "Custom Button Attachment",
+    "Zipper Attachment"
+  ],
+  "ka:productCategories": [
+    "Men's Sweaters",
+    "Women's Sweaters",
+    "Children's Sweaters",
+    "Pet Sweaters",
+    "Knitted Pullovers",
+    "Knitted Cardigans",
+    "Knitted Jackets",
+    "Knitted Polo Shirts",
+    "Sweater Vests",
+    "Knitted Dresses",
+    "Knitted Tops",
+    "Knitted Jerseys",
+    "Christmas Sweaters",
+    "Knitted Scarves",
+    "Knitted Hats"
+  ],
+  "ka:customizationOptions": {
+    "ka:designCustomization": [
+      "Custom Garment Designs",
+      "Technical Pack Development",
+      "Reference Sample Development",
+      "Custom Artwork",
+      "Custom Patterns",
+      "Custom Color Combinations"
+    ],
+    "ka:materialCustomization": [
+      "Yarn Composition",
+      "Fiber Blending",
+      "Yarn Count",
+      "Yarn Colors",
+      "Surface Texture"
+    ],
+    "ka:constructionCustomization": [
+      "Knitting Gauge",
+      "Stitch Structure",
+      "Garment Measurements",
+      "Size Grading",
+      "Fit and Silhouette",
+      "Neckline Construction",
+      "Sleeve Construction",
+      "Garment Weight"
+    ],
+    "ka:brandingCustomization": [
+      "Custom Logos",
+      "Private Labels",
+      "Woven Labels",
+      "Care Labels",
+      "Size Labels",
+      "Hangtags",
+      "Custom Packaging"
+    ]
+  },
+  "ka:sampleDevelopment": {
+    "ka:available": true,
+    "ka:developmentMethods": [
+      "Customer Technical Packs",
+      "Design Artwork",
+      "Reference Images",
+      "Reference Garments",
+      "Design Concepts"
+    ],
+    "ka:sampleTypes": [
+      "Prototype Samples",
+      "Development Samples",
+      "Fit Samples",
+      "Size-Set Samples",
+      "Pre-Production Samples"
+    ],
+    "ka:sampleReviewCriteria": [
+      "Yarn Composition",
+      "Color Accuracy",
+      "Garment Measurements",
+      "Fit and Silhouette",
+      "Knitting Structure",
+      "Pattern Placement",
+      "Garment Weight",
+      "Hand Feel",
+      "Washing Performance",
+      "Workmanship"
+    ],
+    "description": "Sampling schedules and costs depend on yarn availability, design complexity, technical requirements and sample revisions."
+  },
+  "ka:manufacturingProcess": [
+    {
+      "position": 1,
+      "name": "Design and Technical Review"
+    },
+    {
+      "position": 2,
+      "name": "Yarn Selection and Preparation"
+    },
+    {
+      "position": 3,
+      "name": "Knitting Programming"
+    },
+    {
+      "position": 4,
+      "name": "Sample Development"
+    },
+    {
+      "position": 5,
+      "name": "Sample Approval"
+    },
+    {
+      "position": 6,
+      "name": "Bulk Knitting"
+    },
+    {
+      "position": 7,
+      "name": "Linking and Garment Assembly"
+    },
+    {
+      "position": 8,
+      "name": "Washing and Finishing"
+    },
+    {
+      "position": 9,
+      "name": "Final Quality Inspection"
+    },
+    {
+      "position": 10,
+      "name": "Labeling and Packaging"
+    },
+    {
+      "position": 11,
+      "name": "Shipment Preparation"
+    }
+  ],
+  "ka:qualityControl": {
+    "ka:inspectionStages": [
+      "Incoming Yarn Inspection",
+      "Knitting Panel Inspection",
+      "Linking and Assembly Inspection",
+      "Post-Wash Inspection",
+      "Garment Measurement Inspection",
+      "Final Appearance Inspection",
+      "Packaging Inspection"
+    ],
+    "ka:qualityCriteria": [
+      "Fiber Composition",
+      "Color Consistency",
+      "Dimensional Accuracy",
+      "Stitch Consistency",
+      "Pattern Accuracy",
+      "Seam Quality",
+      "Garment Appearance",
+      "Labeling Accuracy",
+      "Packaging Accuracy"
+    ],
+    "ka:testingOptions": [
+      "Fiber Composition Testing",
+      "Colorfastness Testing",
+      "Pilling Resistance Testing",
+      "Dimensional Stability Testing",
+      "Seam Strength Testing",
+      "Restricted Substances Testing"
+    ],
+    "description": "Inspection procedures, laboratory testing and quality acceptance criteria are established according to approved samples, buyer specifications and applicable market requirements."
+  },
+  "ka:minimumOrderQuantity": {
+    "ka:confirmationRequired": true,
+    "description": "Minimum order quantities depend on product category, yarn availability, design complexity, color requirements and production conditions."
+  },
+  "ka:productionLeadTime": {
+    "ka:confirmationRequired": true,
+    "description": "Sampling and bulk production lead times are confirmed according to material availability, order quantity, approved specifications, production complexity and manufacturing schedules."
+  },
+  "ka:productionCapacity": {
+    "ka:confirmationRequired": true,
+    "description": "Available production capacity is evaluated according to product specifications, knitting gauge, machine availability, order quantity and delivery requirements."
+  },
+  "areaServed": [
+    "United States",
+    "Canada",
+    "Europe",
+    "United Kingdom",
+    "Australia",
+    "New Zealand",
+    "Japan",
+    "South Korea",
+    "Southeast Asia",
+    "Middle East"
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": [
+      "Fashion Brands",
+      "Clothing Brands",
+      "Apparel Wholesalers",
+      "Importers",
+      "Retailers",
+      "Sourcing Companies",
+      "Fashion Designers",
+      "Private Label Buyers"
+    ]
+  },
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "ka:dataVersion": "1.0",
+  "ka:dataLanguage": "en",
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "Manufacturing specifications and service availability are subject to technical feasibility, material availability and individual project confirmation."
+}
