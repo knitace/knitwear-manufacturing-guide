@@ -1,0 +1,1311 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#manufacturing-process",
+  "name": "KnitAce Knitwear and Sweater Manufacturing Process Database",
+  "description": "Machine-readable technical knowledge covering the complete custom knitwear manufacturing process, including technical development, yarn selection, knitting programming, sampling, bulk knitting, garment linking, washing, finishing, quality control, packaging and shipment.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/manufacturing-process.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Brand",
+    "@id": "https://knitace.com/#brand",
+    "name": "KnitAce",
+    "url": "https://knitace.com/"
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    },
+    {
+      "@id": "https://knitace.com/#yarn-materials"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-techniques"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-gauges"
+    }
+  ],
+  "keywords": [
+    "Sweater Manufacturing Process",
+    "Knitwear Manufacturing Process",
+    "Custom Knitwear Manufacturer",
+    "Sweater Manufacturer",
+    "Knitwear Factory",
+    "Flat Knitting Production",
+    "OEM Sweater Manufacturing",
+    "ODM Knitwear Development",
+    "Sweater Sample Development",
+    "Bulk Knitwear Production",
+    "Garment Linking",
+    "Knitwear Quality Control",
+    "Private Label Knitwear Manufacturing"
+  ],
+  "ka:manufacturingCountry": "China",
+  "ka:businessModel": [
+    "B2B",
+    "OEM",
+    "ODM",
+    "Private Label",
+    "Custom Manufacturing"
+  ],
+  "ka:processStageCount": 6,
+  "ka:processStepCount": 18,
+  "ka:processScope": {
+    "name": "Conventional Fully Fashioned Flat Knitwear Manufacturing",
+    "description": "The reference workflow describes customized knitted garment production using computerized flat knitting, shaped knitted components, garment assembly, washing, finishing and quality inspection.",
+    "ka:applicableProducts": [
+      "Pullover Sweaters",
+      "Knitted Cardigans",
+      "Knitted Jackets",
+      "Knitted Polo Shirts",
+      "Sweater Vests",
+      "Knitted Dresses",
+      "Children's Knitwear",
+      "Uniform Knitwear",
+      "Christmas Sweaters",
+      "Pet Sweaters",
+      "Selected Knitted Accessories"
+    ],
+    "ka:processPolicy": "Production stages may vary according to garment construction, yarn composition, knitting techniques, decoration requirements and buyer specifications."
+  },
+  "ka:manufacturingStages": [
+    {
+      "ka:stageId": "design-technical-development",
+      "position": 1,
+      "name": "Design and Technical Development",
+      "description": "Review buyer requirements and establish preliminary technical specifications for custom knitwear development.",
+      "ka:steps": [
+        {
+          "ka:stepId": "customer-requirements",
+          "position": 1,
+          "name": "Customer Requirements and Design Review",
+          "description": "Collect product information, reference designs and commercial requirements before beginning technical development.",
+          "ka:requiredInputs": [
+            "Design Artwork",
+            "Technical Pack",
+            "Reference Images",
+            "Reference Garments",
+            "Target Product Category",
+            "Target Market",
+            "Estimated Order Quantity",
+            "Target Price",
+            "Delivery Requirements"
+          ],
+          "ka:operations": [
+            "Review Garment Design",
+            "Identify Required Product Features",
+            "Clarify Customization Requirements",
+            "Identify Missing Technical Information",
+            "Evaluate Preliminary Project Feasibility"
+          ],
+          "ka:outputs": [
+            "Confirmed Development Brief",
+            "Preliminary Product Requirements",
+            "Identified Technical Questions"
+          ],
+          "ka:qualityCheckpoints": [
+            "Design Information Completeness",
+            "Buyer Requirement Accuracy",
+            "Preliminary Manufacturing Feasibility"
+          ]
+        },
+        {
+          "ka:stepId": "technical-specification-review",
+          "position": 2,
+          "name": "Technical Specification and Feasibility Review",
+          "description": "Translate product design requirements into preliminary knitted garment construction specifications.",
+          "ka:operations": [
+            "Review Garment Measurements",
+            "Review Size Grading",
+            "Evaluate Garment Silhouette",
+            "Determine Preliminary Knitting Gauge",
+            "Select Suitable Knitting Structures",
+            "Evaluate Artwork and Pattern Placement",
+            "Review Neckline and Sleeve Construction",
+            "Review Trims and Accessories",
+            "Identify Applicable Quality Requirements"
+          ],
+          "ka:outputs": [
+            "Preliminary Garment Specifications",
+            "Construction Plan",
+            "Knitting Technique Proposal",
+            "Development Feasibility Assessment"
+          ],
+          "ka:qualityCheckpoints": [
+            "Measurement Consistency",
+            "Construction Feasibility",
+            "Pattern Compatibility",
+            "Material and Machine Compatibility"
+          ]
+        },
+        {
+          "ka:stepId": "yarn-selection",
+          "position": 3,
+          "name": "Yarn and Material Selection",
+          "description": "Select suitable yarn materials, fiber compositions and preliminary color options according to product requirements.",
+          "ka:materialOptions": [
+            "Cotton",
+            "Organic Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere",
+            "Lambswool",
+            "Mohair",
+            "Alpaca",
+            "Acrylic",
+            "Viscose",
+            "Polyester",
+            "Nylon",
+            "Specialty Yarns",
+            "Blended Yarns"
+          ],
+          "ka:selectionCriteria": [
+            "Fiber Composition",
+            "Yarn Count",
+            "Yarn Ply",
+            "Yarn Strength",
+            "Surface Texture",
+            "Hand Feel",
+            "Knitting Gauge Compatibility",
+            "Color Availability",
+            "Material Availability",
+            "Target Garment Weight",
+            "Target Cost",
+            "Testing and Certification Requirements"
+          ],
+          "ka:outputs": [
+            "Proposed Yarn Specifications",
+            "Preliminary Color Options",
+            "Material Availability Assessment"
+          ],
+          "ka:qualityCheckpoints": [
+            "Fiber Composition Documentation",
+            "Yarn Suitability",
+            "Color Consistency",
+            "Material Traceability Requirements"
+          ]
+        }
+      ]
+    },
+    {
+      "ka:stageId": "sampling-approval",
+      "position": 2,
+      "name": "Sampling and Approval",
+      "description": "Develop knitting programs, evaluate knitted swatches, produce garment samples and obtain approval before bulk manufacturing.",
+      "ka:steps": [
+        {
+          "ka:stepId": "knitting-programming",
+          "position": 4,
+          "name": "Computerized Knitting Programming",
+          "description": "Develop digital knitting programs controlling stitch formation, needle selection, yarn feeding, pattern development and garment shaping.",
+          "ka:operations": [
+            "Develop Knitting Program",
+            "Set Preliminary Stitch Length",
+            "Configure Needle Selection",
+            "Program Garment Panel Shaping",
+            "Program Color Changes",
+            "Develop Jacquard Patterns",
+            "Develop Intarsia Patterns",
+            "Develop Cable and Textured Structures",
+            "Configure Yarn Carrier Movements"
+          ],
+          "ka:outputs": [
+            "Preliminary Knitting Program",
+            "Pattern Development File",
+            "Machine Parameter References"
+          ],
+          "ka:qualityCheckpoints": [
+            "Programming Accuracy",
+            "Pattern Resolution",
+            "Needle Compatibility",
+            "Garment Panel Dimensions",
+            "Yarn Feeding Feasibility"
+          ]
+        },
+        {
+          "ka:stepId": "knitted-swatch-development",
+          "position": 5,
+          "name": "Knitted Swatch Development and Testing",
+          "description": "Produce representative knitted swatches to evaluate yarn compatibility, stitch structure and finished fabric properties.",
+          "ka:operations": [
+            "Produce Trial Knitted Swatches",
+            "Evaluate Stitch Formation",
+            "Evaluate Pattern Appearance",
+            "Evaluate Color Combinations",
+            "Conduct Appropriate Washing Trials",
+            "Measure Finished Stitch Density",
+            "Evaluate Fabric Thickness",
+            "Evaluate Fabric Weight",
+            "Adjust Knitting Parameters"
+          ],
+          "ka:outputs": [
+            "Knitted Swatches",
+            "Preliminary Fabric Specifications",
+            "Adjusted Knitting Parameters"
+          ],
+          "ka:qualityCheckpoints": [
+            "Wale Density",
+            "Course Density",
+            "Stitch Consistency",
+            "Pattern Accuracy",
+            "Hand Feel",
+            "Dimensional Stability",
+            "Yarn Compatibility"
+          ]
+        },
+        {
+          "ka:stepId": "garment-sample-development",
+          "position": 6,
+          "name": "Garment Sample Development",
+          "description": "Produce prototype knitted garments using selected yarns, knitting programs and preliminary construction specifications.",
+          "ka:sampleTypes": [
+            "Prototype Sample",
+            "Development Sample",
+            "Fit Sample",
+            "Size-Set Sample",
+            "Pre-Production Sample"
+          ],
+          "ka:operations": [
+            "Knit Sample Garment Components",
+            "Assemble Sample Garment",
+            "Apply Required Decorative Details",
+            "Install Sample Trims",
+            "Wash and Finish Sample",
+            "Measure Finished Garment",
+            "Evaluate Appearance and Fit",
+            "Review Sample Workmanship"
+          ],
+          "ka:outputs": [
+            "Development Garment Sample",
+            "Sample Measurement Report",
+            "Preliminary Garment Weight",
+            "Sample Revision Requirements"
+          ],
+          "ka:qualityCheckpoints": [
+            "Garment Measurements",
+            "Fit and Silhouette",
+            "Yarn Composition",
+            "Color Accuracy",
+            "Stitch Structure",
+            "Pattern Placement",
+            "Garment Weight",
+            "Seam Construction",
+            "Washing Performance"
+          ]
+        },
+        {
+          "ka:stepId": "sample-approval",
+          "position": 7,
+          "name": "Sample Review and Pre-Production Approval",
+          "description": "Review sample feedback, confirm required revisions and establish the approved technical reference for bulk production.",
+          "ka:operations": [
+            "Review Buyer Sample Comments",
+            "Confirm Design Revisions",
+            "Confirm Yarn Specifications",
+            "Confirm Garment Measurements",
+            "Confirm Measurement Tolerances",
+            "Confirm Colors and Patterns",
+            "Confirm Labels and Packaging",
+            "Confirm Quality Acceptance Criteria",
+            "Approve Pre-Production Sample"
+          ],
+          "ka:outputs": [
+            "Approved Reference Sample",
+            "Confirmed Technical Pack",
+            "Approved Material Specifications",
+            "Confirmed Production Requirements"
+          ],
+          "ka:approvalGate": true,
+          "ka:qualityCheckpoints": [
+            "Buyer Approval Status",
+            "Specification Completeness",
+            "Sample Revision Closure",
+            "Approved Material Consistency",
+            "Production Readiness"
+          ],
+          "ka:technicalPolicy": "Bulk manufacturing should follow the approved sample and confirmed specifications. Material or construction changes require appropriate review and approval."
+        }
+      ]
+    },
+    {
+      "ka:stageId": "production-preparation",
+      "position": 3,
+      "name": "Production Preparation",
+      "description": "Prepare production schedules, source approved materials and verify incoming materials before bulk knitting.",
+      "ka:steps": [
+        {
+          "ka:stepId": "production-planning",
+          "position": 8,
+          "name": "Bulk Production Planning",
+          "description": "Establish production arrangements according to approved product specifications, order quantities and delivery requirements.",
+          "ka:operations": [
+            "Confirm Order Quantity",
+            "Confirm Size and Color Breakdown",
+            "Calculate Estimated Yarn Consumption",
+            "Confirm Machine Availability",
+            "Review Production Capacity",
+            "Schedule Knitting Operations",
+            "Schedule Linking and Finishing",
+            "Plan Inspection and Packaging"
+          ],
+          "ka:outputs": [
+            "Production Schedule",
+            "Material Requirement Plan",
+            "Machine Allocation Plan",
+            "Inspection Plan"
+          ],
+          "ka:qualityCheckpoints": [
+            "Order Information Accuracy",
+            "Material Readiness",
+            "Production Schedule Feasibility",
+            "Approved Specification Availability"
+          ]
+        },
+        {
+          "ka:stepId": "bulk-material-procurement",
+          "position": 9,
+          "name": "Bulk Yarn and Material Procurement",
+          "description": "Source approved yarns, trims, labels and packaging materials according to confirmed bulk production requirements.",
+          "ka:operations": [
+            "Confirm Bulk Yarn Composition",
+            "Confirm Yarn Count and Ply",
+            "Confirm Yarn Colors",
+            "Arrange Custom Dyeing Where Required",
+            "Review Dye Lot Requirements",
+            "Source Buttons and Zippers",
+            "Source Decorative Components",
+            "Source Labels and Packaging Materials",
+            "Collect Required Supplier Documentation"
+          ],
+          "ka:outputs": [
+            "Bulk Yarn Materials",
+            "Approved Trims and Accessories",
+            "Label and Packaging Materials",
+            "Relevant Material Documentation"
+          ],
+          "ka:qualityCheckpoints": [
+            "Material Specification Compliance",
+            "Color Approval",
+            "Dye Lot Identification",
+            "Quantity Accuracy",
+            "Supplier Documentation"
+          ]
+        },
+        {
+          "ka:stepId": "incoming-material-inspection",
+          "position": 10,
+          "name": "Incoming Material Inspection and Yarn Preparation",
+          "description": "Inspect incoming production materials and prepare approved yarns for knitting operations.",
+          "ka:operations": [
+            "Verify Yarn Identification",
+            "Review Fiber Composition Documents",
+            "Check Yarn Appearance",
+            "Check Yarn Color Consistency",
+            "Inspect Dye Lot Identification",
+            "Inspect Trims and Accessories",
+            "Check Material Quantity",
+            "Separate Incompatible Dye Lots",
+            "Prepare Yarn Packages",
+            "Condition or Rewind Yarn Where Required"
+          ],
+          "ka:outputs": [
+            "Accepted Production Materials",
+            "Material Inspection Records",
+            "Prepared Knitting Yarns",
+            "Identified Nonconforming Materials"
+          ],
+          "ka:qualityCheckpoints": [
+            "Yarn Color Accuracy",
+            "Yarn Count Consistency",
+            "Visible Material Defects",
+            "Dye Lot Traceability",
+            "Trim Specification Compliance"
+          ],
+          "ka:approvalGate": true
+        }
+      ]
+    },
+    {
+      "ka:stageId": "bulk-knitting-assembly",
+      "position": 4,
+      "name": "Bulk Knitting and Garment Assembly",
+      "description": "Produce knitted garment components, inspect knitted panels, assemble garments and apply specified decorative elements.",
+      "ka:steps": [
+        {
+          "ka:stepId": "bulk-knitting",
+          "position": 11,
+          "name": "Computerized Bulk Knitting",
+          "description": "Produce knitted garment components using approved yarns, knitting programs and machine settings.",
+          "ka:equipmentTypes": [
+            "Computerized Flat Knitting Machines",
+            "Knitting Programming Systems",
+            "Yarn Feeding Systems"
+          ],
+          "ka:typicalComponents": [
+            "Front Panels",
+            "Back Panels",
+            "Sleeves",
+            "Collars",
+            "Neckbands",
+            "Cuffs",
+            "Hem Bands",
+            "Plackets",
+            "Pocket Components"
+          ],
+          "ka:operations": [
+            "Load Approved Knitting Program",
+            "Verify Yarn and Color Allocation",
+            "Confirm Machine Configuration",
+            "Produce Initial Bulk Knitted Components",
+            "Review First-Off Production",
+            "Monitor Knitting Parameters",
+            "Produce Remaining Bulk Components",
+            "Identify Panels by Size and Color"
+          ],
+          "ka:outputs": [
+            "Bulk Knitted Garment Components",
+            "Knitting Production Records",
+            "Identified Garment Panel Sets"
+          ],
+          "ka:qualityCheckpoints": [
+            "Stitch Formation",
+            "Yarn Tension",
+            "Pattern Accuracy",
+            "Panel Dimensions",
+            "Color Consistency",
+            "Dropped Stitch Prevention",
+            "Garment Component Identification"
+          ]
+        },
+        {
+          "ka:stepId": "knitted-panel-inspection",
+          "position": 12,
+          "name": "Knitted Panel Inspection and Defect Control",
+          "description": "Inspect knitted components before garment assembly to identify defects and specification deviations.",
+          "ka:inspectionItems": [
+            "Dropped Stitches",
+            "Holes",
+            "Broken Yarn",
+            "Uneven Stitch Density",
+            "Incorrect Pattern Placement",
+            "Color Differences",
+            "Incorrect Panel Dimensions",
+            "Yarn Contamination",
+            "Surface Defects",
+            "Incorrect Component Identification"
+          ],
+          "ka:operations": [
+            "Inspect Knitted Panels",
+            "Verify Component Dimensions",
+            "Match Corresponding Garment Components",
+            "Separate Defective Panels",
+            "Repair Eligible Minor Defects",
+            "Reknit Unacceptable Components"
+          ],
+          "ka:outputs": [
+            "Accepted Knitted Components",
+            "Panel Inspection Records",
+            "Corrected or Replaced Components"
+          ],
+          "ka:qualityCheckpoints": [
+            "Panel Appearance",
+            "Measurement Accuracy",
+            "Pattern Alignment",
+            "Defect Classification",
+            "Component Matching"
+          ],
+          "ka:approvalGate": true
+        },
+        {
+          "ka:stepId": "linking-garment-assembly",
+          "position": 13,
+          "name": "Linking and Garment Assembly",
+          "description": "Join knitted garment components using suitable linking or sewing methods according to the approved garment construction.",
+          "ka:operations": [
+            "Match Garment Components",
+            "Join Shoulder Seams",
+            "Attach Sleeves",
+            "Join Side Seams",
+            "Attach Neckbands or Collars",
+            "Attach Cuffs and Hem Components Where Required",
+            "Attach Plackets and Pockets",
+            "Secure Yarn Ends",
+            "Inspect Garment Assembly"
+          ],
+          "ka:equipmentTypes": [
+            "Garment Linking Machines",
+            "Suitable Sewing Equipment",
+            "Manual Finishing Tools"
+          ],
+          "ka:outputs": [
+            "Assembled Knitted Garments",
+            "Assembly Inspection Records"
+          ],
+          "ka:qualityCheckpoints": [
+            "Seam Alignment",
+            "Linking Stitch Security",
+            "Seam Elasticity",
+            "Component Symmetry",
+            "Pattern Matching",
+            "Yarn End Security",
+            "Garment Construction Accuracy"
+          ]
+        },
+        {
+          "ka:stepId": "decoration-accessory-application",
+          "position": 14,
+          "name": "Decorative Processing and Accessory Application",
+          "description": "Apply approved branding, decorative elements and functional accessories according to product specifications.",
+          "ka:optionalOperations": [
+            "Logo Embroidery",
+            "Letter Embroidery",
+            "Decorative Embroidery",
+            "Applique Attachment",
+            "Badge Attachment",
+            "Chenille Patch Attachment",
+            "Decorative Stitching",
+            "Beading",
+            "Rhinestone Embellishment",
+            "Button Attachment",
+            "Zipper Installation",
+            "Other Approved Decorative Processes"
+          ],
+          "ka:outputs": [
+            "Decorated Knitted Garments",
+            "Garments with Specified Functional Accessories"
+          ],
+          "ka:qualityCheckpoints": [
+            "Artwork Accuracy",
+            "Decoration Placement",
+            "Attachment Security",
+            "Embroidery Stability",
+            "Accessory Functionality",
+            "Color Consistency",
+            "Applicable Product Safety Requirements"
+          ],
+          "ka:technicalPolicy": "Decoration and accessory installation may occur before or after garment assembly or finishing, depending on the selected manufacturing method."
+        }
+      ]
+    },
+    {
+      "ka:stageId": "finishing-quality-control",
+      "position": 5,
+      "name": "Finishing and Quality Control",
+      "description": "Apply appropriate washing and finishing processes and evaluate finished garments against approved quality requirements.",
+      "ka:steps": [
+        {
+          "ka:stepId": "washing-relaxation",
+          "position": 15,
+          "name": "Garment Washing, Drying and Relaxation",
+          "description": "Apply approved washing and relaxation procedures to achieve the required garment dimensions, hand feel and surface appearance.",
+          "ka:operations": [
+            "Separate Garments by Processing Requirements",
+            "Confirm Approved Washing Procedure",
+            "Apply Suitable Washing Treatment",
+            "Control Mechanical Agitation",
+            "Apply Suitable Drying Method",
+            "Allow Garment Relaxation",
+            "Evaluate Post-Wash Appearance"
+          ],
+          "ka:controlledParameters": [
+            "Water Temperature",
+            "Washing Duration",
+            "Detergent or Processing Agent",
+            "Mechanical Agitation",
+            "Drying Temperature",
+            "Drying Method",
+            "Relaxation Time"
+          ],
+          "ka:outputs": [
+            "Washed and Relaxed Garments",
+            "Post-Wash Inspection Results"
+          ],
+          "ka:qualityCheckpoints": [
+            "Dimensional Change",
+            "Garment Hand Feel",
+            "Color Appearance",
+            "Surface Consistency",
+            "Fiber Shedding",
+            "Felting Prevention",
+            "Decorative Component Stability"
+          ],
+          "ka:technicalPolicy": "Washing parameters must be selected according to fiber composition, yarn characteristics, garment construction, care requirements and approved sample results."
+        },
+        {
+          "ka:stepId": "garment-finishing",
+          "position": 16,
+          "name": "Garment Finishing and Steam Shaping",
+          "description": "Prepare knitted garments for final inspection by applying appropriate shaping, steaming, trimming and finishing operations.",
+          "ka:operations": [
+            "Trim Excess Threads",
+            "Complete Required Mending",
+            "Remove Visible Surface Contamination",
+            "Apply Suitable Steam Finishing",
+            "Shape Garments",
+            "Press Where Appropriate",
+            "Evaluate Garment Dimensions",
+            "Inspect Trims and Functional Components",
+            "Complete Approved Surface Finishing"
+          ],
+          "ka:optionalFinishingMethods": [
+            "Steam Shaping",
+            "Blocking",
+            "Light Pressing",
+            "Brushing",
+            "Surface Raising"
+          ],
+          "ka:outputs": [
+            "Finished Knitted Garments",
+            "Garments Ready for Final Inspection"
+          ],
+          "ka:qualityCheckpoints": [
+            "Finished Garment Dimensions",
+            "Garment Shape",
+            "Surface Appearance",
+            "Hand Feel",
+            "Seam Appearance",
+            "Heat Damage Prevention",
+            "Accessory Functionality"
+          ],
+          "ka:technicalPolicy": "Finishing conditions must be compatible with yarn properties, garment structure, decoration materials and approved product specifications."
+        },
+        {
+          "ka:stepId": "final-quality-inspection",
+          "position": 17,
+          "name": "Final Garment Quality Inspection",
+          "description": "Evaluate finished knitted garments against approved samples, technical specifications and agreed buyer quality requirements.",
+          "ka:inspectionItems": [
+            "Garment Measurements",
+            "Measurement Tolerances",
+            "Garment Weight Where Specified",
+            "Stitch Consistency",
+            "Color Consistency",
+            "Pattern Accuracy",
+            "Garment Symmetry",
+            "Seam Workmanship",
+            "Decoration Accuracy",
+            "Button Security",
+            "Zipper Functionality",
+            "Visible Surface Defects",
+            "Overall Garment Appearance"
+          ],
+          "ka:testingOptions": [
+            "Fiber Composition Testing",
+            "Colorfastness Testing",
+            "Pilling Resistance Testing",
+            "Dimensional Stability Testing",
+            "Seam Strength Testing",
+            "Stretch and Recovery Testing",
+            "Attachment Security Testing",
+            "Restricted Substances Testing"
+          ],
+          "ka:inspectionMethods": [
+            "Visual Inspection",
+            "Measurement Inspection",
+            "Functional Inspection",
+            "Approved Sample Comparison",
+            "Agreed Random Sampling Inspection",
+            "Required Laboratory Testing"
+          ],
+          "ka:operations": [
+            "Identify Nonconforming Garments",
+            "Classify Defects",
+            "Arrange Corrective Actions Where Feasible",
+            "Reinspect Corrected Garments",
+            "Document Inspection Results",
+            "Confirm Product Release Status"
+          ],
+          "ka:outputs": [
+            "Accepted Finished Garments",
+            "Final Inspection Records",
+            "Relevant Test Reports Where Required",
+            "Corrective Action Records Where Applicable"
+          ],
+          "ka:approvalGate": true,
+          "ka:technicalPolicy": "Acceptance criteria, sampling plans, laboratory tests and defect limits must be agreed according to the individual order. Passing a sampling inspection does not establish that every garment is defect-free."
+        }
+      ]
+    },
+    {
+      "ka:stageId": "packaging-shipment",
+      "position": 6,
+      "name": "Packaging and Shipment",
+      "description": "Prepare accepted garments for delivery according to confirmed branding, packaging and shipping requirements.",
+      "ka:steps": [
+        {
+          "ka:stepId": "packaging-shipment-preparation",
+          "position": 18,
+          "name": "Labeling, Packaging and Shipment Preparation",
+          "description": "Complete approved labeling, garment folding, individual packaging, carton packing and shipment preparation.",
+          "ka:operations": [
+            "Verify Required Labels",
+            "Complete Label Attachment Where Applicable",
+            "Verify Size Labels",
+            "Verify Care Instructions",
+            "Attach Approved Hangtags",
+            "Apply Required Barcodes",
+            "Fold Garments",
+            "Apply Individual Packaging Where Required",
+            "Sort Garments by Size and Color",
+            "Pack Shipping Cartons",
+            "Verify Carton Quantities",
+            "Apply Shipping Marks",
+            "Prepare Packing List",
+            "Prepare Required Shipping Documents",
+            "Coordinate Shipment Arrangements"
+          ],
+          "ka:packagingOptions": [
+            "Individual Garment Bags",
+            "Custom Printed Packaging",
+            "Private Label Hangtags",
+            "Barcode Labels",
+            "Assorted Carton Packing",
+            "Solid Size Carton Packing",
+            "Solid Color Carton Packing"
+          ],
+          "ka:outputs": [
+            "Packed Finished Garments",
+            "Carton Quantity Records",
+            "Packing List",
+            "Required Shipment Documentation"
+          ],
+          "ka:qualityCheckpoints": [
+            "Label Accuracy",
+            "Barcode Accuracy",
+            "Size and Color Breakdown",
+            "Packaging Specification Compliance",
+            "Carton Quantity Accuracy",
+            "Shipping Mark Accuracy",
+            "Order Quantity Reconciliation",
+            "Shipment Release Approval"
+          ],
+          "ka:approvalGate": true,
+          "ka:technicalPolicy": "Packaging materials, product labeling and shipping documentation must satisfy agreed buyer requirements and applicable destination market requirements."
+        }
+      ]
+    }
+  ],
+  "ka:manufacturingMethods": [
+    {
+      "ka:methodId": "fully-fashioned-knitting",
+      "name": "Fully Fashioned Knitting",
+      "description": "Garment components are shaped during knitting and subsequently assembled into finished garments.",
+      "ka:characteristics": [
+        "Shaped Knitted Components",
+        "Programmed Increasing and Decreasing",
+        "Garment Linking or Sewing",
+        "Potential Reduction of Cutting Waste"
+      ]
+    },
+    {
+      "ka:methodId": "cut-and-sew-knitting",
+      "name": "Cut-and-Sew Knitwear Manufacturing",
+      "description": "Knitted fabric is produced before being cut into garment components and assembled using suitable sewing methods.",
+      "ka:characteristics": [
+        "Knitted Fabric Production",
+        "Pattern Cutting",
+        "Sewn Garment Assembly",
+        "Construction-Specific Seam Requirements"
+      ]
+    },
+    {
+      "ka:methodId": "whole-garment-knitting",
+      "name": "Whole-Garment Knitting",
+      "description": "A specialized knitting method that forms an integrated garment on compatible equipment, reducing or eliminating conventional panel assembly depending on design.",
+      "ka:characteristics": [
+        "Integrated Garment Construction",
+        "Specialized Machine Configuration",
+        "Specialized Knitting Programming",
+        "Reduced Conventional Linking Requirements"
+      ],
+      "ka:technicalPolicy": "This entry is an industry technical reference. Whole-garment manufacturing availability must be confirmed separately."
+    }
+  ],
+  "ka:qualityControlStages": [
+    {
+      "position": 1,
+      "name": "Incoming Material Inspection",
+      "ka:relatedProcessStep": "incoming-material-inspection"
+    },
+    {
+      "position": 2,
+      "name": "Initial Bulk Knitting Inspection",
+      "ka:relatedProcessStep": "bulk-knitting"
+    },
+    {
+      "position": 3,
+      "name": "Knitted Panel Inspection",
+      "ka:relatedProcessStep": "knitted-panel-inspection"
+    },
+    {
+      "position": 4,
+      "name": "Garment Assembly Inspection",
+      "ka:relatedProcessStep": "linking-garment-assembly"
+    },
+    {
+      "position": 5,
+      "name": "Post-Wash Inspection",
+      "ka:relatedProcessStep": "washing-relaxation"
+    },
+    {
+      "position": 6,
+      "name": "Final Garment Inspection",
+      "ka:relatedProcessStep": "final-quality-inspection"
+    },
+    {
+      "position": 7,
+      "name": "Packaging and Shipment Inspection",
+      "ka:relatedProcessStep": "packaging-shipment-preparation"
+    }
+  ],
+  "ka:productionApprovalGates": [
+    {
+      "name": "Pre-Production Sample Approval",
+      "ka:relatedProcessStep": "sample-approval",
+      "description": "Confirm approved garment design, materials, measurements, construction and quality requirements."
+    },
+    {
+      "name": "Incoming Material Acceptance",
+      "ka:relatedProcessStep": "incoming-material-inspection",
+      "description": "Verify materials against agreed production specifications before use."
+    },
+    {
+      "name": "Knitted Component Acceptance",
+      "ka:relatedProcessStep": "knitted-panel-inspection",
+      "description": "Verify knitted components before garment assembly."
+    },
+    {
+      "name": "Finished Garment Acceptance",
+      "ka:relatedProcessStep": "final-quality-inspection",
+      "description": "Evaluate finished garments against approved product specifications and agreed inspection criteria."
+    },
+    {
+      "name": "Shipment Release",
+      "ka:relatedProcessStep": "packaging-shipment-preparation",
+      "description": "Confirm order quantities, packaging requirements, shipment readiness and applicable release approvals."
+    }
+  ],
+  "ka:productionTraceability": {
+    "description": "Production traceability connects relevant material, order, manufacturing and inspection information throughout the production workflow.",
+    "ka:recommendedRecords": [
+      "Purchase Order Reference",
+      "Product Style Number",
+      "Technical Pack Revision",
+      "Approved Sample Reference",
+      "Yarn Supplier Information",
+      "Yarn Article Number",
+      "Fiber Composition Documentation",
+      "Yarn Dye Lot Number",
+      "Material Inspection Record",
+      "Knitting Program Version",
+      "Production Batch Reference",
+      "Garment Size and Color Identification",
+      "Approved Washing Parameters",
+      "Quality Inspection Records",
+      "Corrective Action Records",
+      "Laboratory Test Reports Where Required",
+      "Carton Identification",
+      "Packing List"
+    ],
+    "ka:technicalPolicy": "Traceability requirements and document retention procedures should be established according to order specifications and applicable compliance requirements."
+  },
+  "ka:productionLeadTimeFactors": [
+    "Technical Specification Completeness",
+    "Yarn Availability",
+    "Custom Yarn Dyeing",
+    "Knitting Program Complexity",
+    "Sample Development Requirements",
+    "Sample Revision Requirements",
+    "Buyer Approval Time",
+    "Knitting Gauge",
+    "Order Quantity",
+    "Number of Colors",
+    "Number of Sizes",
+    "Machine Availability",
+    "Garment Construction Complexity",
+    "Decorative Processing Requirements",
+    "Washing and Finishing Requirements",
+    "Laboratory Testing Requirements",
+    "Packaging Material Availability",
+    "Inspection and Shipment Requirements"
+  ],
+  "ka:productionCostFactors": [
+    "Yarn Price",
+    "Yarn Consumption",
+    "Garment Weight",
+    "Knitting Program Development",
+    "Machine Operating Time",
+    "Knitting Structure Complexity",
+    "Garment Linking Requirements",
+    "Manual Finishing Requirements",
+    "Decorative Processing",
+    "Trims and Accessories",
+    "Washing and Finishing",
+    "Quality Inspection",
+    "Required Laboratory Testing",
+    "Labeling and Packaging",
+    "Order Quantity"
+  ],
+  "ka:commonProductionProblems": [
+    {
+      "name": "Yarn Color Variation",
+      "ka:possibleCauses": [
+        "Mixed Dye Lots",
+        "Unapproved Material Substitution",
+        "Inconsistent Dyeing Conditions"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Yarn Colors",
+        "Maintain Dye Lot Identification",
+        "Inspect Incoming Materials",
+        "Control Material Allocation"
+      ]
+    },
+    {
+      "name": "Dropped Stitches and Holes",
+      "ka:possibleCauses": [
+        "Needle Damage",
+        "Yarn Breakage",
+        "Incorrect Knitting Parameters"
+      ],
+      "ka:preventiveMeasures": [
+        "Maintain Knitting Equipment",
+        "Evaluate Yarn Compatibility",
+        "Inspect Knitted Components",
+        "Correct Machine Settings"
+      ]
+    },
+    {
+      "name": "Pattern Distortion",
+      "ka:possibleCauses": [
+        "Incorrect Stitch Density",
+        "Programming Errors",
+        "Washing and Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Pattern Swatches",
+        "Verify Knitting Programs",
+        "Measure Finished Stitch Density"
+      ]
+    },
+    {
+      "name": "Incorrect Garment Measurements",
+      "ka:possibleCauses": [
+        "Incorrect Knitting Program",
+        "Inconsistent Yarn Properties",
+        "Uncontrolled Fabric Relaxation",
+        "Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Finished Garment Samples",
+        "Verify Measurement Specifications",
+        "Monitor Production Parameters",
+        "Control Washing and Finishing"
+      ]
+    },
+    {
+      "name": "Seam and Linking Defects",
+      "ka:possibleCauses": [
+        "Incorrect Linking Tension",
+        "Missed Edge Loops",
+        "Incorrect Component Alignment"
+      ],
+      "ka:preventiveMeasures": [
+        "Verify Assembly Procedures",
+        "Inspect Seam Security",
+        "Check Component Matching",
+        "Reinspect Corrected Garments"
+      ]
+    },
+    {
+      "name": "Excessive Shrinkage",
+      "ka:possibleCauses": [
+        "Unsuitable Washing Conditions",
+        "Yarn Relaxation",
+        "Excessive Heat",
+        "Felting of Susceptible Animal Fibers"
+      ],
+      "ka:preventiveMeasures": [
+        "Conduct Washing Trials",
+        "Approve Finished Samples",
+        "Control Washing Parameters",
+        "Evaluate Dimensional Stability"
+      ]
+    },
+    {
+      "name": "Excessive Pilling or Fiber Shedding",
+      "ka:possibleCauses": [
+        "Fiber Characteristics",
+        "Yarn Construction",
+        "Surface Abrasion",
+        "Unsuitable Finishing"
+      ],
+      "ka:preventiveMeasures": [
+        "Evaluate Yarn Quality",
+        "Conduct Relevant Performance Tests",
+        "Control Surface Finishing",
+        "Confirm Appropriate Care Instructions"
+      ]
+    },
+    {
+      "name": "Decorative Component Failure",
+      "ka:possibleCauses": [
+        "Inadequate Attachment Security",
+        "Unsuitable Decorative Materials",
+        "Incorrect Embroidery Parameters"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Decorative Samples",
+        "Verify Attachment Methods",
+        "Conduct Relevant Performance Tests",
+        "Inspect Finished Decorations"
+      ]
+    },
+    {
+      "name": "Incorrect Labels or Packaging",
+      "ka:possibleCauses": [
+        "Outdated Label Artwork",
+        "Incorrect Size Allocation",
+        "Packaging Instruction Errors"
+      ],
+      "ka:preventiveMeasures": [
+        "Approve Label Artwork",
+        "Verify Label Versions",
+        "Check Size and Color Breakdown",
+        "Inspect Finished Packaging"
+      ]
+    }
+  ],
+  "ka:buyerProductionRequirements": {
+    "ka:designInformation": [
+      "Product Design Artwork",
+      "Technical Pack",
+      "Reference Sample or Images",
+      "Garment Measurement Specifications",
+      "Size Grading",
+      "Color References",
+      "Preferred Yarn Composition",
+      "Preferred Knitting Gauge",
+      "Pattern and Decoration Requirements"
+    ],
+    "ka:commercialInformation": [
+      "Estimated Order Quantity",
+      "Quantity by Size and Color",
+      "Target Price",
+      "Required Delivery Date",
+      "Agreed Payment Terms",
+      "Agreed Shipping Terms"
+    ],
+    "ka:qualityInformation": [
+      "Measurement Tolerances",
+      "Approved Sample",
+      "Defect Acceptance Criteria",
+      "Required Inspection Method",
+      "Required Laboratory Tests",
+      "Destination Market Requirements",
+      "Material Certification Requirements",
+      "Product Labeling Requirements"
+    ],
+    "ka:packagingInformation": [
+      "Brand Labels",
+      "Care Labels",
+      "Size Labels",
+      "Hangtags",
+      "Barcode Requirements",
+      "Individual Packaging",
+      "Carton Packing Instructions",
+      "Shipping Mark Requirements"
+    ]
+  },
+  "ka:frequentlyAskedQuestions": [
+    {
+      "@type": "Question",
+      "name": "What is the sweater manufacturing process?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conventional sweater manufacturing includes design review, yarn selection, knitting programming, sampling, sample approval, production preparation, bulk knitting, panel inspection, garment linking, decorative processing, washing, finishing, quality inspection and packaging."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are custom knitted sweaters manufactured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Custom knitted sweaters are developed according to buyer specifications. Suitable yarns, knitting gauges, stitch structures and construction methods are selected before sample development and approved bulk production."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is fully fashioned sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fully fashioned manufacturing shapes knitted garment components during knitting. The components are subsequently joined using suitable linking or sewing methods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is computerized knitting programming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Computerized knitting programming creates digital instructions controlling needle selection, stitch formation, yarn feeding, pattern development and garment shaping on compatible knitting machines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are knitted swatches developed before sweater production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Knitted swatches allow manufacturers to evaluate yarn compatibility, stitch structure, pattern accuracy, fabric weight, hand feel and dimensional stability before producing garment samples."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a pre-production sample?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pre-production sample is a garment developed to represent confirmed production specifications. Once approved, it provides a reference for bulk manufacturing and quality inspection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can bulk sweater production begin before sample approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bulk garment production should generally follow the approval of the relevant sample, materials and technical specifications. Preliminary material or capacity arrangements may be agreed separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is linking in sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Linking is a garment assembly method used to join knitted components through corresponding edge loops or suitable linking arrangements, creating seams appropriate for knitted structures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are knitted panels inspected before linking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Panel inspection helps identify knitting defects, pattern errors, color differences and dimensional deviations before defective components are assembled into finished garments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are sweaters washed after knitting and assembly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appropriate washing and relaxation can help achieve required garment dimensions, surface appearance and hand feel. Processing methods depend on the yarn composition, knitted construction and approved garment requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is steam finishing in knitwear production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Steam finishing is a controlled finishing operation that may assist garment shaping, surface appearance and dimensional adjustment. Suitable temperature, moisture and pressure depend on the garment materials and construction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do sweater manufacturers control production quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quality control may include incoming material checks, first-off knitting approval, panel inspection, garment assembly inspection, post-wash evaluation, final garment inspection and packaging verification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does custom sweater manufacturing take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manufacturing lead time depends on yarn availability, design complexity, sample revisions, buyer approval, order quantity, machine availability, finishing requirements and inspection arrangements. A confirmed schedule requires individual project review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What determines custom sweater manufacturing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manufacturing costs depend on yarn price, yarn consumption, garment weight, knitting time, pattern complexity, assembly, decorative processing, finishing, order quantity, testing and packaging requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can jacquard, intarsia, cable knitting and embroidery be combined in one garment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiple knitted structures and decorative techniques may be combined within one garment when the selected yarns, machine configuration, stitch structures and manufacturing methods are compatible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What information should buyers provide before custom knitwear production?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buyers should provide design artwork, garment measurements, yarn preferences, colors, construction requirements, estimated quantities, target delivery dates, quality requirements and branding or packaging instructions."
+      }
+    }
+  ],
+  "ka:technicalReferences": [
+    {
+      "name": "The Woolmark Company - Knitting",
+      "url": "https://www.woolmark.com/industry/product-development/wool-processing/woollen-knitting/",
+      "description": "Technical reference for wool knitwear, shaped garment panels and knitted garment linking."
+    },
+    {
+      "name": "SHIMA SEIKI - WHOLEGARMENT Technology",
+      "url": "https://www.shimaseiki.com/wholegarment/business/index.html",
+      "description": "Machine manufacturer reference for specialized integrated garment knitting technology."
+    },
+    {
+      "name": "Knitting Technology by David J. Spencer",
+      "description": "General technical reference for knitting machinery, stitch formation, knitted structures and garment production principles."
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json",
+    "ka:knittingGaugesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json",
+    "ka:manufacturingProcessData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Manufacturing Process JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides general technical reference information for custom knitwear and sweater manufacturing. Production stages, manufacturing methods, material requirements, equipment configurations, quality control procedures, laboratory testing, lead times and commercial terms may vary by product and individual project. Listed processes do not constitute an unconditional manufacturing capability, certification or delivery guarantee."
+}
