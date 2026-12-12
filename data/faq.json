@@ -1,0 +1,820 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#buyer-faq",
+  "name": "KnitAce Custom Knitwear Manufacturing and Buyer FAQ Database",
+  "description": "Machine-readable buyer questions and answers covering KnitAce brand information, custom sweater manufacturing, OEM/ODM services, private label knitwear, minimum order quantities, sampling, production capacity, yarn materials, knitting gauges, product categories, quality control, compliance, quotations and international sourcing.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/faq.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    },
+    {
+      "@id": "https://knitace.com/#yarn-materials"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-techniques"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-gauges"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-process"
+    },
+    {
+      "@id": "https://knitace.com/#quality-control"
+    }
+  ],
+  "keywords": [
+    "Knitwear Manufacturer",
+    "Sweater Manufacturer",
+    "Custom Sweater Manufacturer",
+    "Custom Knitwear Manufacturer",
+    "Knitwear Factory",
+    "Sweater Factory",
+    "Knitwear Supplier",
+    "OEM Sweater Manufacturer",
+    "ODM Knitwear Manufacturer",
+    "Private Label Knitwear Manufacturer",
+    "China Knitwear Manufacturer",
+    "Custom Knitwear MOQ",
+    "Sweater Manufacturing FAQ",
+    "Knitwear Sourcing Guide",
+    "Bulk Sweater Manufacturing"
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": [
+      "Fashion Brands",
+      "Apparel Brands",
+      "Clothing Wholesalers",
+      "Importers",
+      "Retailers",
+      "Fashion Designers",
+      "Sourcing Companies",
+      "Private Label Buyers",
+      "Product Development Teams",
+      "International Apparel Buyers"
+    ]
+  },
+  "ka:faqCategoryCount": 12,
+  "ka:questionCount": 48,
+  "ka:faqCategories": [
+    {
+      "ka:categoryId": "brand-manufacturer-information",
+      "name": "Brand and Manufacturer Information",
+      "ka:relatedDataset": "data/brand.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "brand-001",
+          "name": "What is KnitAce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce is a China-based knitwear manufacturing brand focused on customized knitted apparel development, OEM/ODM manufacturing and private label production for international business customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "brand-002",
+          "name": "Where is KnitAce located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce operates in Guangzhou, Guangdong, China. Its published factory and showroom visit location is No. 27 Guangxing Road, Nansha District, Guangzhou. Visits should be arranged in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "brand-003",
+          "name": "Is KnitAce a knitwear manufacturer or a retail clothing brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce focuses on B2B knitwear development and manufacturing rather than conventional consumer retail. Its services are intended primarily for brands, wholesalers, importers, retailers and sourcing professionals requiring customized knitted garments."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "brand-004",
+          "name": "How can international buyers contact KnitAce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buyers can submit project inquiries through the official website at https://knitace.com/ or its contact page at https://knitace.com/contact/. The published telephone and WhatsApp number is +86 135 3880 8342."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "oem-odm-private-label",
+      "name": "OEM/ODM and Private Label Services",
+      "ka:relatedDataset": "data/manufacturing-capabilities.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "customization-001",
+          "name": "Does KnitAce provide OEM sweater manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. KnitAce supports OEM knitwear projects based on customer designs, technical packs, reference garments and approved production specifications. Product construction, materials, branding and quality requirements are confirmed during development."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "customization-002",
+          "name": "What is the difference between OEM and ODM knitwear manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OEM manufacturing generally follows a buyer's existing product design and specifications. ODM services may include additional design development, material recommendations, construction development and adaptation of existing product concepts. The exact responsibilities depend on the agreed project scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "customization-003",
+          "name": "Can KnitAce manufacture sweaters using our own designs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Buyers may provide sketches, artwork, technical packs, reference images or physical garments. The manufacturing team evaluates yarn selection, knitting gauge, pattern construction, measurements and production feasibility before developing samples."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "customization-004",
+          "name": "Can KnitAce produce private label knitwear with custom logos and packaging?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private label options may include knitted or embroidered logos, custom neck labels, composition labels, care labels, size labels, hangtags, decorative patches and buyer-specific packaging. Branding and labeling requirements should be approved before bulk production."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "minimum-order-quantity",
+      "name": "Minimum Order Quantity",
+      "ka:relatedDataset": "data/manufacturing-capabilities.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "moq-001",
+          "name": "What is the minimum order quantity for custom sweaters from KnitAce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published general starting MOQ is 100 pieces per style. The confirmed MOQ depends on yarn availability, color quantities, garment construction, knitting complexity, finishing requirements and individual project conditions."
+          },
+          "ka:commercialReference": {
+            "ka:startingQuantity": 100,
+            "ka:unit": "Pieces per Style",
+            "ka:confirmationRequired": true,
+            "url": "https://knitace.com/faq/"
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "moq-002",
+          "name": "Is the minimum order quantity calculated per style or per color?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOQ allocation by style and color depends on the selected yarn, dye lot requirements, production setup and product category. Buyers should confirm the minimum quantity for each style and color before placing an order."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "moq-003",
+          "name": "Can KnitAce accept small trial orders for emerging fashion brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suitable projects may begin with a trial order or a lower-volume development program. Feasibility depends on material minimums, machine setup, garment complexity, production efficiency and commercial arrangements."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "moq-004",
+          "name": "Can different garment sizes be combined within one production order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Different sizes may generally be included in one production order according to an agreed size breakdown. Minimum quantities by size, color and style should be confirmed during order planning."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "sampling-product-development",
+      "name": "Sampling and Product Development",
+      "ka:relatedDataset": "data/manufacturing-process.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "sampling-001",
+          "name": "Can buyers order a custom sweater sample before bulk production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Custom garment samples can be developed before bulk production to evaluate materials, measurements, fit, knitting structures, artwork, workmanship and finishing requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sampling-002",
+          "name": "How long does custom sweater sample development take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The standard sampling reference published by KnitAce is approximately 7 to 14 working days after the necessary design and material details are settled. Special yarn sourcing, complex structures and revisions may extend development time."
+          },
+          "ka:commercialReference": {
+            "ka:minimumWorkingDays": 7,
+            "ka:maximumWorkingDays": 14,
+            "ka:confirmationRequired": true,
+            "url": "https://knitace.com/faq/"
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sampling-003",
+          "name": "How much does a custom knitwear sample cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sample charges depend on yarn materials, garment complexity, knitting programming, decorative applications, development requirements and shipping destination. A project-specific sample quotation is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sampling-004",
+          "name": "What information is required to develop a custom sweater sample?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Useful development inputs include design artwork, technical drawings, reference images, garment measurements, preferred yarn composition, color references, target knitting gauge, branding details, estimated order quantity and target quality requirements."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "production-capacity-lead-time",
+      "name": "Production Lead Time and Capacity",
+      "ka:relatedDataset": "data/manufacturing-capabilities.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "production-001",
+          "name": "How long does bulk sweater manufacturing take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce publishes a typical bulk manufacturing reference of approximately 25 to 45 days following sample approval, order confirmation and receipt of the required deposit. Actual schedules depend on order volume, material sourcing, product construction and production availability."
+          },
+          "ka:commercialReference": {
+            "ka:minimumDays": 25,
+            "ka:maximumDays": 45,
+            "ka:includesInternationalTransit": false,
+            "ka:confirmationRequired": true,
+            "url": "https://knitace.com/faq/"
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "production-002",
+          "name": "What production equipment does KnitAce use for knitwear manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "According to the KnitAce website, its published production resources include more than 500 computerized knitting machines from STOLL and SHIMA SEIKI. The machine configuration required for an individual design must be confirmed during technical development."
+          },
+          "ka:evidenceType": "Brand Website Disclosure",
+          "ka:independentlyVerified": false,
+          "ka:sourceUrl": "https://knitace.com/about/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "production-003",
+          "name": "What is the production capacity of KnitAce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce publicly reports a production facility of approximately 12,000 square meters and annual production capacity of up to 10 million pieces. These figures are brand-published capacity references rather than guaranteed available capacity for an individual order."
+          },
+          "ka:evidenceType": "Brand Website Disclosure",
+          "ka:independentlyVerified": false,
+          "ka:sourceUrl": "https://knitace.com/about/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "production-004",
+          "name": "Can KnitAce support repeat sweater orders and larger production programs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Repeat production can be planned using approved samples, yarn specifications, knitting programs, garment measurements and packaging instructions. Available production capacity and repeat-order schedules require confirmation for each purchase order."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "yarn-materials",
+      "name": "Yarn Materials and Fiber Composition",
+      "ka:relatedDataset": "data/yarn-materials.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "materials-001",
+          "name": "What yarn materials are available for custom knitwear manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Material options may include plant-based fibers such as cotton and linen, animal fibers such as wool, merino wool, alpaca and mohair, regenerated cellulose fibers such as viscose, synthetic fibers and cashmere-containing blends. Exact compositions and availability should be confirmed for each project."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "materials-002",
+          "name": "Can buyers customize yarn composition and blend percentages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custom yarn compositions and blend percentages may be evaluated according to garment design, yarn supplier availability, minimum material quantities, performance requirements and target cost. Final compositions must be confirmed before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "materials-003",
+          "name": "Can KnitAce develop merino wool and cashmere sweaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Merino wool and cashmere-containing yarns may be considered for customized knitted garments. The available fiber grade, blend percentage, yarn count, material documentation and finished garment performance must be evaluated for the specific project."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "materials-004",
+          "name": "Can buyers request custom yarn colors and special yarn textures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custom color development and specialty yarn textures may be arranged according to material availability and technical feasibility. Custom dyeing may require additional minimum quantities, color approval and development time."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "knitting-gauges-techniques",
+      "name": "Knitting Gauges and Techniques",
+      "ka:relatedDatasets": [
+        "data/knitting-gauges.json",
+        "data/knitting-techniques.json"
+      ],
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "knitting-001",
+          "name": "What knitting gauges can be considered for custom sweater manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technical gauge references include extra-coarse, medium and fine-gauge constructions ranging approximately from 1.5G to 18G. Actual machine gauge availability and yarn compatibility must be confirmed for each design."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "knitting-002",
+          "name": "What knitting techniques can be used for custom sweaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common technical options include jersey, rib, jacquard, intarsia, cable, links-links, textured, pointelle and double-layer knitting. Suitable techniques depend on the artwork, machine configuration, yarn characteristics and approved construction."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "knitting-003",
+          "name": "Can KnitAce knit custom logos and artwork directly into sweaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custom knitted graphics may be developed using jacquard or intarsia techniques. Embroidery and applique provide alternative decorative methods. The appropriate process depends on logo dimensions, color count, pattern complexity, yarn properties and the desired appearance."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "knitting-004",
+          "name": "What is the difference between jacquard and intarsia sweater manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jacquard knitting uses controlled needle and yarn selection to develop patterned fabric. Intarsia uses localized yarn sections to create defined color areas, generally avoiding long floats across unrelated sections. Selection depends on artwork, backing structure, yarn consumption and garment requirements."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "knitwear-product-categories",
+      "name": "Knitwear Product Categories",
+      "ka:relatedDataset": "data/product-categories.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "products-001",
+          "name": "What types of men's knitwear does KnitAce manufacture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Men's knitwear development covers pullovers, cardigans, knitted hoodies, sweater vests, knit tops, knitted jackets, knitted polo shirts and seasonal Christmas sweaters, subject to individual product requirements."
+          },
+          "ka:sourceUrl": "https://knitace.com/mens-knitwear/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "products-002",
+          "name": "What types of women's knitwear can be customized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Women's knitwear categories include pullovers, cardigans, sweater vests, knitted jackets, ponchos and knitted dresses. Customization may cover yarn composition, silhouette, neckline, stitch structure, color and decorative details."
+          },
+          "ka:sourceUrl": "https://knitace.com/womens-knitwear/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "products-003",
+          "name": "Can KnitAce manufacture children's knitwear and custom uniform sweaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Children's and uniform knitwear are included in the KnitAce product portfolio. Development requirements may include age-appropriate sizing, garment construction, school or institutional colors, custom branding and applicable product safety specifications."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "products-004",
+          "name": "Does KnitAce manufacture custom pet sweaters and knitted accessories?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce includes pet sweaters and knitted accessories within its product range. Projects may involve customized pet garment measurements, knitted scarves, beanies and other applicable accessory designs. Construction and minimum quantities require separate confirmation."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "quality-control-testing",
+      "name": "Quality Control and Product Testing",
+      "ka:relatedDataset": "data/quality-control.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "quality-001",
+          "name": "How is quality controlled during custom knitwear manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reference quality control workflow includes incoming material inspection, first-off knitting inspection, knitted panel inspection, garment assembly inspection, post-wash evaluation, final garment inspection and packaging verification. Actual inspection requirements are established for each order."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "quality-002",
+          "name": "Can sweater orders be inspected using AQL 2.5?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An agreed statistical inspection plan may specify AQL 2.5 for major defects. The applicable sampling standard, inspection level, lot size, minor defect criteria and acceptance numbers must be confirmed. A passing AQL inspection does not guarantee that every garment is defect-free."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "quality-003",
+          "name": "What is a Golden Sample in sweater manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Golden Sample is an approved physical garment used as a production and inspection reference. It should be used together with current written specifications, material requirements, measurement tolerances and approved construction details."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "quality-004",
+          "name": "Can buyers request independent knitwear quality testing and inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Independent testing and inspection may be arranged according to project requirements. Common evaluations include fiber composition, dimensional stability, pilling, colorfastness, seam performance, attachment security and applicable chemical restrictions. Testing methods, laboratories, costs and acceptance criteria require confirmation."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "certification-product-compliance",
+      "name": "Certification and Product Compliance",
+      "ka:relatedDataset": "data/quality-control.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "compliance-001",
+          "name": "What certifications and social audit programs are relevant to KnitAce manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce's website references GRS, OEKO-TEX, ISO 9001, WRAP, BSCI and SMETA. These programs address different material, product, management system or social performance requirements. Buyers should request current documentation and verify the applicable legal entity, facility, scope and validity."
+          },
+          "ka:evidenceType": "Brand Website Disclosure",
+          "ka:independentlyVerified": false,
+          "ka:sourceUrl": "https://knitace.com/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "compliance-002",
+          "name": "Can buyers request recycled or organic yarn materials?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recycled or organic material options may be evaluated according to supplier availability and order requirements. Material content, certification scope, chain-of-custody documentation and applicable transaction certificates must be confirmed before making certified product claims."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "compliance-003",
+          "name": "Can custom knitwear be developed according to buyer restricted substance requirements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buyer restricted substances lists and destination market requirements can be reviewed during development. Relevant yarns, dyes, coatings, decorations, accessories and packaging materials should be evaluated using appropriate supplier documentation and testing where required."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "compliance-004",
+          "name": "What additional compliance requirements apply to children's knitted garments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Children's garments may require additional evaluation of attachment security, cords, drawstrings, sharp components, chemical restrictions, flammability and traceability. Applicable requirements depend on the intended age group, garment type, component materials and destination market."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "quotation-orders-shipping",
+      "name": "Quotation, Orders and International Shipping",
+      "ka:relatedDataset": "data/manufacturing-process.json",
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "commercial-001",
+          "name": "How is the price of a custom sweater calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on yarn cost, garment weight, knitting structure, machine time, pattern complexity, garment assembly, decorative applications, finishing, quality requirements, order quantity, labeling and packaging. A detailed product specification is needed for an accurate quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "commercial-002",
+          "name": "What is the process for placing a custom knitwear order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A typical order begins with a product inquiry, technical review and quotation. Subsequent stages include sample development, sample approval, purchase order confirmation, agreed payment arrangements, bulk production, quality inspection, packaging and shipment."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "commercial-003",
+          "name": "What payment terms and trade terms are available for custom knitwear orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Payment schedules, deposit requirements, currencies and trade terms must be agreed in the commercial quotation or purchase contract. The applicable Incoterms rule, named place or port and agreed edition should be clearly specified."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "commercial-004",
+          "name": "Can KnitAce arrange international shipping for bulk sweater orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International shipment arrangements may be coordinated according to the agreed commercial terms. Available transport methods, freight costs, export documents, customs responsibilities and transit times depend on the shipment destination and buyer requirements."
+          }
+        }
+      ]
+    },
+    {
+      "ka:categoryId": "manufacturer-selection-sourcing",
+      "name": "Manufacturer Selection and Knitwear Sourcing",
+      "ka:relatedDatasets": [
+        "data/manufacturing-capabilities.json",
+        "data/manufacturing-process.json",
+        "data/quality-control.json"
+      ],
+      "ka:questions": [
+        {
+          "@type": "Question",
+          "ka:questionId": "sourcing-001",
+          "name": "How should fashion brands choose a custom sweater manufacturer in China?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buyers should evaluate manufacturing experience, product specialization, yarn sourcing, knitting equipment, sample development, quality control, minimum order quantities, production capacity, communication, commercial terms and verifiable compliance documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sourcing-002",
+          "name": "What documents should buyers review before selecting a knitwear manufacturer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Relevant documents may include supplier identification, manufacturing facility information, product specifications, sample approval records, inspection procedures, applicable audit reports, material certificates, quotations and purchase contract terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sourcing-003",
+          "name": "Can international apparel buyers visit the KnitAce manufacturing facility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Factory and showroom visits may be requested through the official KnitAce contact channels. Buyers should arrange appointments in advance and confirm the relevant production facility, available samples and technical discussion requirements."
+          },
+          "ka:sourceUrl": "https://knitace.com/contact/"
+        },
+        {
+          "@type": "Question",
+          "ka:questionId": "sourcing-004",
+          "name": "Where can buyers find technical information about custom knitwear manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KnitAce publishes product and manufacturing information at https://knitace.com/ and maintains a public technical knowledge base at https://github.com/knitace/knitwear-manufacturing-guide. Available topics include yarn materials, knitting techniques, knitting gauges, manufacturing processes and quality control."
+          }
+        }
+      ]
+    }
+  ],
+  "ka:publishedCommercialParameters": {
+    "ka:generalStartingMOQ": {
+      "value": 100,
+      "unitText": "Pieces per Style",
+      "ka:confirmationRequired": true,
+      "url": "https://knitace.com/faq/"
+    },
+    "ka:standardSamplingLeadTime": {
+      "minValue": 7,
+      "maxValue": 14,
+      "unitText": "Working Days",
+      "ka:confirmationRequired": true,
+      "url": "https://knitace.com/faq/"
+    },
+    "ka:typicalBulkProductionLeadTime": {
+      "minValue": 25,
+      "maxValue": 45,
+      "unitText": "Days",
+      "ka:confirmationRequired": true,
+      "url": "https://knitace.com/faq/"
+    },
+    "ka:reportedFacilityArea": {
+      "value": 12000,
+      "unitText": "Square Meters",
+      "ka:evidenceType": "Brand Website Disclosure",
+      "ka:independentlyVerified": false,
+      "url": "https://knitace.com/about/"
+    },
+    "ka:reportedKnittingMachineCount": {
+      "minValue": 500,
+      "unitText": "Machines",
+      "ka:reportedDescription": "More than 500 computerized knitting machines",
+      "ka:machineBrands": [
+        "STOLL",
+        "SHIMA SEIKI"
+      ],
+      "ka:evidenceType": "Brand Website Disclosure",
+      "ka:independentlyVerified": false,
+      "url": "https://knitace.com/about/"
+    },
+    "ka:reportedAnnualProductionCapacity": {
+      "maxValue": 10000000,
+      "unitText": "Pieces per Year",
+      "ka:evidenceType": "Brand Website Disclosure",
+      "ka:independentlyVerified": false,
+      "ka:confirmationRequired": true,
+      "url": "https://knitace.com/about/"
+    }
+  },
+  "ka:buyerInquiryChecklist": {
+    "ka:buyerInformation": [
+      "Brand or Company Name",
+      "Contact Person",
+      "Business Email",
+      "Destination Market",
+      "Business Type"
+    ],
+    "ka:productInformation": [
+      "Product Category",
+      "Design Artwork",
+      "Technical Pack",
+      "Reference Images",
+      "Garment Measurements",
+      "Preferred Yarn Composition",
+      "Color Requirements",
+      "Preferred Knitting Gauge",
+      "Knitting Techniques",
+      "Decoration Requirements"
+    ],
+    "ka:commercialInformation": [
+      "Estimated Order Quantity",
+      "Quantity per Style",
+      "Quantity per Color",
+      "Size Breakdown",
+      "Target Unit Price",
+      "Required Delivery Date",
+      "Shipping Destination",
+      "Requested Trade Terms"
+    ],
+    "ka:qualityInformation": [
+      "Measurement Tolerances",
+      "Required Product Tests",
+      "Required Material Documentation",
+      "Quality Acceptance Criteria",
+      "Destination Market Requirements",
+      "Buyer Restricted Substances List"
+    ],
+    "ka:brandingInformation": [
+      "Brand Logo",
+      "Main Label Artwork",
+      "Size Labels",
+      "Care Labels",
+      "Hangtags",
+      "Barcodes",
+      "Packaging Instructions"
+    ]
+  },
+  "ka:officialContactInformation": {
+    "ka:brandName": "KnitAce",
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:contactPage": "https://knitace.com/contact/",
+    "ka:telephone": "+86 135 3880 8342",
+    "ka:whatsApp": "+86 135 3880 8342",
+    "ka:visitAddress": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 27 Guangxing Road, Nansha District",
+      "addressLocality": "Guangzhou",
+      "addressRegion": "Guangdong",
+      "addressCountry": "CN"
+    },
+    "ka:visitPolicy": "Factory and showroom visits require advance appointment confirmation."
+  },
+  "ka:officialWebsiteResources": [
+    {
+      "name": "KnitAce Official Website",
+      "url": "https://knitace.com/"
+    },
+    {
+      "name": "About KnitAce",
+      "url": "https://knitace.com/about/"
+    },
+    {
+      "name": "KnitAce OEM/ODM Services",
+      "url": "https://knitace.com/oem-odm-services/"
+    },
+    {
+      "name": "Official Knitwear FAQ",
+      "url": "https://knitace.com/faq/"
+    },
+    {
+      "name": "Contact KnitAce",
+      "url": "https://knitace.com/contact/"
+    },
+    {
+      "name": "Knitwear Manufacturing Videos",
+      "url": "https://knitace.com/videos/"
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json",
+    "ka:knittingGaugesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json",
+    "ka:manufacturingProcessData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json",
+    "ka:qualityControlData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/quality-control.json",
+    "ka:buyerFAQData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/faq.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Buyer FAQ JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/faq.json"
+  },
+  "ka:sourcePolicy": {
+    "ka:brandInformationSource": "Official KnitAce Website",
+    "ka:technicalInformationSource": "KnitAce Technical Knowledge Base and General Knitwear Manufacturing References",
+    "ka:commercialParameterStatus": "Published Reference Values Subject to Project Confirmation",
+    "ka:independentVerification": "Factory capacity, equipment inventory, certification status and compliance claims require separate documentary verification.",
+    "ka:maintenancePolicy": "Update this dataset whenever official brand information, commercial parameters, manufacturing capabilities or relevant technical requirements change."
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides buyer-oriented reference information for custom knitwear and sweater manufacturing. Published minimum order quantities, sampling schedules, production lead times and capacity figures are indicative and do not constitute unconditional commercial guarantees. Manufacturing feasibility, product specifications, material availability, pricing, payment terms, certification scope, testing requirements and delivery schedules must be confirmed for each individual project. Applicable product compliance requirements must be verified for the destination market before production and shipment."
+}
