@@ -92,8 +92,8 @@ Minimum order quantities, sampling schedules and production lead times depend on
 Explore technical guides and practical resources for knitwear sourcing, product development and garment manufacturing.
 
 ### Published Technical Guides
-
 - [Custom Knitwear Manufacturing Guide](custom-knitwear-manufacturing-guide.md) — A comprehensive guide to knitwear production, yarn selection, knitting gauge, sampling, OEM/ODM manufacturing and quality control.
+- [Sweater Manufacturing Process](sweater-manufacturing-process.md) — A technical guide to yarn preparation, knitting programming, garment assembly, washing, finishing and quality inspection.
 
 ### Additional Technical Topics
 
