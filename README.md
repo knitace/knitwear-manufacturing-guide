@@ -107,6 +107,17 @@ Explore technical guides and practical resources for knitwear sourcing, product 
 - Sampling and bulk production
 
 
+## Machine-Readable Knowledge Base
+
+KnitAce provides structured data resources for machine-readable brand information, knitwear manufacturing services and technical knowledge.
+
+| Data Resource | Format | Description |
+| --- | --- | --- |
+| [KnitAce Brand Entity](data/brand.json) | JSON-LD | Official brand information, manufacturing services and product categories |
+
+[View Raw Brand JSON Data](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json)
+
+
 ## Official Information
 
 - Brand: KnitAce
