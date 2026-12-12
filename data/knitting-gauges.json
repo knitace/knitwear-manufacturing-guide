@@ -1,0 +1,1320 @@
+
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#knitting-gauges",
+  "name": "KnitAce Knitwear Knitting Gauges Database",
+  "description": "Machine-readable technical knowledge covering flat knitting machine gauges, needle spacing, yarn count systems, knitting structures, garment applications, gauge selection, production considerations and quality control for custom knitwear and sweater manufacturing.",
+  "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/knitting-gauges.json",
+  "version": "1.0",
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "about": [
+    {
+      "@id": "https://knitace.com/#brand"
+    },
+    {
+      "@id": "https://knitace.com/#manufacturing-services"
+    },
+    {
+      "@id": "https://knitace.com/#product-categories"
+    },
+    {
+      "@id": "https://knitace.com/#yarn-materials"
+    },
+    {
+      "@id": "https://knitace.com/#knitting-techniques"
+    }
+  ],
+  "keywords": [
+    "Knitting Gauge",
+    "Sweater Knitting Gauge",
+    "Flat Knitting Machine Gauge",
+    "Knitwear Manufacturer",
+    "Sweater Manufacturer",
+    "Fine Gauge Knitwear Manufacturer",
+    "Chunky Knit Sweater Manufacturer",
+    "Custom Knitting Gauge",
+    "Yarn Count and Knitting Gauge",
+    "OEM Knitwear Manufacturing"
+  ],
+  "ka:gaugeCount": 12,
+  "ka:gaugeReferenceRange": {
+    "ka:minimumGauge": 1.5,
+    "ka:maximumGauge": 18,
+    "ka:unit": "Needles per Inch",
+    "description": "Illustrative flat knitting gauge references ranging from extra-coarse to fine-gauge garment construction. Individual machine specifications and actual manufacturing availability require confirmation."
+  },
+  "ka:gaugeDefinition": {
+    "name": "Knitting Machine Gauge",
+    "alternateName": [
+      "Machine Gauge",
+      "Needle Gauge",
+      "Flat Knitting Gauge"
+    ],
+    "description": "For conventional E-gauge knitting machines, gauge represents the nominal number of needles per inch in one needle bed.",
+    "ka:measurementUnit": "Needles per Inch",
+    "ka:referenceLengthMillimeters": 25.4,
+    "ka:needlePitchFormula": "Needle Pitch in Millimeters = 25.4 / Gauge",
+    "ka:technicalPolicy": "Nominal machine gauge, effective working needle arrangement and finished fabric stitch density are separate technical parameters."
+  },
+  "ka:gaugeCategories": [
+    {
+      "name": "Extra-Coarse Gauge",
+      "ka:categoryId": "extra-coarse-gauge",
+      "ka:gauges": [1.5, 2],
+      "description": "Extra-coarse knitting references commonly associated with bulky yarns and pronounced knitted textures."
+    },
+    {
+      "name": "Coarse Gauge",
+      "ka:categoryId": "coarse-gauge",
+      "ka:gauges": [3],
+      "description": "Coarse knitting references for chunky sweaters and substantial textured structures."
+    },
+    {
+      "name": "Medium-Coarse Gauge",
+      "ka:categoryId": "medium-coarse-gauge",
+      "ka:gauges": [5, 7],
+      "description": "Knitting references for medium-heavy sweaters, cables, graphic patterns and textured garments."
+    },
+    {
+      "name": "Medium Gauge",
+      "ka:categoryId": "medium-gauge",
+      "ka:gauges": [8, 9, 10],
+      "description": "Knitting references for everyday sweaters, cardigans and versatile knitted apparel."
+    },
+    {
+      "name": "Medium-Fine Gauge",
+      "ka:categoryId": "medium-fine-gauge",
+      "ka:gauges": [12],
+      "description": "A knitting reference suitable for many refined sweater, polo shirt and lightweight garment constructions."
+    },
+    {
+      "name": "Fine Gauge",
+      "ka:categoryId": "fine-gauge",
+      "ka:gauges": [14, 16, 18],
+      "description": "Fine knitting references for lightweight garments, smaller stitch structures and refined knitted surfaces."
+    }
+  ],
+  "ka:gaugeSpecifications": [
+    {
+      "ka:gaugeId": "1-5g",
+      "name": "1.5G Knitting",
+      "ka:gaugeValue": 1.5,
+      "ka:nominalNeedlePitchMillimeters": 16.933,
+      "ka:category": "extra-coarse-gauge",
+      "description": "An extra-coarse knitting reference associated with bulky yarn constructions and large visible loops.",
+      "ka:typicalYarns": [
+        "Extra-Bulky Wool Yarns",
+        "Bulky Acrylic Yarns",
+        "Thick Blended Yarns",
+        "Selected Specialty Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Chunky Jersey Knitting",
+        "Coarse Rib Knitting",
+        "Large Cable Knitting",
+        "Textured Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Extra-Chunky Sweaters",
+        "Oversized Winter Sweaters",
+        "Heavy Textured Knitwear",
+        "Chunky Knitted Accessories"
+      ],
+      "ka:typicalSeasons": [
+        "Autumn",
+        "Winter"
+      ],
+      "ka:qualityConsiderations": [
+        "Yarn Feeding Compatibility",
+        "Loop Stability",
+        "Garment Weight",
+        "Seam Strength",
+        "Dimensional Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "2g",
+      "name": "2G Knitting",
+      "ka:gaugeValue": 2,
+      "ka:nominalNeedlePitchMillimeters": 12.7,
+      "ka:category": "extra-coarse-gauge",
+      "description": "An extra-coarse knitting reference suitable for selected bulky yarns and substantial garment textures.",
+      "ka:typicalYarns": [
+        "Bulky Wool Yarns",
+        "Thick Cotton Yarns",
+        "Acrylic Blends",
+        "Textured Blended Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Coarse Jersey Knitting",
+        "Rib Knitting",
+        "Cable Knitting",
+        "Textured Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Chunky Sweaters",
+        "Heavy Cardigans",
+        "Textured Knitted Jackets",
+        "Winter Accessories"
+      ],
+      "ka:typicalSeasons": [
+        "Autumn",
+        "Winter"
+      ],
+      "ka:qualityConsiderations": [
+        "Yarn Thickness Consistency",
+        "Loop Formation",
+        "Garment Weight",
+        "Fabric Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "3g",
+      "name": "3G Knitting",
+      "ka:gaugeValue": 3,
+      "ka:nominalNeedlePitchMillimeters": 8.467,
+      "ka:category": "coarse-gauge",
+      "description": "A coarse knitting reference commonly used for pronounced cable patterns and substantial knitted textures.",
+      "ka:typicalYarns": [
+        "Wool",
+        "Lambswool",
+        "Acrylic",
+        "Mohair Blends",
+        "Thick Blended Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Cable Knitting",
+        "Rib Knitting",
+        "Jersey Knitting",
+        "Links-Links Knitting",
+        "Textured Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Chunky Cable Knit Sweaters",
+        "Winter Cardigans",
+        "Oversized Knitwear",
+        "Heavy Sweater Vests",
+        "Knitted Scarves"
+      ],
+      "ka:typicalSeasons": [
+        "Autumn",
+        "Winter",
+        "Early Spring"
+      ],
+      "ka:qualityConsiderations": [
+        "Cable Pattern Definition",
+        "Garment Weight",
+        "Stitch Tension",
+        "Dimensional Stability",
+        "Component Alignment"
+      ]
+    },
+    {
+      "ka:gaugeId": "5g",
+      "name": "5G Knitting",
+      "ka:gaugeValue": 5,
+      "ka:nominalNeedlePitchMillimeters": 5.08,
+      "ka:category": "medium-coarse-gauge",
+      "description": "A medium-coarse knitting reference suitable for textured sweaters, cable patterns and selected graphic designs.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Wool",
+        "Lambswool",
+        "Acrylic",
+        "Cashmere Blends",
+        "Mohair Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Cable Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Rib Knitting",
+        "Links-Links Knitting",
+        "Jersey Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Cable Knit Sweaters",
+        "Jacquard Sweaters",
+        "Knitted Jackets",
+        "Christmas Sweaters",
+        "Textured Cardigans"
+      ],
+      "ka:typicalSeasons": [
+        "Autumn",
+        "Winter",
+        "Early Spring"
+      ],
+      "ka:qualityConsiderations": [
+        "Pattern Accuracy",
+        "Stitch Density",
+        "Yarn Compatibility",
+        "Fabric Weight",
+        "Garment Measurements"
+      ]
+    },
+    {
+      "ka:gaugeId": "7g",
+      "name": "7G Knitting",
+      "ka:gaugeValue": 7,
+      "ka:nominalNeedlePitchMillimeters": 3.629,
+      "ka:category": "medium-coarse-gauge",
+      "description": "A versatile medium-coarse knitting reference for sweaters, cardigans and decorative knitted structures.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Wool",
+        "Merino Wool",
+        "Acrylic",
+        "Viscose Blends",
+        "Blended Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Cable Knitting",
+        "Tuck Stitch Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Pullover Sweaters",
+        "Knitted Cardigans",
+        "Sweater Vests",
+        "Knitted Polo Shirts",
+        "Knitted Jackets",
+        "Pet Sweaters"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Autumn",
+        "Winter"
+      ],
+      "ka:qualityConsiderations": [
+        "Stitch Consistency",
+        "Pattern Definition",
+        "Garment Fit",
+        "Rib Recovery",
+        "Washing Performance"
+      ]
+    },
+    {
+      "ka:gaugeId": "8g",
+      "name": "8G Knitting",
+      "ka:gaugeValue": 8,
+      "ka:nominalNeedlePitchMillimeters": 3.175,
+      "ka:category": "medium-gauge",
+      "description": "A medium-gauge technical reference for knitted apparel requiring a balance between stitch definition and fabric substance.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Merino Wool Blends",
+        "Viscose Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Textured Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Casual Sweaters",
+        "Knitted Cardigans",
+        "Graphic Knitwear",
+        "Children's Knitwear"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Autumn",
+        "Winter"
+      ],
+      "ka:qualityConsiderations": [
+        "Machine Availability",
+        "Yarn Count Compatibility",
+        "Stitch Density",
+        "Pattern Accuracy",
+        "Dimensional Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "9g",
+      "name": "9G Knitting",
+      "ka:gaugeValue": 9,
+      "ka:nominalNeedlePitchMillimeters": 2.822,
+      "ka:category": "medium-gauge",
+      "description": "A medium-gauge knitting reference commonly associated with versatile everyday sweaters and refined graphic patterns.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Wool",
+        "Merino Wool",
+        "Acrylic",
+        "Viscose",
+        "Blended Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Cable Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Everyday Sweaters",
+        "Jacquard Knitwear",
+        "Knitted Cardigans",
+        "Knitted Polo Shirts",
+        "Sweater Vests"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Autumn",
+        "Winter"
+      ],
+      "ka:qualityConsiderations": [
+        "Stitch Definition",
+        "Color Boundary Accuracy",
+        "Garment Measurements",
+        "Surface Uniformity",
+        "Dimensional Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "10g",
+      "name": "10G Knitting",
+      "ka:gaugeValue": 10,
+      "ka:nominalNeedlePitchMillimeters": 2.54,
+      "ka:category": "medium-gauge",
+      "description": "A medium-gauge knitting reference for sweaters, knitted tops and selected lightweight or structured garments.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Merino Wool",
+        "Viscose",
+        "Acrylic",
+        "Wool Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Pointelle Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Knitted Tops",
+        "Pullover Sweaters",
+        "Knitted Cardigans",
+        "Sweater Vests",
+        "Uniform Knitwear"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Autumn",
+        "Winter Layering"
+      ],
+      "ka:qualityConsiderations": [
+        "Stitch Density",
+        "Yarn Tension",
+        "Pattern Alignment",
+        "Garment Fit",
+        "Wash Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "12g",
+      "name": "12G Knitting",
+      "ka:gaugeValue": 12,
+      "ka:nominalNeedlePitchMillimeters": 2.117,
+      "ka:category": "medium-fine-gauge",
+      "description": "A medium-fine knitting reference commonly selected for refined knitted surfaces, lightweight garments and defined graphic patterns.",
+      "ka:typicalYarns": [
+        "Cotton",
+        "Merino Wool",
+        "Cashmere",
+        "Viscose",
+        "Acrylic Blends",
+        "Nylon Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Jersey Knitting",
+        "Rib Knitting",
+        "Jacquard Knitting",
+        "Intarsia Knitting",
+        "Pointelle Knitting",
+        "Selected Cable Structures"
+      ],
+      "ka:typicalApplications": [
+        "Fine Sweaters",
+        "Knitted Polo Shirts",
+        "Sweater Vests",
+        "Knitted Tops",
+        "Lightweight Cardigans",
+        "Knitted Dresses"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter Layering"
+      ],
+      "ka:qualityConsiderations": [
+        "Fine Stitch Definition",
+        "Yarn Compatibility",
+        "Pattern Accuracy",
+        "Garment Drape",
+        "Dimensional Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "14g",
+      "name": "14G Knitting",
+      "ka:gaugeValue": 14,
+      "ka:nominalNeedlePitchMillimeters": 1.814,
+      "ka:category": "fine-gauge",
+      "description": "A fine-gauge knitting reference for refined surfaces and selected lightweight knitted garments.",
+      "ka:typicalYarns": [
+        "Fine Cotton Yarns",
+        "Fine Merino Wool",
+        "Cashmere",
+        "Viscose Blends",
+        "Modal Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Fine Jersey Knitting",
+        "Fine Rib Knitting",
+        "Selected Jacquard Structures",
+        "Selected Intarsia Structures",
+        "Pointelle Knitting"
+      ],
+      "ka:typicalApplications": [
+        "Fine-Gauge Sweaters",
+        "Knitted Polo Shirts",
+        "Lightweight Cardigans",
+        "Knitted Dresses",
+        "Fine Knit Tops"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter Layering"
+      ],
+      "ka:qualityConsiderations": [
+        "Yarn Evenness",
+        "Dropped Stitch Prevention",
+        "Needle Compatibility",
+        "Surface Uniformity",
+        "Garment Measurements"
+      ]
+    },
+    {
+      "ka:gaugeId": "16g",
+      "name": "16G Knitting",
+      "ka:gaugeValue": 16,
+      "ka:nominalNeedlePitchMillimeters": 1.588,
+      "ka:category": "fine-gauge",
+      "description": "A fine-gauge knitting reference suitable for selected fine yarns and garments requiring small, closely spaced stitches.",
+      "ka:typicalYarns": [
+        "Fine Merino Wool",
+        "Fine Cotton Yarns",
+        "Fine Cashmere Yarns",
+        "Viscose Blends",
+        "Lyocell Blends"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Fine Jersey Knitting",
+        "Fine Rib Knitting",
+        "Selected Fine Jacquard Patterns",
+        "Selected Lightweight Openwork"
+      ],
+      "ka:typicalApplications": [
+        "Fine-Gauge Merino Sweaters",
+        "Lightweight Knit Tops",
+        "Knitted Polo Shirts",
+        "Fine Knitted Dresses",
+        "Fitted Knitwear"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter Layering"
+      ],
+      "ka:qualityConsiderations": [
+        "Fine Yarn Quality",
+        "Needle and Yarn Compatibility",
+        "Stitch Formation",
+        "Fabric Transparency",
+        "Dimensional Stability"
+      ]
+    },
+    {
+      "ka:gaugeId": "18g",
+      "name": "18G Knitting",
+      "ka:gaugeValue": 18,
+      "ka:nominalNeedlePitchMillimeters": 1.411,
+      "ka:category": "fine-gauge",
+      "description": "A high fine-gauge knitting reference associated with selected fine yarn constructions and small knitted loops.",
+      "ka:typicalYarns": [
+        "Fine Merino Wool",
+        "Fine Cotton Yarns",
+        "Fine Cashmere Yarns",
+        "Fine Viscose Blends",
+        "Selected Fine Blended Yarns"
+      ],
+      "ka:typicalKnittingTechniques": [
+        "Fine Jersey Knitting",
+        "Fine Rib Knitting",
+        "Selected Fine Jacquard Structures",
+        "Selected Fine Intarsia Structures"
+      ],
+      "ka:typicalApplications": [
+        "Lightweight Fine-Gauge Sweaters",
+        "Fine Merino Knitwear",
+        "Knitted Polo Shirts",
+        "Fine Sweater Vests",
+        "Lightweight Layering Garments"
+      ],
+      "ka:typicalSeasons": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter Layering"
+      ],
+      "ka:qualityConsiderations": [
+        "Fine Yarn Evenness",
+        "Yarn Feeding Stability",
+        "Needle Compatibility",
+        "Stitch Consistency",
+        "Hole Prevention",
+        "Finishing and Measurement Control"
+      ]
+    }
+  ],
+  "ka:machineGaugeAndFabricDensity": {
+    "ka:machineGauge": {
+      "description": "Nominal needle density on a knitting machine needle bed.",
+      "ka:unit": "Needles per Inch"
+    },
+    "ka:effectiveNeedleArrangement": {
+      "description": "The actual selection and spacing of working needles used for a specific knitted structure.",
+      "ka:influencingFactors": [
+        "Needle Selection",
+        "Needle Bed Configuration",
+        "Multi-Gauge Machine Design",
+        "Knitting Program",
+        "Stitch Structure"
+      ]
+    },
+    "ka:fabricStitchDensity": {
+      "description": "The measured number of knitted wales and courses over a defined fabric length after specified relaxation or finishing.",
+      "ka:measurementParameters": [
+        "Wales per Centimeter",
+        "Courses per Centimeter",
+        "Wales per Inch",
+        "Courses per Inch",
+        "Measurement Condition"
+      ],
+      "ka:influencingFactors": [
+        "Yarn Count",
+        "Yarn Elasticity",
+        "Stitch Length",
+        "Knitting Structure",
+        "Knitting Tension",
+        "Fabric Relaxation",
+        "Washing and Finishing"
+      ]
+    },
+    "ka:technicalPolicy": "Machine gauge must not be directly interpreted as finished fabric stitches per inch. Actual stitch density must be measured on an appropriately conditioned knitted sample."
+  },
+  "ka:multiGaugeKnitting": {
+    "name": "Multi-Gauge Knitting",
+    "description": "Selected flat knitting machine configurations allow different working needle arrangements or gauge effects within a garment or production program.",
+    "ka:possibleApproaches": [
+      "Full Needle Knitting",
+      "Alternate Needle Selection",
+      "Selected Needle Arrangements",
+      "Compatible Multi-Gauge Machine Configuration"
+    ],
+    "ka:possibleApplications": [
+      "Contrasting Fabric Textures",
+      "Mixed Stitch Structures",
+      "Coarse and Fine Visual Effects",
+      "Decorative Pattern Development"
+    ],
+    "ka:technicalPolicy": "Multi-gauge terminology and available working arrangements depend on the machine manufacturer, machine model, needle configuration and yarn compatibility. Actual production feasibility requires confirmation."
+  },
+  "ka:yarnCountSystems": [
+    {
+      "name": "Metric Yarn Count",
+      "alternateName": "Nm",
+      "ka:systemType": "Indirect Count",
+      "description": "Yarn length in meters per gram, equivalent to kilometers per kilogram.",
+      "ka:countRelationship": "Higher Nm generally indicates lower linear density.",
+      "ka:formula": "Nm = 1000 / Tex"
+    },
+    {
+      "name": "English Cotton Count",
+      "alternateName": "Ne",
+      "ka:systemType": "Indirect Count",
+      "description": "The number of 840-yard yarn lengths per pound.",
+      "ka:countRelationship": "Higher Ne generally indicates lower linear density.",
+      "ka:formula": "Ne = 590.54 / Tex"
+    },
+    {
+      "name": "Tex",
+      "ka:systemType": "Direct Count",
+      "description": "Yarn mass in grams per 1000 meters.",
+      "ka:countRelationship": "Higher Tex indicates higher linear density."
+    },
+    {
+      "name": "Decitex",
+      "alternateName": "dtex",
+      "ka:systemType": "Direct Count",
+      "description": "Yarn mass in grams per 10000 meters.",
+      "ka:formula": "dtex = Tex * 10"
+    },
+    {
+      "name": "Denier",
+      "alternateName": "D",
+      "ka:systemType": "Direct Count",
+      "description": "Yarn mass in grams per 9000 meters.",
+      "ka:formula": "Denier = Tex * 9"
+    }
+  ],
+  "ka:yarnCountConversions": [
+    {
+      "ka:fromUnit": "Nm",
+      "ka:toUnit": "Tex",
+      "ka:formula": "Tex = 1000 / Nm"
+    },
+    {
+      "ka:fromUnit": "Tex",
+      "ka:toUnit": "Nm",
+      "ka:formula": "Nm = 1000 / Tex"
+    },
+    {
+      "ka:fromUnit": "Ne",
+      "ka:toUnit": "Tex",
+      "ka:formula": "Tex = 590.54 / Ne"
+    },
+    {
+      "ka:fromUnit": "Tex",
+      "ka:toUnit": "Ne",
+      "ka:formula": "Ne = 590.54 / Tex"
+    },
+    {
+      "ka:fromUnit": "Ne",
+      "ka:toUnit": "Nm",
+      "ka:formula": "Nm = Ne * 1.6934"
+    },
+    {
+      "ka:fromUnit": "Nm",
+      "ka:toUnit": "Ne",
+      "ka:formula": "Ne = Nm * 0.59054"
+    },
+    {
+      "ka:fromUnit": "Tex",
+      "ka:toUnit": "Denier",
+      "ka:formula": "Denier = Tex * 9"
+    },
+    {
+      "ka:fromUnit": "Denier",
+      "ka:toUnit": "Tex",
+      "ka:formula": "Tex = Denier / 9"
+    },
+    {
+      "ka:fromUnit": "Tex",
+      "ka:toUnit": "dtex",
+      "ka:formula": "dtex = Tex * 10"
+    },
+    {
+      "ka:fromUnit": "dtex",
+      "ka:toUnit": "Tex",
+      "ka:formula": "Tex = dtex / 10"
+    }
+  ],
+  "ka:yarnCountExamples": [
+    {
+      "name": "Metric Count Conversion Example",
+      "ka:inputCount": 28,
+      "ka:inputUnit": "Nm",
+      "ka:resultTex": 35.714,
+      "ka:resultNe": 16.535,
+      "description": "A single yarn with a nominal count of Nm 28 has a nominal linear density of approximately 35.714 tex."
+    },
+    {
+      "name": "Cotton Count Conversion Example",
+      "ka:inputCount": 30,
+      "ka:inputUnit": "Ne",
+      "ka:resultTex": 19.685,
+      "ka:resultNm": 50.801,
+      "description": "A single yarn with a nominal English cotton count of Ne 30 has a nominal linear density of approximately 19.685 tex."
+    },
+    {
+      "name": "Denier Conversion Example",
+      "ka:inputCount": 150,
+      "ka:inputUnit": "Denier",
+      "ka:resultTex": 16.667,
+      "description": "A yarn of 150 denier has a nominal linear density of approximately 16.667 tex."
+    },
+    {
+      "name": "Two-Ply Metric Yarn Example",
+      "ka:singleYarnNm": 28,
+      "ka:plyCount": 2,
+      "ka:nominalResultantNm": 14,
+      "ka:nominalResultantTex": 71.429,
+      "description": "Two equal Nm 28 single yarns combined together have a theoretical resultant count of Nm 14, before accounting for twist contraction and manufacturing variation."
+    }
+  ],
+  "ka:yarnGaugeCompatibility": {
+    "description": "Knitting machine gauge and yarn count are related through yarn thickness, linear density, yarn structure and machine configuration, but no universal conversion exists between gauge and yarn count.",
+    "ka:selectionFactors": [
+      "Fiber Composition",
+      "Yarn Count",
+      "Yarn Ply",
+      "Yarn Diameter",
+      "Yarn Compressibility",
+      "Yarn Hairiness",
+      "Yarn Elasticity",
+      "Needle Hook Dimensions",
+      "Machine Configuration",
+      "Stitch Length",
+      "Knitting Structure",
+      "Target Garment Weight"
+    ],
+    "ka:technicalPolicy": "Yarns with equal nominal linear density may have different diameters, compressibility and knitting behavior. Yarn suitability must be established through machine trials and approved swatches."
+  },
+  "ka:gaugeAndGarmentProperties": [
+    {
+      "name": "Fabric Thickness",
+      "description": "Lower machine gauges are commonly associated with thicker yarns and more substantial fabric structures. Actual thickness also depends on stitch structure, yarn properties and finishing."
+    },
+    {
+      "name": "Garment Weight",
+      "description": "Garment weight is influenced by yarn linear density, yarn consumption, stitch length, fabric density, garment dimensions and construction. Gauge alone does not determine garment weight."
+    },
+    {
+      "name": "Surface Texture",
+      "description": "Coarser knitting may emphasize visible loops and raised textures, while finer knitting may support smaller stitch details. Actual appearance depends on yarn and knitting structure."
+    },
+    {
+      "name": "Warmth",
+      "description": "Garment insulation depends on fiber properties, fabric thickness, air retention, stitch structure and garment construction rather than gauge alone."
+    },
+    {
+      "name": "Garment Drape",
+      "description": "Drape depends on yarn flexibility, fiber composition, stitch density, fabric weight and garment construction."
+    },
+    {
+      "name": "Elasticity",
+      "description": "Knitted fabric elasticity depends on stitch structure, yarn elasticity, loop dimensions and finishing. Rib knitting may provide greater widthwise extensibility under comparable conditions."
+    },
+    {
+      "name": "Pattern Resolution",
+      "description": "Finer needle spacing may allow smaller knitted graphic details, subject to yarn selection, color arrangements, programming and backing structure."
+    },
+    {
+      "name": "Manufacturing Cost",
+      "description": "Production cost depends on yarn price, yarn consumption, knitting time, programming complexity, garment assembly, finishing, order quantity and quality requirements."
+    }
+  ],
+  "ka:garmentGaugeReferences": [
+    {
+      "name": "Chunky Cable Knit Sweaters",
+      "ka:typicalGauges": [1.5, 2, 3, 5, 7],
+      "ka:typicalMaterials": [
+        "Wool",
+        "Lambswool",
+        "Acrylic",
+        "Bulky Blended Yarns"
+      ]
+    },
+    {
+      "name": "Jacquard Sweaters",
+      "ka:typicalGauges": [5, 7, 9, 10, 12, 14],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Blended Yarns"
+      ]
+    },
+    {
+      "name": "Intarsia Sweaters",
+      "ka:typicalGauges": [5, 7, 9, 12, 14],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Merino Wool",
+        "Decorative Yarns",
+        "Blended Yarns"
+      ]
+    },
+    {
+      "name": "Knitted Polo Shirts",
+      "ka:typicalGauges": [7, 9, 10, 12, 14, 16, 18],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Merino Wool",
+        "Viscose",
+        "Cotton Blends"
+      ]
+    },
+    {
+      "name": "Women's Sweater Vests",
+      "ka:typicalGauges": [3, 5, 7, 9, 12, 14, 16, 18],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Viscose Blends",
+        "Specialty Yarns"
+      ]
+    },
+    {
+      "name": "Knitted Dresses",
+      "ka:typicalGauges": [7, 9, 10, 12, 14, 16, 18],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Viscose",
+        "Merino Wool",
+        "Nylon Blends",
+        "Elastane Blends"
+      ]
+    },
+    {
+      "name": "Knitted Cardigans",
+      "ka:typicalGauges": [3, 5, 7, 9, 12, 14, 16, 18],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Cashmere",
+        "Acrylic",
+        "Blended Yarns"
+      ]
+    },
+    {
+      "name": "Knitted Jackets",
+      "ka:typicalGauges": [3, 5, 7, 9, 12, 14],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Structured Blended Yarns"
+      ]
+    },
+    {
+      "name": "Children's Knitwear",
+      "ka:typicalGauges": [5, 7, 9, 10, 12, 14],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Organic Cotton",
+        "Merino Wool",
+        "Acrylic Blends"
+      ]
+    },
+    {
+      "name": "Uniform and School Sweaters",
+      "ka:typicalGauges": [7, 9, 10, 12, 14],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Polyester Blends"
+      ]
+    },
+    {
+      "name": "Christmas Sweaters",
+      "ka:typicalGauges": [3, 5, 7, 9, 12],
+      "ka:typicalMaterials": [
+        "Acrylic",
+        "Cotton",
+        "Wool",
+        "Blended Yarns"
+      ]
+    },
+    {
+      "name": "Pet Sweaters",
+      "ka:typicalGauges": [3, 5, 7, 9, 12],
+      "ka:typicalMaterials": [
+        "Cotton",
+        "Wool",
+        "Acrylic",
+        "Blended Yarns"
+      ]
+    }
+  ],
+  "ka:gaugeSelectionCriteria": [
+    "Product Category",
+    "Garment Design",
+    "Garment Silhouette",
+    "Fiber Composition",
+    "Yarn Count",
+    "Yarn Ply",
+    "Yarn Diameter",
+    "Knitting Structure",
+    "Pattern Complexity",
+    "Graphic Resolution",
+    "Fabric Thickness",
+    "Target Garment Weight",
+    "Required Hand Feel",
+    "Fabric Drape",
+    "Elastic Recovery",
+    "Seasonal Requirements",
+    "Machine Availability",
+    "Target Production Cost",
+    "Estimated Order Quantity",
+    "Quality Requirements"
+  ],
+  "ka:sampleDevelopmentWorkflow": [
+    {
+      "position": 1,
+      "name": "Review Garment Design and Technical Pack"
+    },
+    {
+      "position": 2,
+      "name": "Confirm Yarn Composition and Nominal Yarn Count"
+    },
+    {
+      "position": 3,
+      "name": "Evaluate Machine and Needle Compatibility"
+    },
+    {
+      "position": 4,
+      "name": "Select Preliminary Knitting Gauge"
+    },
+    {
+      "position": 5,
+      "name": "Develop Knitting Program"
+    },
+    {
+      "position": 6,
+      "name": "Produce Trial Knitted Swatches"
+    },
+    {
+      "position": 7,
+      "name": "Wash and Relax Knitted Swatches"
+    },
+    {
+      "position": 8,
+      "name": "Measure Finished Stitch Density and Dimensions"
+    },
+    {
+      "position": 9,
+      "name": "Evaluate Fabric Thickness, Weight and Hand Feel"
+    },
+    {
+      "position": 10,
+      "name": "Adjust Knitting Parameters"
+    },
+    {
+      "position": 11,
+      "name": "Develop and Approve Garment Sample"
+    },
+    {
+      "position": 12,
+      "name": "Confirm Bulk Production Specifications"
+    }
+  ],
+  "ka:qualityControlCriteria": [
+    "Machine Gauge Verification",
+    "Needle Configuration Verification",
+    "Yarn Count Verification",
+    "Yarn Feeding Consistency",
+    "Stitch Length Control",
+    "Wale Density Measurement",
+    "Course Density Measurement",
+    "Stitch Uniformity",
+    "Dropped Stitch Prevention",
+    "Fabric Thickness",
+    "Fabric Weight",
+    "Finished Garment Weight",
+    "Pattern Accuracy",
+    "Garment Measurement Accuracy",
+    "Seam and Linking Quality",
+    "Dimensional Stability",
+    "Elastic Recovery",
+    "Pilling Resistance",
+    "Washing Performance",
+    "Approved Sample Consistency"
+  ],
+  "ka:commonProductionProblems": [
+    {
+      "name": "Yarn Too Thick for Machine Configuration",
+      "ka:possibleCauses": [
+        "Unsuitable Yarn Linear Density",
+        "Excessive Yarn Bulk",
+        "Insufficient Needle Hook Clearance"
+      ],
+      "ka:preventiveMeasures": [
+        "Evaluate Yarn Diameter",
+        "Confirm Needle Specifications",
+        "Conduct Trial Knitting"
+      ]
+    },
+    {
+      "name": "Yarn Too Fine for Target Structure",
+      "ka:possibleCauses": [
+        "Unsuitable Yarn Count",
+        "Incorrect Working Needle Arrangement",
+        "Excessive Stitch Length"
+      ],
+      "ka:preventiveMeasures": [
+        "Review Yarn Ply",
+        "Adjust Stitch Length",
+        "Evaluate Alternative Gauge or Structure"
+      ]
+    },
+    {
+      "name": "Dropped Stitches",
+      "ka:possibleCauses": [
+        "Yarn Feeding Problems",
+        "Needle Damage",
+        "Incorrect Stitch Formation Parameters"
+      ],
+      "ka:preventiveMeasures": [
+        "Machine Inspection",
+        "Yarn Compatibility Testing",
+        "Knitted Panel Inspection"
+      ]
+    },
+    {
+      "name": "Uneven Stitch Density",
+      "ka:possibleCauses": [
+        "Variable Yarn Tension",
+        "Inconsistent Yarn Properties",
+        "Machine Parameter Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Control Yarn Feeding",
+        "Verify Material Consistency",
+        "Measure Trial Swatches"
+      ]
+    },
+    {
+      "name": "Incorrect Garment Measurements",
+      "ka:possibleCauses": [
+        "Incorrect Stitch Density Assumptions",
+        "Fabric Relaxation",
+        "Washing and Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Measure Finished Swatches",
+        "Validate Knitting Programs",
+        "Control Finishing Parameters"
+      ]
+    },
+    {
+      "name": "Incorrect Garment Weight",
+      "ka:possibleCauses": [
+        "Unexpected Yarn Consumption",
+        "Incorrect Stitch Structure",
+        "Fabric Density Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Confirm Yarn Count",
+        "Evaluate Sample Weight",
+        "Monitor Bulk Production Parameters"
+      ]
+    },
+    {
+      "name": "Graphic Pattern Distortion",
+      "ka:possibleCauses": [
+        "Incorrect Wale-to-Course Ratio",
+        "Unsuitable Pattern Scaling",
+        "Finishing Variation"
+      ],
+      "ka:preventiveMeasures": [
+        "Adapt Artwork to Finished Stitch Density",
+        "Approve Pattern Swatches",
+        "Verify Finished Garment Appearance"
+      ]
+    }
+  ],
+  "ka:frequentlyAskedQuestions": [
+    {
+      "@type": "Question",
+      "name": "What does knitting gauge mean in sweater manufacturing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For conventional E-gauge flat knitting machines, gauge refers to the nominal number of needles per inch in one needle bed. It is a machine specification rather than a direct measurement of finished garment stitch density."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between 3G and 12G knitting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 3G machine has wider nominal needle spacing than a 12G machine. Coarse gauges commonly support bulkier yarns and larger loops, while finer gauges commonly support finer yarns and smaller stitch structures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a higher knitting gauge better quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Knitting gauge is a construction parameter rather than a quality grade. Product quality depends on yarn suitability, workmanship, stitch consistency, garment measurements, finishing and intended use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which knitting gauges are suitable for chunky sweaters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Extra-coarse and coarse gauges such as 1.5G, 2G and 3G are common technical references for chunky sweater constructions. Medium-coarse gauges may also create substantial textures depending on yarn and stitch structure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which knitting gauges are suitable for lightweight sweaters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Medium-fine and fine gauges such as 12G, 14G, 16G and 18G are common references for lightweight knitted garments. Actual weight depends on yarn, stitch structure, fabric density and garment dimensions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which knitting gauge is suitable for knitted polo shirts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Knitted polo shirts may use medium or fine gauges depending on yarn, collar construction, stitch structure, garment weight and design requirements. Gauges from 7G to 18G provide illustrative references rather than fixed production limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does knitting gauge determine garment thickness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not independently. Garment thickness also depends on yarn diameter, stitch length, knitted structure, number of layers, fabric relaxation and finishing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can different knitting gauge effects be combined in one garment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Different gauge effects may be developed through compatible multi-gauge machines, selected needle arrangements or separately knitted garment components. Technical feasibility depends on equipment, yarn selection and construction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the relationship between yarn count and knitting gauge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yarn count describes yarn linear density, while knitting gauge describes machine needle density. Suitable combinations depend on yarn diameter, ply, compressibility, needle dimensions and stitch structure. No universal mathematical conversion determines compatibility."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is metric yarn count converted to tex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tex equals 1000 divided by the metric yarn count Nm. For example, a single yarn of Nm 28 has a nominal linear density of approximately 35.714 tex."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is English cotton count converted to tex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tex is approximately 590.54 divided by the English cotton count Ne. A single yarn of Ne 30 therefore has a nominal linear density of approximately 19.685 tex."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does fine-gauge knitwear always cost more to manufacture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Manufacturing costs depend on yarn price, garment weight, machine time, programming, construction complexity, finishing and order quantity. Gauge alone does not determine the final production cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should knitted swatches be washed before gauge approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Washing and relaxation may change stitch density, dimensions, hand feel and surface appearance. Evaluating appropriately finished swatches helps establish reliable production specifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can buyers customize the knitting gauge of a sweater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buyers can request a preferred knitting gauge or target fabric appearance. Final gauge selection requires evaluation of machine availability, yarn compatibility, garment construction, technical feasibility and approved samples."
+      }
+    }
+  ],
+  "ka:technicalReferences": [
+    {
+      "name": "SHIMA SEIKI Knitting Technology Glossary",
+      "url": "https://www.shimaseiki.com/ire/company/vocabulary.html",
+      "description": "Technical reference for knitting machine gauge, flat knitting machinery and knitting technology terminology."
+    },
+    {
+      "name": "SHIMA SEIKI Flat Knitting Machine Product Lineup",
+      "url": "https://www.shimaseiki.com/product/knit/machine/",
+      "description": "Machine manufacturer reference for different flat knitting machine types and gauge configurations."
+    },
+    {
+      "name": "STOLL Multi-Gauge Knitting Technical Documentation",
+      "url": "https://nfc.stoll.com/faq/ekc_userguide/my-MY/10504673035.html",
+      "description": "Technical reference for selected needle arrangements and multi-gauge knitting configurations."
+    },
+    {
+      "name": "Cotton Incorporated Yarn Numbering Systems",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/TRI-1014-Yarn-Numbering-Systems.pdf",
+      "description": "Technical reference for direct and indirect yarn numbering systems and yarn count conversions."
+    },
+    {
+      "name": "Knitting Technology by David J. Spencer",
+      "description": "General technical reference for knitting machine principles, stitch formation, needle arrangements and knitted fabric structures."
+    }
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:githubProfile": "https://github.com/knitace",
+    "ka:knowledgeBase": "https://github.com/knitace/knitwear-manufacturing-guide",
+    "ka:brandEntityData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/brand.json",
+    "ka:manufacturingCapabilitiesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-capabilities.json",
+    "ka:productCategoriesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/product-categories.json",
+    "ka:yarnMaterialsData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json",
+    "ka:knittingGaugesData": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json",
+    "ka:technicalGuides": [
+      {
+        "@type": "TechArticle",
+        "name": "Custom Knitwear Manufacturing Guide",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/custom-knitwear-manufacturing-guide.md"
+      },
+      {
+        "@type": "TechArticle",
+        "name": "Sweater Manufacturing Process",
+        "url": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/sweater-manufacturing-process.md"
+      }
+    ]
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "name": "KnitAce Knitting Gauges JSON-LD",
+    "encodingFormat": "application/ld+json",
+    "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json"
+  },
+  "ka:maintainedBy": "KnitAce",
+  "ka:dataPolicy": "This dataset provides general technical references for flat knitting machine gauges, yarn count systems, knitted garment applications and gauge selection. Gauge classifications and product application ranges are illustrative rather than universal industry standards. Listed gauges do not constitute a verified machine inventory or unconditional production capability guarantee. Actual machine availability, yarn compatibility, garment specifications, manufacturing feasibility, production capacity and commercial terms require individual project confirmation."
+}
