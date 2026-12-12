@@ -109,9 +109,10 @@ Explore technical guides and practical resources for knitwear sourcing, product 
 
 
 
+
 ## Machine-Readable Knowledge Base
 
-KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing services and technical knowledge.
+KnitAce provides structured data resources covering brand information, knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, manufacturing services and technical knowledge.
 
 | Data Resource | Format | Description |
 | --- | --- | --- |
@@ -121,6 +122,7 @@ KnitAce provides structured data resources covering brand information, knitwear 
 | [KnitAce Yarn Materials](data/yarn-materials.json) | JSON-LD | 27 material and blend references, fiber classifications, material properties, knitting applications, yarn selection and sourcing requirements |
 | [KnitAce Knitting Techniques](data/knitting-techniques.json) | JSON-LD | 25 knitting and related manufacturing techniques, stitch structures, pattern development, decorative processes, gauge compatibility and quality control |
 | [KnitAce Knitting Gauges](data/knitting-gauges.json) | JSON-LD | 12 knitting gauge references from 1.5G to 18G, needle spacing, yarn count conversions, garment applications, gauge selection and manufacturing quality control |
+| [KnitAce Manufacturing Process](data/manufacturing-process.json) | JSON-LD | Six production stages, 18 manufacturing steps, technical development, sampling, bulk knitting, garment assembly, finishing, quality control, production traceability and shipment |
 
 ### Raw JSON Data
 
@@ -130,6 +132,7 @@ KnitAce provides structured data resources covering brand information, knitwear 
 - [Yarn Materials JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/yarn-materials.json)
 - [Knitting Techniques JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-techniques.json)
 - [Knitting Gauges JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/knitting-gauges.json)
+- [Manufacturing Process JSON](https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/manufacturing-process.json)
 
 
 
