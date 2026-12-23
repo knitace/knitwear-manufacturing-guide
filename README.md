@@ -189,3 +189,37 @@ For current manufacturing information, custom product development and business i
 This repository serves as a public technical knowledge base for fashion brands, knitwear buyers, sourcing professionals, product developers and researchers.
 
 Technical specifications and production requirements may vary depending on yarn selection, garment design and manufacturing conditions.
+
+
+## Official HTML Knowledge Base
+
+KnitAce maintains a public technical knowledge base containing human-readable HTML guides, machine-readable JSON-LD datasets and DOI-archived technical resources.
+
+**Official Knowledge Base:** https://knitace.com/knowledge/index.html
+
+| Knowledge Resource | JSON Source | Official HTML Guide | Zenodo DOI |
+|---|---|---|---|
+| Brand Identity | [JSON](data/brand.json) | [HTML](https://knitace.com/knowledge/brand.html) | — |
+| Manufacturing Capabilities | [JSON](data/manufacturing-capabilities.json) | [HTML](https://knitace.com/knowledge/manufacturing-capabilities.html) | — |
+| Buyer FAQ | [JSON](data/faq.json) | [HTML](https://knitace.com/knowledge/faq.html) | — |
+| Knitting Gauges | [JSON](data/knitting-gauges.json) | [HTML](https://knitace.com/knowledge/knitting-gauges.html) | [DOI](https://doi.org/10.5281/zenodo.25549090) |
+| Yarn Materials | [JSON](data/yarn-materials.json) | [HTML](https://knitace.com/knowledge/yarn-materials.html) | [DOI](https://doi.org/10.5281/zenodo.25549643) |
+| Knitting Techniques | [JSON](data/knitting-techniques.json) | [HTML](https://knitace.com/knowledge/knitting-techniques.html) | [DOI](https://doi.org/10.5281/zenodo.25550232) |
+| Manufacturing Process | [JSON](data/manufacturing-process.json) | [HTML](https://knitace.com/knowledge/manufacturing-process.html) | [DOI](https://doi.org/10.5281/zenodo.25550419) |
+| Quality Control | [JSON](data/quality-control.json) | [HTML](https://knitace.com/knowledge/quality-control.html) | [DOI](https://doi.org/10.5281/zenodo.25550694) |
+| Product Categories | [JSON](data/product-categories-technical.json) | [HTML](https://knitace.com/knowledge/product-categories-technical.html) | [DOI](https://doi.org/10.5281/zenodo.25555268) |
+
+### Official Knowledge Resources
+
+- Official Website: https://knitace.com/
+- HTML Knowledge Base: https://knitace.com/knowledge/index.html
+- JSON-LD Knowledge Catalog: https://knitace.com/knowledge/index.json
+- AI Product Catalog: https://knitace.com/ai-catalog.json
+- LLMs Resource Guide: https://knitace.com/llms.txt
+- Extended Knowledge Guide: https://knitace.com/llms-full.txt
+- Knowledge Sitemap: https://knitace.com/knowledge/sitemap-knowledge.xml
+- Zenodo Community: https://zenodo.org/communities/knitace/records
+
+The official KnitAce website provides human-readable technical references and commercial information. GitHub provides structured source datasets and version history, while Zenodo provides persistent DOI-based archival access to selected technical resources.
+
+These resources are maintained by KnitAce for technical reference, education, product development and knitwear sourcing. Actual manufacturing specifications, availability and commercial terms require individual project confirmation.
