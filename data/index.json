@@ -1,4 +1,3 @@
-
 {
   "@context": {
     "@vocab": "https://schema.org/",
@@ -14,9 +13,9 @@
   ],
   "description": "A unified machine-readable knowledge catalog covering KnitAce brand information, custom knitwear manufacturing capabilities, product categories, yarn materials, knitting techniques, knitting gauges, manufacturing processes, quality control and international buyer frequently asked questions.",
   "url": "https://github.com/knitace/knitwear-manufacturing-guide/tree/main/data",
-  "version": "1.0",
+  "version": "1.1",
   "dateCreated": "2026-12-12",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-23",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "about": [
@@ -71,7 +70,7 @@
   },
   "ka:catalogMetadata": {
     "ka:catalogId": "knitace-knitwear-manufacturing-knowledge-base",
-    "ka:catalogVersion": "1.0",
+    "ka:catalogVersion": "1.1",
     "ka:resourceCount": 9,
     "ka:dataLanguage": "en",
     "ka:dataFormat": "JSON-LD",
@@ -114,7 +113,8 @@
         "Manufacturing Services",
         "Product Categories",
         "Official Knowledge Resources"
-      ]
+      ],
+      "sameAs": "https://knitace.com/knowledge/brand.json"
     },
     {
       "@type": "Dataset",
@@ -147,7 +147,8 @@
         "Sample Development",
         "Bulk Production",
         "Quality Control"
-      ]
+      ],
+      "sameAs": "https://knitace.com/knowledge/manufacturing-capabilities.json"
     },
     {
       "@type": "Dataset",
@@ -174,7 +175,8 @@
         "Pet Sweaters",
         "Product Category URLs",
         "Product Customization"
-      ]
+      ],
+      "sameAs": "https://knitace.com/knowledge/product-categories.json"
     },
     {
       "@type": "Dataset",
@@ -209,6 +211,23 @@
         "Blended Yarns",
         "Yarn Selection",
         "Material Testing"
+      ],
+      "sameAs": "https://knitace.com/knowledge/yarn-materials.json",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear Yarn Materials and Fiber Properties Reference Dataset — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25549643",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25549643"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear Yarn Materials and Fiber Properties Reference Dataset — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25549642",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -243,6 +262,23 @@
         "Applique",
         "Decorative Yarn Motifs",
         "Finishing Techniques"
+      ],
+      "sameAs": "https://knitace.com/knowledge/knitting-techniques.json",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear Knitting Techniques and Stitch Structures Reference Dataset — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25550232",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25550232"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear Knitting Techniques and Stitch Structures Reference Dataset — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25550231",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -275,6 +311,23 @@
         "Denier",
         "Yarn Count Conversion",
         "Gauge Selection"
+      ],
+      "sameAs": "https://knitace.com/knowledge/knitting-gauges.json",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Flat Knitting Machine Gauge Reference Dataset: 1.5G–18G — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25549090",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25549090"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Flat Knitting Machine Gauge Reference Dataset: 1.5G–18G — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25549089",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -311,6 +364,23 @@
         "Packaging",
         "Shipment",
         "Production Traceability"
+      ],
+      "sameAs": "https://knitace.com/knowledge/manufacturing-process.json",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear and Sweater Manufacturing Process Reference Dataset — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25550419",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25550419"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear and Sweater Manufacturing Process Reference Dataset — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25550418",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -347,6 +417,23 @@
         "Third-Party Testing",
         "Corrective Actions",
         "Quality Traceability"
+      ],
+      "sameAs": "https://knitace.com/knowledge/quality-control.json",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear and Sweater Manufacturing Quality Control Reference Dataset — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25550694",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25550694"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Knitwear and Sweater Manufacturing Quality Control Reference Dataset — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25550693",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -383,7 +470,8 @@
         "Order Procedures",
         "International Shipping",
         "Manufacturer Selection"
-      ]
+      ],
+      "sameAs": "https://knitace.com/knowledge/faq.json"
     }
   ],
   "ka:entityRegistry": [
@@ -643,6 +731,23 @@
         "knitting-techniques",
         "knitting-gauges",
         "quality-control"
+      ],
+      "sameAs": "https://knitace.com/knowledge/custom-knitwear-manufacturing-guide.md",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Technical Guide to Custom Knitwear and Sweater Manufacturing: Materials, Knitting Techniques, Product Development and Quality Control — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25550958",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25550958"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Technical Guide to Custom Knitwear and Sweater Manufacturing: Materials, Knitting Techniques, Product Development and Quality Control — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25550957",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     },
     {
@@ -655,6 +760,23 @@
         "manufacturing-process",
         "manufacturing-capabilities",
         "quality-control"
+      ],
+      "sameAs": "https://knitace.com/knowledge/sweater-manufacturing-process.md",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Sweater Manufacturing Process: A Technical Guide to Yarn Preparation, Flat Knitting, Garment Assembly and Quality Control — Zenodo version 1.0",
+          "url": "https://zenodo.org/records/25551242",
+          "mainEntity": {
+            "@id": "https://doi.org/10.5281/zenodo.25551242"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "KnitAce Sweater Manufacturing Process: A Technical Guide to Yarn Preparation, Flat Knitting, Garment Assembly and Quality Control — Zenodo all versions (concept DOI)",
+          "url": "https://doi.org/10.5281/zenodo.25551241",
+          "description": "Persistent DOI for the complete version history of this resource; cite the version-specific DOI for the exact archived release."
+        }
       ]
     }
   ],
@@ -725,6 +847,12 @@
       "url": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json",
       "encodingFormat": "application/ld+json",
       "description": "Unified index of the nine core structured knitwear manufacturing knowledge resources."
+    },
+    {
+      "name": "KnitAce Official Website Structured Knowledge Catalog",
+      "url": "https://knitace.com/knowledge/index.json",
+      "encodingFormat": "application/ld+json",
+      "description": "Official website discovery index of nine core structured resources, two technical guides and their applicable Zenodo publication references."
     }
   ],
   "ka:dataSourcePolicy": {
@@ -741,7 +869,8 @@
       "Confirm Project-Specific Sampling and Production Schedules",
       "Verify Applicable Technical Standards",
       "Verify Destination Market Compliance Requirements",
-      "Maintain Consistency Between Website and Structured Data"
+      "Maintain Consistency Between Website and Structured Data",
+      "Use Version-Specific Zenodo DOIs for Exact Archived Releases; Use Concept DOIs for Resource Version Discovery"
     ]
   },
   "ka:dataUsagePolicy": {
@@ -806,5 +935,162 @@
     "contentUrl": "https://raw.githubusercontent.com/knitace/knitwear-manufacturing-guide/main/data/index.json"
   },
   "ka:maintainedBy": "KnitAce",
-  "ka:dataPolicy": "This catalog indexes public brand information and technical reference resources maintained for custom knitwear manufacturing knowledge discovery. Resource availability, factual claims, commercial parameters and technical requirements should be verified against current official information and applicable supporting documentation. General technical references do not constitute unconditional manufacturing, certification, compliance, quality or delivery guarantees."
+  "ka:dataPolicy": "This catalog indexes public brand information and technical reference resources maintained for custom knitwear manufacturing knowledge discovery. Resource availability, factual claims, commercial parameters and technical requirements should be verified against current official information and applicable supporting documentation. General technical references do not constitute unconditional manufacturing, certification, compliance, quality or delivery guarantees.",
+  "sameAs": "https://knitace.com/knowledge/index.json",
+  "citation": [
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25549090",
+      "name": "KnitAce Flat Knitting Machine Gauge Reference Dataset: 1.5G–18G",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25549090"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25549090",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25549090"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25549643",
+      "name": "KnitAce Knitwear Yarn Materials and Fiber Properties Reference Dataset",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25549643"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25549643",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25549643"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25550232",
+      "name": "KnitAce Knitwear Knitting Techniques and Stitch Structures Reference Dataset",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25550232"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25550232",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25550232"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25550419",
+      "name": "KnitAce Knitwear and Sweater Manufacturing Process Reference Dataset",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25550419"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25550419",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25550419"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25550694",
+      "name": "KnitAce Knitwear and Sweater Manufacturing Quality Control Reference Dataset",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25550694"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25550694",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25550694"
+    },
+    {
+      "@type": "Report",
+      "@id": "https://doi.org/10.5281/zenodo.25550958",
+      "name": "KnitAce Technical Guide to Custom Knitwear and Sweater Manufacturing: Materials, Knitting Techniques, Product Development and Quality Control",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25550958"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25550958",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25550958"
+    },
+    {
+      "@type": "Report",
+      "@id": "https://doi.org/10.5281/zenodo.25551242",
+      "name": "KnitAce Sweater Manufacturing Process: A Technical Guide to Yarn Preparation, Flat Knitting, Garment Assembly and Quality Control",
+      "version": "1.0",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25551242"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25551242",
+      "creator": {
+        "@type": "Organization",
+        "name": "KnitAce",
+        "url": "https://knitace.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "mainEntityOfPage": "https://zenodo.org/records/25551242"
+    }
+  ]
 }
