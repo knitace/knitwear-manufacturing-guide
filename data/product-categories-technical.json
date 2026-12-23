@@ -1,0 +1,525 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ka": "https://knitace.com/vocab/"
+  },
+  "@type": "Dataset",
+  "@id": "https://knitace.com/#product-categories-technical",
+  "name": "KnitAce Knitwear and Sweater Product Classification Dataset: Garment Categories, Construction and Manufacturing Applications",
+  "description": "A site-derived, descriptive classification of knitwear and sweater product types, organized into six parent categories and 24 explicit website subcategories, with six additional illustrative pet garment types. It documents category definitions, typical material and stitch references, applications, and garment construction review considerations. The taxonomy is based on KnitAce's own product navigation, not an independently validated industry-wide standard or a measurement study.",
+  "url": "https://knitace.com/knowledge/product-categories-technical.json",
+  "version": "1.0",
+  "inLanguage": "en",
+  "dateModified": "2026-12-23",
+  "creator": {
+    "@type": "Organization",
+    "name": "KnitAce",
+    "url": "https://knitace.com/",
+    "brand": {
+      "@type": "Brand",
+      "@id": "https://knitace.com/#brand",
+      "name": "KnitAce"
+    }
+  },
+  "isBasedOn": [
+    {
+      "@type": "Dataset",
+      "@id": "https://knitace.com/#product-categories",
+      "name": "KnitAce Custom Knitwear Product Categories",
+      "url": "https://knitace.com/knowledge/product-categories.json",
+      "sameAs": "https://github.com/knitace/knitwear-manufacturing-guide/blob/main/data/product-categories.json"
+    }
+  ],
+  "keywords": [
+    "Knitwear Classification",
+    "Garment Taxonomy",
+    "Flat Knitting",
+    "Sweater Construction",
+    "Textile Manufacturing",
+    "Knitted Apparel",
+    "Product Categories",
+    "Knitwear Materials",
+    "Knitting Techniques",
+    "Garment Quality",
+    "Pet Knitwear"
+  ],
+  "measurementTechnique": "Descriptive classification, not physical measurement. The supplied website navigation was transcribed as a two-level hierarchy. Parent categories combine intended wearer, institutional use, and accessory type. The 24 explicitly listed subcategory entries were retained with their original URLs; pet garment examples are separately represented without increasing the subcategory count. Category and subcategory descriptions were normalized to neutral garment definitions. Construction review considerations were added as qualitative reference notes, not measured results. Categories may overlap and the hierarchy is not intended to be exhaustive or exclusive.",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "ka:categoryId",
+      "description": "Parent category identifier retained from the source website taxonomy."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ka:subcategories",
+      "description": "Explicitly listed child navigation categories, with source website URLs and descriptive definitions."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ka:typicalProductTypes",
+      "description": "Illustrative pet garment types; not counted as explicit child navigation categories."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ka:typicalMaterials",
+      "description": "Indicative material references transcribed from the source category; not tested compositions or guaranteed availability."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ka:typicalKnittingTechniques",
+      "description": "Indicative category-level knitting structures transcribed from the source, not machine-specific verified capabilities."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ka:technicalConsiderations",
+      "description": "Qualitative garment construction review points; not numerical specifications, test results, or certifications."
+    }
+  ],
+  "ka:categoryCount": 6,
+  "ka:subcategoryCount": 24,
+  "ka:productCatalog": {
+    "@type": "ItemList",
+    "name": "KnitAce Site-Derived Knitwear Classification",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/mens-knitwear/#category",
+          "name": "Men's Knitwear",
+          "url": "https://knitace.com/mens-knitwear/",
+          "description": "Adult men's knitwear; classified by intended wearer and garment construction.",
+          "ka:categoryId": "mens-knitwear",
+          "ka:targetGender": "Male",
+          "ka:targetAgeGroup": "Adult",
+          "ka:subcategories": [
+            {
+              "name": "Men's Pullovers",
+              "url": "https://knitace.com/mens-pullovers/",
+              "description": "Closed-front knitted upper-body garment, with neckline, fit and stitch structure as classification attributes.",
+              "ka:technicalConsiderations": "Review neckline and shoulder construction, body length, sleeve length, fit and edge recovery."
+            },
+            {
+              "name": "Men's Cardigans",
+              "url": "https://knitace.com/mens-cardigans/",
+              "description": "Open-front knitted garment, with buttons, zippers or other closures as possible construction attributes.",
+              "ka:technicalConsiderations": "Review front opening, closure type, placket stability, button or zipper attachment and edge recovery."
+            },
+            {
+              "name": "Men's Knit Hoodies",
+              "url": "https://knitace.com/mens-knit-hoodies/",
+              "description": "Knitted upper-body garment distinguished by an attached hood.",
+              "ka:technicalConsiderations": "Review hood shape, neck opening, shoulder and sleeve fit, and any closure or drawcord requirements."
+            },
+            {
+              "name": "Men's Sweater Vests",
+              "url": "https://knitace.com/mens-sweater-vests/",
+              "description": "Sleeveless knitted upper-body garment intended for layering or standalone wear.",
+              "ka:technicalConsiderations": "Review armhole shape, neck opening, layering ease and edge recovery."
+            },
+            {
+              "name": "Men's Knit Tops",
+              "url": "https://knitace.com/mens-knit-tops/",
+              "description": "Knitted upper-body garment grouped by silhouette, neckline and construction.",
+              "ka:technicalConsiderations": "Review neckline, sleeve or armhole shape, body fit, fabric opacity where relevant and dimensional stability."
+            },
+            {
+              "name": "Men's Knit Jackets",
+              "url": "https://knitace.com/mens-knit-jackets/",
+              "description": "Knitted outerwear garment grouped by front opening, sleeve construction and closure options.",
+              "ka:technicalConsiderations": "Review closure attachment, front edge stability, shoulder and sleeve construction and garment dimensions."
+            },
+            {
+              "name": "Men's Knit Polo Shirts",
+              "url": "https://knitace.com/mens-knit-polo-shirts/",
+              "description": "Knitted top distinguished by polo-style collar and placket construction.",
+              "ka:technicalConsiderations": "Review collar shape, placket construction, closure attachment, neckline and garment fit."
+            },
+            {
+              "name": "Men's Christmas Sweaters",
+              "url": "https://knitace.com/mens-christmas-sweaters/",
+              "description": "Seasonal knitted garment distinguished by festive motifs or graphics.",
+              "ka:technicalConsiderations": "Review pattern placement, repeat dimensions, color consistency, decoration attachment and care requirements."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere Blends",
+            "Acrylic",
+            "Viscose",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Casualwear",
+            "Streetwear",
+            "Contemporary Fashion",
+            "Seasonal Collections"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/womens-knitwear/#category",
+          "name": "Women's Knitwear",
+          "url": "https://knitace.com/womens-knitwear/",
+          "description": "Adult women's knitwear; classified by intended wearer and garment construction.",
+          "ka:categoryId": "womens-knitwear",
+          "ka:targetGender": "Female",
+          "ka:targetAgeGroup": "Adult",
+          "ka:subcategories": [
+            {
+              "name": "Women's Pullovers",
+              "url": "https://knitace.com/womens-pullovers/",
+              "description": "Closed-front knitted upper-body garment, including fitted, relaxed, cropped and oversized silhouettes.",
+              "ka:technicalConsiderations": "Review body length, fit, neckline, shoulder and sleeve construction and edge recovery."
+            },
+            {
+              "name": "Women's Cardigans",
+              "url": "https://knitace.com/womens-cardigans/",
+              "description": "Open-front knitted garment with selectable closure, neckline and stitch construction.",
+              "ka:technicalConsiderations": "Review front opening, closures, neckline, placket stability and edge recovery."
+            },
+            {
+              "name": "Women's Sweater Vests",
+              "url": "https://knitace.com/womens-sweater-vests/",
+              "description": "Sleeveless knitted upper-body garment with neckline and fit as defining attributes.",
+              "ka:technicalConsiderations": "Review armhole dimensions, neckline shape, body fit and layering allowance."
+            },
+            {
+              "name": "Women's Knit Jackets",
+              "url": "https://knitace.com/womens-knit-jackets/",
+              "description": "Knitted outerwear garment with customizable front opening, trims and closures.",
+              "ka:technicalConsiderations": "Review front opening, closure attachment, sleeve fit, trim and dimensional stability."
+            },
+            {
+              "name": "Women's Knit Ponchos",
+              "url": "https://knitace.com/womens-knit-ponchos/",
+              "description": "Loose draped knitted garment with openings or edges defined by the construction.",
+              "ka:technicalConsiderations": "Review drape, opening dimensions, shape symmetry, edge finishing and overall length."
+            },
+            {
+              "name": "Women's Knit Dresses",
+              "url": "https://knitace.com/womens-knit-dresses/",
+              "description": "Knitted garment extending below the waist, classified by length, silhouette and construction.",
+              "ka:technicalConsiderations": "Review body length, fit, stitch structure, dimensional stability and fabric opacity where relevant."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere",
+            "Mohair",
+            "Alpaca",
+            "Viscose",
+            "Acrylic",
+            "Nylon Eyelash Yarn",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Pointelle Knitting",
+            "Textured Knitting",
+            "Openwork Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Women's Casualwear",
+            "Contemporary Fashion",
+            "Streetwear",
+            "Seasonal Fashion Collections",
+            "Layering"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/kids-knitwear/#category",
+          "name": "Kids' Knitwear",
+          "url": "https://knitace.com/kids-knitwear/",
+          "description": "Children's knitwear; classified by intended wearer and garment construction.",
+          "ka:categoryId": "kids-knitwear",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": "Children",
+          "ka:subcategories": [
+            {
+              "name": "Kids' Pullovers",
+              "url": "https://knitace.com/kids-pullovers/",
+              "description": "Closed-front knitted upper-body garment sized for children.",
+              "ka:technicalConsiderations": "Review age-specific measurements, neck opening, seam comfort, edge recovery and care requirements."
+            },
+            {
+              "name": "Kids' Cardigans",
+              "url": "https://knitace.com/kids-cardigans/",
+              "description": "Open-front knitted garment sized for children.",
+              "ka:technicalConsiderations": "Review age-appropriate closures, attachment security, fit and seam comfort."
+            },
+            {
+              "name": "Kids' Sweater Vests",
+              "url": "https://knitace.com/kids-sweater-vests/",
+              "description": "Sleeveless knitted upper-body garment sized for children.",
+              "ka:technicalConsiderations": "Review armhole and neckline fit, edge recovery and layering ease."
+            },
+            {
+              "name": "Kids' Knit Jackets",
+              "url": "https://knitace.com/kids-knit-jackets/",
+              "description": "Knitted outerwear garment sized for children.",
+              "ka:technicalConsiderations": "Review closures, attachment security, sleeve fit and applicable product safety requirements."
+            },
+            {
+              "name": "Kids' Knit Rompers",
+              "url": "https://knitace.com/kids-knit-rompers/",
+              "description": "Knitted one-piece garment sized for infants or children, subject to age-specific requirements.",
+              "ka:technicalConsiderations": "Review torso and leg dimensions, opening construction, closure attachment and seam comfort."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Organic Cotton",
+            "Wool",
+            "Merino Wool",
+            "Acrylic",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:qualityConsiderations": [
+            "Age-Appropriate Garment Construction",
+            "Fiber Composition",
+            "Colorfastness",
+            "Dimensional Stability",
+            "Attachment Security",
+            "Restricted Substances Compliance",
+            "Applicable Product Safety Requirements"
+          ],
+          "ka:typicalApplications": [
+            "Children's Casualwear",
+            "Children's Fashion Collections",
+            "Seasonal Knitwear"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/uniform-knitwear/#category",
+          "name": "Uniform Knitwear",
+          "url": "https://knitace.com/uniform-knitwear/",
+          "description": "Knitwear classified by institutional or uniform application rather than wearer alone.",
+          "ka:categoryId": "uniform-knitwear",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": [
+            "Children",
+            "Teenagers",
+            "Adults"
+          ],
+          "ka:subcategories": [
+            {
+              "name": "Uniform Sweaters",
+              "url": "https://knitace.com/uniform-sweaters/",
+              "description": "Knitted garment classified by intended institutional or corporate uniform use.",
+              "ka:technicalConsiderations": "Review sizing consistency, color matching, logo placement, care requirements and dimensional stability."
+            },
+            {
+              "name": "School Sweaters",
+              "url": "https://knitace.com/school-sweaters/",
+              "description": "Knitted garment classified by intended school uniform use.",
+              "ka:technicalConsiderations": "Review age-specific sizing, color consistency, logo placement, attachment security and relevant institutional requirements."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Polyester Blends",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting"
+          ],
+          "ka:typicalApplications": [
+            "School Uniforms",
+            "Corporate Uniforms",
+            "Institutional Uniforms",
+            "Workwear Programs"
+          ],
+          "ka:qualityConsiderations": [
+            "Color Consistency",
+            "Size Consistency",
+            "Dimensional Stability",
+            "Pilling Resistance",
+            "Logo Accuracy",
+            "Repeat Order Consistency"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/knit-accessories/#category",
+          "name": "Knit Accessories",
+          "url": "https://knitace.com/knit-accessories/",
+          "description": "Knitted wearable accessories; classified by body location and construction.",
+          "ka:categoryId": "knit-accessories",
+          "ka:targetGender": "Unisex",
+          "ka:targetAgeGroup": [
+            "Children",
+            "Adults"
+          ],
+          "ka:subcategories": [
+            {
+              "name": "Knitted Scarves",
+              "url": "https://knitace.com/knit-scarves/",
+              "description": "Knitted accessory worn around the neck, classified by dimensions and edge construction.",
+              "ka:technicalConsiderations": "Review length, width, pattern alignment, edge finishing and care requirements."
+            },
+            {
+              "name": "Knitted Beanies",
+              "url": "https://knitace.com/knit-beanies/",
+              "description": "Knitted headwear, classified by fit, shape and cuff construction.",
+              "ka:technicalConsiderations": "Review head circumference, stretch and recovery, cuff construction and fit."
+            },
+            {
+              "name": "Knitted Socks",
+              "url": "https://knitace.com/knit-socks/",
+              "description": "Knitted foot covering, classified by size, construction and intended fit.",
+              "ka:technicalConsiderations": "Review size, heel and toe construction, stretch and recovery, seam comfort and any equipment-specific requirements."
+            }
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Merino Wool",
+            "Cashmere Blends",
+            "Acrylic",
+            "Nylon",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Rib Knitting",
+            "Jersey Knitting",
+            "Jacquard Knitting",
+            "Cable Knitting",
+            "Textured Knitting"
+          ],
+          "ka:typicalApplications": [
+            "Fashion Accessories",
+            "Winter Collections",
+            "Coordinated Knitwear Collections"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "CollectionPage",
+          "@id": "https://knitace.com/pet-sweaters/#category",
+          "name": "Pet Sweaters",
+          "url": "https://knitace.com/pet-sweaters/",
+          "description": "Knitted pet garments; classified by intended species, fit and garment construction.",
+          "ka:categoryId": "pet-sweaters",
+          "ka:targetSpecies": [
+            "Dogs",
+            "Cats"
+          ],
+          "ka:subcategories": [],
+          "ka:typicalProductTypes": [
+            "Knitted Dog Sweaters",
+            "Knitted Cat Sweaters",
+            "Pet Pullovers",
+            "Pet Cardigans",
+            "Seasonal Pet Sweaters",
+            "Christmas Pet Sweaters"
+          ],
+          "ka:typicalMaterials": [
+            "Cotton",
+            "Wool",
+            "Acrylic",
+            "Blended Yarns"
+          ],
+          "ka:typicalKnittingTechniques": [
+            "Jersey Knitting",
+            "Rib Knitting",
+            "Jacquard Knitting",
+            "Intarsia Knitting",
+            "Cable Knitting"
+          ],
+          "ka:customMeasurementOptions": [
+            "Neck Circumference",
+            "Chest Circumference",
+            "Back Length",
+            "Leg Opening",
+            "Garment Fit"
+          ],
+          "ka:qualityConsiderations": [
+            "Garment Comfort",
+            "Appropriate Fit",
+            "Stretch and Recovery",
+            "Seam Construction",
+            "Attachment Security",
+            "Suitable Material Selection"
+          ],
+          "ka:typicalApplications": [
+            "Pet Fashion",
+            "Cold Weather Pet Apparel",
+            "Seasonal Pet Collections"
+          ],
+          "ka:technicalConsiderations": "Review species-specific body measurements, neck and chest openings, back length, ease of movement, seam comfort, attachment security and intended use. Product examples are not website subcategory records."
+        }
+      }
+    ]
+  },
+  "citation": [
+    "https://doi.org/10.5281/zenodo.25549090",
+    "https://doi.org/10.5281/zenodo.25549643",
+    "https://doi.org/10.5281/zenodo.25550232",
+    "https://doi.org/10.5281/zenodo.25550419",
+    "https://doi.org/10.5281/zenodo.25550694"
+  ],
+  "ka:officialResources": {
+    "ka:officialWebsite": "https://knitace.com/",
+    "ka:knowledgeBase": "https://knitace.com/knowledge/index.html",
+    "ka:productCategoriesData": "https://knitace.com/knowledge/product-categories.json",
+    "ka:knittingGaugesData": "https://knitace.com/knowledge/knitting-gauges.json",
+    "ka:yarnMaterialsData": "https://knitace.com/knowledge/yarn-materials.json",
+    "ka:knittingTechniquesData": "https://knitace.com/knowledge/knitting-techniques.json",
+    "ka:manufacturingProcessData": "https://knitace.com/knowledge/manufacturing-process.json",
+    "ka:qualityControlData": "https://knitace.com/knowledge/quality-control.json"
+  },
+  "ka:dataPolicy": "KnitAce-maintained educational and informational reference derived from its website classification, with qualitative garment review considerations. It is not a market survey, industry-wide classification standard, peer-reviewed study, manufacturing inventory, laboratory test or certification. No machine gauge, yarn count, material composition, compliance result, commercial capacity or order commitment is established by these categories. Numerical gauge and yarn compatibility depend on the selected structure, yarn and equipment; consult the cited technical references and confirm actual specifications for each project. Category references and commercial source pages may change over time."
+}
