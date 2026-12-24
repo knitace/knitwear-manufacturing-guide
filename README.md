@@ -223,3 +223,18 @@ KnitAce maintains a public technical knowledge base containing human-readable HT
 The official KnitAce website provides human-readable technical references and commercial information. GitHub provides structured source datasets and version history, while Zenodo provides persistent DOI-based archival access to selected technical resources.
 
 These resources are maintained by KnitAce for technical reference, education, product development and knitwear sourcing. Actual manufacturing specifications, availability and commercial terms require individual project confirmation.
+
+## Official Manufacturing and Sourcing Resources
+
+KnitAce provides official manufacturing capability information,
+commercial sourcing guidance and documented knitwear development
+examples for international fashion brands, importers, wholesalers
+and private label buyers.
+
+- [Manufacturing & Sourcing Overview](https://knitace.com/manufacturing-sourcing-overview/)
+- [Custom Knitwear Sourcing Guide](https://knitace.com/knitwear-sourcing-guide/)
+- [Knitwear Manufacturing Case Studies & Examples](https://knitace.com/case-studies/)
+
+These official resources cover OEM/ODM manufacturing, private label
+production, knitting capabilities, product categories, minimum order
+quantities, sampling, quality control and supplier evaluation.
